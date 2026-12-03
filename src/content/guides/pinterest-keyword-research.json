@@ -1,0 +1,170 @@
+{
+  "order": 9,
+  "slug": "pinterest-keyword-research",
+  "category": "pinterest-seo",
+  "title": "Pinterest Keyword Research: Free Methods That Work",
+  "meta_title": "Pinterest Keyword Research: Free Methods",
+  "description": "Pinterest keyword research with free tools: autocomplete, guided search, Trends and your own analytics — how to build a keyword list that ranks.",
+  "excerpt": "You don't need paid tools to find Pinterest keywords. Pinterest's own search bar, Trends and your analytics will build a list that ranks — here is the exact free workflow we use.",
+  "read_mins": 8,
+  "sections": [
+    {
+      "heading": "Quick answer: let Pinterest tell you the words",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/keyword-workflow.svg",
+          "alt": "Flow diagram of free keyword research: Pinterest search autocomplete, guided-search chips, Pinterest Trends, one phrase per pin, monthly Analytics review.",
+          "caption": "Our free keyword workflow. Every step uses Pinterest's own tools — no paid keyword tool required at beginner scale."
+        },
+        {
+          "type": "p",
+          "text": "The best Pinterest keywords are the phrases Pinterest itself suggests. Type a topic into Pinterest search and the autocomplete dropdown shows real searches people make; the guided-search chips under the results show related phrases; [Pinterest Trends](/guides/pinterest-trends-niche-research/) shows which topics have demand and when. Combine those three free sources into a simple spreadsheet — one phrase per pin — and you have a keyword list grounded in actual behaviour instead of guesses. This guide is the workflow, step by step."
+        }
+      ]
+    },
+    {
+      "heading": "Method 1: search autocomplete (the gold mine)",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Open Pinterest search and type your topic's first word or two — for example 'pinterest seo'.",
+            "Read the autocomplete suggestions: each one is a real search phrase. Note the ones matching your content.",
+            "Add a letter ('pinterest seo a…', 'pinterest seo b…') to surface more suggestions per letter.",
+            "Click a suggestion and read the guided-search chips at the top of the results — related phrases Pinterest associates with the topic.",
+            "Record exact phrasing. 'How to grow on Pinterest' and 'grow Pinterest account' are different searches; your titles should use the words as typed."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Method 2: Pinterest Trends for demand and timing",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Autocomplete tells you what people type; Trends tells you whether the topic has demand and when it peaks. Search your candidate phrases in [Pinterest Trends](https://trends.pinterest.com/) with your audience's region selected. Prefer steady or rising shapes; note seasonal peaks and publish 6–10 weeks ahead of them. A phrase with great autocomplete suggestions but a flat-near-zero Trends line is a phrase few people search — that combination vetoed our first niche (gym products) before we wasted months on it."
+        }
+      ]
+    },
+    {
+      "heading": "Method 3: your own analytics",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Once pins are live, your Top Pins sorted by pin clicks and outbound clicks show which of your phrases actually matched demand. In our data, a student-specific title outperformed generic earning titles, and specific guide topics earned the outbound clicks. Feed those winners back into the list: expand the phrases that earned clicks into neighbouring phrases (same topic, different angle), and retire phrases that never earned impressions after a fair test. Your analytics are the only keyword tool that knows your account."
+        }
+      ]
+    },
+    {
+      "heading": "Method 4: competitor pins (read, don't copy)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Search your phrase and read the top pins' titles. They reveal the phrasing Pinterest currently rewards for that search — word order, specificity, promise style. Use them to calibrate your own titles, never to copy designs or text. If every top pin for a phrase is a checklist, the search intent is 'give me steps'; match the intent with your own original version."
+        }
+      ]
+    },
+    {
+      "heading": "Building the list: a simple spreadsheet",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Column",
+            "What goes in it",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Phrase",
+              "Exact search wording",
+              "pinterest impressions low"
+            ],
+            [
+              "Source",
+              "Autocomplete / Trends / analytics",
+              "Autocomplete"
+            ],
+            [
+              "Demand shape",
+              "Steady / seasonal / rising / flat",
+              "Steady"
+            ],
+            [
+              "Pin title",
+              "Phrase first, then benefit",
+              "Pinterest Impressions Low? 6 Causes & Fixes"
+            ],
+            [
+              "Destination",
+              "Exact page the pin links to",
+              "/guides/pinterest-impressions/"
+            ],
+            [
+              "Result",
+              "Impressions / clicks after 30 days",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "One row per pin. The Result column is what turns a keyword list into a learning system: after a month, your own data tells you which phrases to expand. Ours is public in spirit on [Our Pinterest Results](/guides/our-pinterest-results/)."
+        }
+      ]
+    },
+    {
+      "heading": "From phrase to pin title",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Put the phrase first, then the benefit: 'Pinterest Keyword Research: Free Methods That Work'. Keep the phrase intact — reordering words to sound clever breaks the match. If the phrase is a question ('why are my pins getting no views'), keep the question form; people search in questions constantly. Then apply the rest of the [SEO system](/guides/pinterest-seo-guide/): description with related phrases, board named for the search, readable image text, exact-page link."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need paid tools for Pinterest keyword research?",
+      "answer": "No. Pinterest autocomplete, guided search, Trends and your own analytics cover the workflow. Paid tools add convenience and estimates; the phrases themselves come from Pinterest."
+    },
+    {
+      "question": "How many keywords do I need to start?",
+      "answer": "Enough for your first month of pins: 20–30 distinct phrases in one niche is plenty. Quality of match beats list size."
+    },
+    {
+      "question": "Should I target broad or specific phrases?",
+      "answer": "Specific. 'Pinterest impressions low' is matchable by a new account; 'Pinterest tips' is a crowd. Specific phrases also convert better because intent is clearer."
+    },
+    {
+      "question": "How often should I refresh my keyword list?",
+      "answer": "Monthly, from your analytics: expand phrases that earned clicks, retire flat ones, and re-check seasonal timing in Trends."
+    }
+  ],
+  "key_takeaways": [
+    "Autocomplete + guided search + Trends + your analytics = a complete free keyword workflow.",
+    "Record exact phrasing; one phrase per pin, phrase first in the title.",
+    "Specific phrases beat broad ones for new accounts.",
+    "The Result column turns your list into a learning system — review monthly.",
+    "Trends vetoes dead topics before you invest in them."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Trends",
+      "url": "https://trends.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Help Center",
+      "url": "https://help.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Business",
+      "url": "https://business.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Help Center — Pin performance and distribution",
+      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+    }
+  ]
+}

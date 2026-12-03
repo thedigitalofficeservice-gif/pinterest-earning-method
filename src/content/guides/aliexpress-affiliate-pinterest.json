@@ -1,0 +1,132 @@
+{
+  "order": 19,
+  "slug": "aliexpress-affiliate-pinterest",
+  "category": "pinterest-earning",
+  "title": "AliExpress Affiliate (Portals) on Pinterest: Signup and Workflow",
+  "meta_title": "AliExpress Affiliate on Pinterest: Portals Guide",
+  "description": "AliExpress affiliate marketing with Pinterest: the Portals signup process, the ~30-day cookie, and a gadget-pin workflow matched to Pinterest's visual searches.",
+  "excerpt": "AliExpress Portals suits Pinterest's visual, gadget-friendly searches — and its longer cookie forgives slow decisions. Here is the signup process and the workflow, honestly.",
+  "read_mins": 8,
+  "sections": [
+    {
+      "heading": "Quick answer: a good fit for visual, low-price niches",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "AliExpress's affiliate program (Portals) fits Pinterest niches built on visual, low-price, problem-solving products — kitchen tools, home gadgets, organisers, lights. Its cookie runs around 30 days (check the current figure in Portals), which suits Pinterest's save-now-buy-later behaviour far better than a 24-hour cookie. Our own product pins are gadget pins for exactly this reason: the searches exist, the products photograph well, and the cookie window forgives slow decisions. This guide covers signup, link workflow and the honesty rules that matter with marketplace products."
+        }
+      ]
+    },
+    {
+      "heading": "Signup process, step by step",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Go to [AliExpress Portals](https://portals.aliexpress.com/) and register for the affiliate program with the account details requested.",
+            "Complete your profile and payment information as prompted; follow the current instructions in Portals for your country.",
+            "Read the program terms inside Portals — cookie duration, commission structure by category, and any traffic-source rules. Terms change; Portals is the authority.",
+            "Generate your first tracked links with the Portals link tools and test one end-to-end (click it yourself, confirm it lands correctly).",
+            "Check the reports view so you know where clicks and orders will appear before you need them."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The Pinterest workflow for gadget pins",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/aliexpress-steps.svg",
+          "alt": "Flow diagram of the AliExpress affiliate workflow: join Portals, pick products with search demand, get your tracked link, pin with clear disclosure, track clicks monthly.",
+          "caption": "Our AliExpress workflow for gadget pins. Portals' own link tools only — never a shortener."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Pick products that solve a visible problem and photograph clearly — the pin has to explain itself at thumbnail size.",
+            "Create a page on your own site for the product or roundup (honest description, who it's for, shipping-time reality), with your Portals link and clear affiliate disclosure. Direct pin links are possible where terms allow, but your own page gives you control and measurement.",
+            "Make fresh pins per product angle: the problem, the before/after, the use case — distinct keyword titles each time.",
+            "Link pins to your page. Track outbound clicks in Pinterest Analytics, orders in Portals.",
+            "Retire products whose pages change, prices jump or quality complaints appear. Marketplace listings churn; your pins shouldn't outlive their accuracy."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Honesty rules for marketplace products",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Shipping times: AliExpress delivery can take weeks. Say so on your page; a surprised buyer is a refund and a lost commission.",
+            "Prices change constantly. Don't print prices on pins; let the product page show the current figure.",
+            "Quality varies by seller. Pin products with clear photos, detailed descriptions and review history — and describe them as what they are, not as premium brands.",
+            "Disclose affiliate links on pins and pages, every time, per Pinterest policy and regulator guidance."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cookie and commission reality",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Portals' cookie is around 30 days (confirm the current figure in your account), so a saved pin can still earn weeks later — a genuine advantage on Pinterest, where saves are 'buy later' behaviour. Commission rates vary by product category and change over time; Portals shows current rates per category, and this guide deliberately prints none — a rate quoted here would be stale within months. Judge the program on your own dashboard: clicks, orders, and effective earnings per hundred outbound clicks."
+        }
+      ]
+    },
+    {
+      "heading": "Amazon vs AliExpress for Pinterest",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Amazon: trusted catalogue, fast shipping, ~24-hour cookie, strict traffic-source rules — best via your own website ([Amazon guide](/guides/amazon-associates-pinterest/)). AliExpress: visual low-price finds, ~30-day cookie, slower shipping, listing churn — best for gadget/home niches where the product is the content. Many Pinterest affiliates run both: Amazon for trust-and-speed products, AliExpress for visual finds. The [affiliate overview](/guides/pinterest-affiliate-marketing-guide/) compares the wider field."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How long is the AliExpress affiliate cookie?",
+      "answer": "Around 30 days — confirm the current figure in Portals, as terms change. It's substantially longer than Amazon's ~24 hours, which suits save-now-buy-later Pinterest behaviour."
+    },
+    {
+      "question": "Can I pin AliExpress affiliate links directly?",
+      "answer": "Pinterest allows affiliate links with disclosure; Portals' own terms govern its links. We recommend pins → your own page → Portals links for control and measurement. Check current Portals terms before pinning."
+    },
+    {
+      "question": "What products work best from AliExpress on Pinterest?",
+      "answer": "Visual problem-solvers: kitchen tools, organisers, lighting, small gadgets — products whose value is obvious in one image. Our top pin-click earners are exactly this category."
+    },
+    {
+      "question": "Are AliExpress commissions reliable?",
+      "answer": "Commissions depend on completed, non-refunded orders and current category rates in Portals. Judge on your own dashboard over months, not on advertised maximums."
+    }
+  ],
+  "key_takeaways": [
+    "Portals fits visual, low-price niches; ~30-day cookie suits Pinterest's save-later behaviour.",
+    "Signup via portals.aliexpress.com; read current terms there — rates and cookies change.",
+    "Workflow: product page on your site (with disclosure) → fresh pins → track both dashboards.",
+    "Honesty rules: shipping times, changing prices, variable quality — say so on the page.",
+    "Run Amazon and AliExpress side by side if your niche supports both."
+  ],
+  "sources": [
+    {
+      "label": "AliExpress Portals",
+      "url": "https://portals.aliexpress.com/"
+    },
+    {
+      "label": "FTC Endorsement Guides",
+      "url": "https://www.ftc.gov/influencers"
+    },
+    {
+      "label": "Pinterest Help Center",
+      "url": "https://help.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Commercial and Branded Content Guidelines",
+      "url": "https://policy.pinterest.com/en/commercial-and-branded-content-guidelines"
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "order": 8,
+  "slug": "pinterest-seo-guide",
+  "category": "pinterest-seo",
+  "title": "Pinterest SEO Guide: Keywords, Titles, Boards and Fresh Pins",
+  "meta_title": "Pinterest SEO Guide: Keywords, Titles & Boards",
+  "description": "Pinterest SEO explained: keyword-first titles, descriptions, boards, fresh pins and alt text — the complete system behind our growth, with real data.",
+  "excerpt": "Pinterest SEO is how pins get found: the right words in titles, descriptions, boards and image text. This is the complete system — the same one behind our account's move from 142 to 2,183 impressions.",
+  "read_mins": 11,
+  "sections": [
+    {
+      "heading": "Quick answer: Pinterest SEO in one paragraph",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest SEO means putting the exact words people search for into your pin titles, descriptions, board names, image text and alt text, so Pinterest can match your pins to searches — then publishing fresh pins consistently so the system has more chances to rank you. It is the highest-leverage skill on the platform: our account's impressions on pins to this website rose from 142 to 2,183 in a month once every pin carried its own keyword-first title. This guide is the full system, in the order to apply it."
+        }
+      ]
+    },
+    {
+      "heading": "How Pinterest search works",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest is a visual search engine. A user types a phrase — 'small kitchen gadgets', 'pinterest seo', 'student side hustle ideas' — and Pinterest returns pins whose text and image signals match that phrase, ranked by relevance, pin quality and freshness, and engagement history. Unlike a social feed, a pin does not need followers to rank; it needs to match. That is why a brand-new account with 1 follower (ours) can reach 10k monthly views: search does the distribution, not the audience."
+        }
+      ]
+    },
+    {
+      "heading": "Step 1: one keyword phrase per pin",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/seo-surfaces.svg",
+          "alt": "Diagram of the seven places Pinterest keywords go: pin title, pin description, board name, board description, image text, alt text, profile name and bio, plus the first save to the most relevant board.",
+          "caption": "The seven keyword surfaces. Pinterest matches pins to searches using all of them — the title carries the most weight, but the others are free relevance you control."
+        },
+        {
+          "type": "p",
+          "text": "Every pin targets one main search phrase — the words a real person would type. Find phrases with the free methods in the [keyword research guide](/guides/pinterest-keyword-research/): Pinterest search autocomplete, Pinterest Trends related terms, and the guided-search chips Pinterest shows under results. Specific beats broad: 'pinterest seo for beginners' is matchable; 'pinterest tips' is a crowd. Write the phrase down before you design anything — the title comes first, the image second."
+        }
+      ]
+    },
+    {
+      "heading": "Step 2: keyword-first titles",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Put the search phrase at the start of the title, then add the benefit or hook: 'Pinterest SEO: 5 Title Fixes That Get Pins Found'. The first characters carry the most weight in matching and in the feed, where titles truncate. Keep titles honest — a title that promises what the pin and page don't deliver earns opens without outbound clicks, the exact pattern our 366-impression, zero-visit pin showed. One distinct title per pin, always: our twelve duplicate titles earned zero clicks for weeks (see [which pins get clicks](/guides/which-pins-get-clicks/))."
+        }
+      ]
+    },
+    {
+      "heading": "Step 3: descriptions that support, not stuff",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Write 2–3 natural sentences that include the main phrase and close relatives — the words a searcher might use instead. Descriptions support matching for longer, specific searches; they are not a keyword dump. End with a clear reason to click through and the honest line about what the page contains. If the pin carries an affiliate link, the disclosure belongs here too — see the [affiliate guide](/guides/pinterest-affiliate-marketing-guide/) for the rules."
+        }
+      ]
+    },
+    {
+      "heading": "Step 4: boards named for searches",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Board names are ranking assets. Name each board the way people search — 'Pinterest SEO Tips', 'Small Kitchen Gadgets' — not with cute or personal labels. Write board descriptions with the same keyword discipline, and save each new pin to its single most relevant board first; that first save is a strong topical signal. Keep boards focused: a handful of sharp boards beats dozens of overlapping ones. How many boards to start with, sections versus separate boards, and what to do with old boards is covered in the [board strategy guide](/guides/pinterest-board-strategy/)."
+        }
+      ]
+    },
+    {
+      "heading": "Step 5: image text and alt text",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest reads the text on your pin image, and so do people scrolling muted feeds. Put the key phrase or a short readable version of it on the image itself — large enough to read at thumbnail size. Then write alt text: a plain, accurate description of the image including the topic. Alt text is an accessibility feature first and a relevance signal second; write it for a person who cannot see the image, and the keyword takes care of itself."
+        }
+      ]
+    },
+    {
+      "heading": "Step 6: fresh pins, consistently",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ranking favours fresh pins — new images, or the same destination with a genuinely new design and title. A steady rhythm of fresh pins gives Pinterest new evidence daily and covers more distinct searches. Our routine is 3 fresh video pins a day at fixed times; the [pin strategy guide](/guides/pinterest-pin-strategy/) explains how to choose and batch your own rhythm. Fresh does not mean frantic: near-identical repeats compete with your own pins and can read as spam."
+        }
+      ]
+    },
+    {
+      "heading": "Step 7: link to the exact page",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Every pin links to the specific page it promises — the guide, product or post — never your homepage. Exact-page links convert pin clicks into outbound clicks; homepage links waste them. This was one of our own early mistakes: pins linked to the homepage earned impressions while the outbound clicks stayed at zero. Match the page's title to the pin's promise, and the click has somewhere honest to land."
+        }
+      ]
+    },
+    {
+      "heading": "Step 8: measure and iterate monthly",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Once a month, open [Analytics](/guides/pinterest-analytics-explained/), sort Top Pins by outbound clicks, and list the titles and topics that sent visitors. Next month's pins should be more like those — distinct titles, same proven demand. Check impressions for distribution health, pin-click rate for image/title quality, and saves for keep-worthiness. Change one variable at a time so you know what worked. Our public log of exactly this process is [Our Pinterest Results](/guides/our-pinterest-results/). One prerequisite for domain-level numbers: your website must be claimed, so Pinterest attributes pins from your domain to you — see [how to claim your website on Pinterest](/guides/claim-website-pinterest-rich-pins/)."
+        }
+      ]
+    },
+    {
+      "heading": "Pinterest SEO checklist",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Element",
+            "Rule",
+            "Common mistake"
+          ],
+          "rows": [
+            [
+              "Pin title",
+              "Search phrase first, then benefit",
+              "Clever titles with no searchable words"
+            ],
+            [
+              "Description",
+              "Natural sentences, related phrases",
+              "Keyword stuffing or empty descriptions"
+            ],
+            [
+              "Board name",
+              "Reads like a search",
+              "Cute/personal board names"
+            ],
+            [
+              "Image text",
+              "Readable at thumbnail size",
+              "Tiny text or no text at all"
+            ],
+            [
+              "Alt text",
+              "Accurate description incl. topic",
+              "Left blank"
+            ],
+            [
+              "Freshness",
+              "New design + new title per pin",
+              "Re-pinning identical images"
+            ],
+            [
+              "Destination",
+              "Exact page promised",
+              "Homepage links"
+            ],
+            [
+              "Rhythm",
+              "Fixed daily/weekly schedule",
+              "Bursts, then silence"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "This table is the summary. The full tick-box version — setup, keywords, pin, board, publish and review checks you run before every publish and on review days — lives on the [Pinterest SEO checklist](/guides/pinterest-seo-checklist/) page. This guide teaches the system and why each rule matters; the checklist is the audit routine that makes sure you actually applied it."
+        }
+      ]
+    },
+    {
+      "heading": "Watch: our video on this",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We publish one short video per guide on our YouTube channel. This is the one for this guide — and our best-performing video so far."
+        },
+        {
+          "type": "video",
+          "youtube_id": "sNXKQqr-gR4",
+          "title": "Pinterest Profile for Students: 2 Places Beginners Must Fix in 2026 (No Website Needed)",
+          "caption": "Our most-watched video (about 875 views by 1 December 2026): your profile is a search result too — the two places beginners must fix first. It links back to this guide."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is Pinterest SEO different from Google SEO?",
+      "answer": "Yes. Pinterest SEO matches pins to searches inside Pinterest; Google SEO ranks web pages. The keyword discipline transfers, but titles, boards and fresh pins are Pinterest-specific levers."
+    },
+    {
+      "question": "How many keywords should a pin title have?",
+      "answer": "One main phrase, placed first. Related phrases belong in the description. Stuffing titles with unrelated keywords weakens relevance."
+    },
+    {
+      "question": "Do hashtags help Pinterest SEO?",
+      "answer": "Marginally at best. A few relevant hashtags are harmless, but titles and descriptions carry the matching. Never let hashtags substitute for a keyword-first title."
+    },
+    {
+      "question": "How long does Pinterest SEO take to work?",
+      "answer": "Pins rank slowly — weeks, sometimes longer. Our impressions climbed across the first month of daily keyworded pins. Judge at 30–90 days, monthly."
+    },
+    {
+      "question": "Can I rank on Pinterest with no followers?",
+      "answer": "Yes. Search-driven distribution does not require an audience. Our account reached 10k monthly views with 1 follower."
+    }
+  ],
+  "key_takeaways": [
+    "One search phrase per pin, keyword-first in the title — this is the core of Pinterest SEO.",
+    "Boards are ranking assets: name them for searches, save each pin to its most relevant board first.",
+    "Fresh pins on a fixed rhythm; distinct title for every pin, even to the same page.",
+    "Link to the exact page promised — homepage links waste clicks.",
+    "Measure monthly by outbound clicks; iterate one variable at a time."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Business",
+      "url": "https://business.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Help Center",
+      "url": "https://help.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Trends",
+      "url": "https://trends.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Help Center — Pin performance and distribution",
+      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+    },
+    {
+      "label": "Pinterest Help Center — Review Pin specs",
+      "url": "https://help.pinterest.com/en/article/review-pin-specs"
+    },
+    {
+      "label": "Pinterest Help Center — Create a Pin from an image or video",
+      "url": "https://help.pinterest.com/en/article/create-a-pin-from-an-image-or-video"
+    },
+    {
+      "label": "Google Search Central — SEO Starter Guide",
+      "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+    }
+  ]
+}

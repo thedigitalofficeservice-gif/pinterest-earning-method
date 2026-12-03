@@ -1,0 +1,235 @@
+{
+  "order": 10,
+  "slug": "pinterest-mistakes-to-avoid",
+  "category": "pinterest-growth",
+  "title": "12 Pinterest Mistakes Beginners Make (Including Ours)",
+  "meta_title": "12 Pinterest Mistakes + Shadowban: What Kills Reach",
+  "description": "12 Pinterest mistakes beginners make — plus Pinterest shadowban: can Pinterest shadowban you, how to check, and how to recover reach with real data.",
+  "excerpt": "We made most of these ourselves: twelve pins with one title, homepage links, content nobody saved. Here are the 12 mistakes, what each cost us, and the fix for each.",
+  "read_mins": 10,
+  "sections": [
+    {
+      "heading": "Quick answer: the mistakes are boring, and that's good news",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Beginner Pinterest mistakes are rarely dramatic. They are quiet, structural things: titles nobody searches for, links to the wrong page, identical pins competing with each other, content that earns opens but never saves. We know because our account made them — twelve pins with one duplicate title earned zero clicks for weeks; homepage links wasted early traffic; 36 pins produced 0 saves. Every mistake below is paired with the fix, and where we have data, the data is shown. Work through them in order; the first three cost beginners the most."
+        }
+      ]
+    },
+    {
+      "heading": "Mistake 1: titles nobody searches for",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A clever title with no searchable words is invisible. Pinterest matches pins to searches using the words in your title first. Fix: one search phrase per pin, placed first, found through [keyword research](/guides/pinterest-keyword-research/) — not invented at the keyboard."
+        }
+      ]
+    },
+    {
+      "heading": "Mistake 2: duplicate titles on many pins",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/duplicate-titles.svg",
+          "alt": "Diagram of our duplicate-title mistake: 12 pins sharing one identical title earned 105 impressions combined and 0 clicks in our 12 November 2026 audit.",
+          "caption": "Our own mistake, from our 12 November 2026 audit: 12 pins, one title, 105 impressions, zero clicks. Pinterest had one phrase to match, twelve times."
+        },
+        {
+          "type": "p",
+          "text": "Our twelve identical 'How to Earn Money with Pinterest' titles competed for one search instead of covering twelve. They earned zero clicks in their first weeks (four eventually earned one outbound click each — time, not editing, did that). Fix: every pin gets its own distinct keyword-first title, even when several pins point to the same page."
+        }
+      ]
+    },
+    {
+      "heading": "Mistake 3: linking pins to your homepage",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A pin promises something specific; a homepage delivers everything in general. The mismatch kills outbound clicks — the rarest, most valuable step in the funnel. Our early homepage-linked pins earned impressions while outbound clicks sat at zero. Fix: link every pin to the exact page it promises, and make that page's title match the promise."
+        }
+      ]
+    },
+    {
+      "heading": "Mistake 4: content nobody saves",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Saves are Pinterest's 'worth keeping' signal, and our first 36 pins to this website earned 0. Announcements and opinions get opened; checklists, steps and references get saved. Fix: build save-worthy formats into your mix — numbered steps, comparisons, templates, 'start here' roadmaps — and watch the saves column monthly."
+        }
+      ]
+    },
+    {
+      "heading": "Mistake 5: one repeated visual style",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When every pin looks identical, the account reads as one repeated template and viewers stop seeing individual pins. We diagnosed our own flat early results partly this way and now rotate visual styles across pins. Fix: keep a recognisable family resemblance, but vary layout, colour emphasis and format (image, video, checklist) across the week."
+        }
+      ]
+    },
+    {
+      "heading": "Mistake 6: judging results daily",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pins rank slowly. Daily analytics on a new account is mostly noise, and reacting to it — deleting pins, changing everything — destroys the evidence you need. Several of our pins earned their first click weeks after publishing, untouched. Fix: weekly schedule checks, monthly decisions. See [how to read analytics](/guides/pinterest-analytics-explained/)."
+        }
+      ]
+    },
+    {
+      "heading": "Mistake 7: choosing a niche without checking demand",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Our first niche (gym products) had almost no Pinterest search demand — [Pinterest Trends](/guides/pinterest-trends-niche-research/) showed it in minutes, after we'd already started. Fix: check demand in Trends and autocomplete before creating anything. Demand first, content second."
+        }
+      ]
+    },
+    {
+      "heading": "Mistake 8: bursty pinning, then silence",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Fifty pins in a weekend followed by three quiet weeks teaches Pinterest nothing consistent and exhausts you. Fix: a fixed rhythm you can hold for 90 days — ours is 3 fresh pins a day; yours can be 1. The [pin strategy guide](/guides/pinterest-pin-strategy/) covers batching."
+        }
+      ]
+    },
+    {
+      "heading": "Mistake 9: ignoring board names",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Boards named like personal folders ('My stuff', 'Ideas') carry no searchable words. Boards are ranking assets: name them for searches, write keyworded descriptions, and save each pin to its most relevant board first."
+        }
+      ]
+    },
+    {
+      "heading": "Mistake 10: pinning affiliate links without checking program rules",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Each affiliate program sets its own rules about Pinterest traffic and disclosure. Pinning first and checking later risks rejected commissions or a closed account. Fix: read the program's own terms before the first pin, and disclose on every pin. The [affiliate guide](/guides/pinterest-affiliate-marketing-guide/) has the checklist."
+        }
+      ]
+    },
+    {
+      "heading": "Mistake 11: expecting income before traffic",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Every earning route needs outbound clicks first. Our first month produced 9 — proof the chain works, not an income. Beginners who monetise before traffic exists optimise for an audience of zero. Fix: build impressions → clicks → visits first (the [growth roadmap](/guides/how-to-grow-on-pinterest/)), then add ONE earning route."
+        }
+      ]
+    },
+    {
+      "heading": "Mistake 12: copying competitors' income claims",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Pinterest niche is full of earnings screenshots and 'I made $X' titles. Copying that style without the results is both dishonest and unnecessary — honest process content ranks too, and it survives scrutiny. Fix: publish what you can prove. Our [results page](/guides/our-pinterest-results/) shows the standard we hold ourselves to."
+        }
+      ]
+    },
+    {
+      "heading": "The pattern underneath all twelve",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Every mistake above is a mismatch: between title and search, pin and page, content and save-intent, niche and demand, effort and timeline. Pinterest rewards alignment — the right words, the right page, the right format, sustained. Fix alignment first; volume second."
+        }
+      ]
+    },
+    {
+      "heading": "Pinterest shadowban: can Pinterest shadowban you?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Beginners often ask whether Pinterest has 'shadowbanned' them when impressions stay low. Honest answer: Pinterest does not publish a shadowban checker or confirm shadowbans as a named penalty, and there is no official tool that tells you your account is shadowbanned. What does exist is ordinary low distribution: a new account, weak keyword matching and unproven content all earn small numbers at first. Our own account is the example — 10,637 impressions across 30 October to 29 November 2026 with zero policy warnings and no evidence of any hidden penalty; the low numbers traced back to the twelve mistakes above, not to a ban."
+        },
+        {
+          "type": "p",
+          "text": "Self-check before assuming a shadowban: (1) search for your pin's exact title while logged out — if the pin appears, it is indexed and distributable; (2) read the trend, not the day — a slow start that grows is a cold start, while a sudden cliff after a policy email is different; (3) check your email and account notices for any actual policy message from Pinterest; (4) audit the funnel — impressions without clicks usually means image or title, not suppression. If all four checks are clean, the fix is the same boring work: keyword-first titles, exact-page links, save-worthy formats, steady rhythm. See [how to read analytics](/guides/pinterest-analytics-explained/) for the numbers to watch. A real suspension is a different thing entirely — you meet it at the login screen, with a notice or error, and your pins and boards are gone; if that is what you are looking at, the [suspension guide](/guides/pinterest-account-suspended/) covers diagnosis and the official appeal routes, while this page covers prevention."
+        }
+      ]
+    },
+    {
+      "heading": "Watch: our video on this",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We publish one short video per guide on our YouTube channel. This is the one for this guide."
+        },
+        {
+          "type": "video",
+          "youtube_id": "2O1NxuX4UD0",
+          "title": "Pinterest Shadowban? 60-Second Self-Check",
+          "caption": "Our video on the shadowban question covered at the end of this guide: a 60-second self-check before you panic. Most 'shadowbans' are testing, keywords or time."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the biggest beginner mistake on Pinterest?",
+      "answer": "Titles with no searchable words. Without keyword matching, nothing else gets a chance to work. Fix titles first, then links, then rhythm."
+    },
+    {
+      "question": "I made these mistakes already. Is my account damaged?",
+      "answer": "Almost certainly not permanently. Our duplicate-title pins eventually earned clicks untouched. Fix future pins; leave the library intact and let time work."
+    },
+    {
+      "question": "Should I delete underperforming pins?",
+      "answer": "Generally no. Pins get placed slowly, and deleting removes their chance. Exceptions: pins that violate policy or link to dead pages — fix or remove those."
+    },
+    {
+      "question": "How do I know which mistake is hurting me most?",
+      "answer": "Read the funnel: low impressions → relevance/freshness; impressions without pin clicks → image/title; pin clicks without outbound → destination mismatch; clicks without saves → content format."
+    },
+    {
+      "question": "Can Pinterest shadowban you?",
+      "answer": "Pinterest does not confirm shadowbans or offer a checker. Low impressions on a new account are almost always a cold start plus fixable mistakes — keywordless titles, wrong links, unsaveable content. Our account earned 10,637 impressions in its first month with no policy warnings at all."
+    },
+    {
+      "question": "How do I check if I'm shadowbanned on Pinterest?",
+      "answer": "Search your pin's exact title while logged out (appearing means it is indexed), watch the monthly trend instead of daily noise, and check email/account notices for a real policy message. If those are clean, fix titles, links and rhythm — that is where reach is actually lost."
+    }
+  ],
+  "key_takeaways": [
+    "Keywordless titles, duplicate titles and homepage links cost beginners the most — we have the data.",
+    "0 saves across 36 pins: content must be worth keeping, not just worth opening.",
+    "Check niche demand in Trends before creating anything.",
+    "Judge monthly, not daily; pins earn clicks weeks later, untouched.",
+    "Every mistake is a mismatch — fix alignment first, volume second."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Help Center",
+      "url": "https://help.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Business",
+      "url": "https://business.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Trends",
+      "url": "https://trends.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Community Guidelines",
+      "url": "https://policy.pinterest.com/en/community-guidelines-2025"
+    },
+    {
+      "label": "Pinterest Help Center — Prevent rate limit blocks",
+      "url": "https://help.pinterest.com/en/article/rate-limit-blocks"
+    },
+    {
+      "label": "Pinterest Help Center — Account deactivation",
+      "url": "https://help.pinterest.com/en/article/account-suspension"
+    },
+    {
+      "label": "Pinterest Help Center — Pin performance and distribution",
+      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+    }
+  ]
+}

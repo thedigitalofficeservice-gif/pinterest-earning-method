@@ -1,0 +1,190 @@
+{
+  "order": 26,
+  "slug": "pinterest-affiliate-disclosure",
+  "category": "pinterest-earning",
+  "title": "Pinterest Affiliate Disclosure: Rules, Wording and Placement",
+  "meta_title": "Pinterest Affiliate Disclosure: Rules & Wording",
+  "description": "Pinterest affiliate disclosure rules in plain English: when you must disclose, the exact wording that works, where it goes on a pin, and what fails — from FTC and Pinterest sources.",
+  "excerpt": "If a pin can earn you money, the reader has to know before they click. Here are the disclosure rules from the FTC and Pinterest, the wording that passes, and where it belongs on a pin.",
+  "read_mins": 9,
+  "sections": [
+    {
+      "heading": "Quick answer: if money could change hands, say so on the pin",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Disclosure is required whenever you have a connection to what you recommend that your audience would not expect and that could affect how they judge the recommendation — an affiliate commission, a payment, a free or discounted product, or a paid partnership. The US Federal Trade Commission (FTC) calls this a 'material connection', and its guidance is explicit that pins count as endorsements. Pinterest's own Commercial and Branded Content Guidelines say the same thing from the platform side: be transparent about the commercial nature of your content, and paid partnerships must include a clear disclosure such as #ad or Pinterest's paid partnership label. The disclosure goes with the endorsement itself — on the pin, where people see it before they click — in plain words like 'I earn a commission if you buy through this link.' This page explains the rules across programs; the [affiliate marketing guide](/guides/pinterest-affiliate-marketing-guide/) covers the method, and the [Amazon guide](/guides/amazon-associates-pinterest/) covers Amazon's program rules. This page is general information, not legal advice — the official sources linked below are the authority, and rules change."
+        }
+      ]
+    },
+    {
+      "heading": "When disclosure is required",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The FTC's test is whether a significant minority of your audience would evaluate your recommendation differently if they knew about the connection. If yes, disclose. In practice, on Pinterest that means:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Affiliate links: you earn a commission if someone buys through your link — the classic case, and the one most pins involve.",
+            "Paid partnerships: a brand paid or otherwise incentivised you to create or save the content.",
+            "Free or discounted products: a brand sent you something to review or feature — disclose even if they did not ask you to post about that specific product.",
+            "Other perks and relationships: discounts, contest entries, early access, employment, or a family/personal connection to the brand.",
+            "Your own products: if the pin promotes something you sell, say so plainly — readers should not have to guess that the recommendation and the shop are the same person."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Two common misunderstandings the FTC addresses directly: disclose even if you believe your opinion is unbiased, and do not assume your followers already know. If you bought a product yourself and have no brand relationship, no disclosure is needed — the rule is about connections, not about mentioning products."
+        }
+      ]
+    },
+    {
+      "heading": "The standard: clear and conspicuous",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The FTC's Endorsement Guides (revised 2023) define 'clearly and conspicuously' as difficult to miss — easily noticeable — and easily understandable by ordinary consumers. Three practical consequences follow. First, placement: the disclosure sits with the endorsement message itself, not only on a profile or About page, not at the end where it needs a MORE click to be seen, and not mixed into a group of hashtags. Second, medium: a visual endorsement needs a visual disclosure, an audible one needs an audible disclosure, and if your endorsement is both, disclose both ways. Third, language: simple, unambiguous words — 'advertisement', 'ad', 'sponsored', or a plain sentence — not vague shorthand like 'sp', 'spon', 'collab', or a stand-alone 'thanks' or 'ambassador'. The disclosure should also be in the same language as the endorsement."
+        }
+      ]
+    },
+    {
+      "heading": "Where it goes on a pin",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/disclosure-places.svg",
+          "alt": "Diagram of where affiliate disclosure belongs: on the pin itself before the click, at the top of the page, in your own clear words, every time.",
+          "caption": "Disclosure placement that passes: visible before the click, in plain words, on every pin and page that can earn you money."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Pin description, early: the first or second sentence, before the reader has to expand anything. The FTC's guiding principle is that the closer the disclosure is to the recommendation, the better — a disclosure separated from the link may never be connected to it.",
+            "On the image, when the image itself is the endorsement: if your pin creative recommends the product, superimpose the disclosure on the image so it is readable at the size people actually see.",
+            "Paid partnership label, for brand partnerships: Pinterest's tool (applied in the app under advanced settings when you create the pin) tags one brand partner, who approves or declines the tag. It cannot be added after publishing. Pinterest's guidelines treat #ad and the label as alternative clear disclosures for partnerships — but the FTC warns not to assume a platform's disclosure tool is good enough on its own, so use the label in addition to your own words, not instead of them.",
+            "Landing page, near the links: if the pin sends people to your own page, that page needs its own disclosure where readers will see it before acting on the links — a disclosure only in a footer or on a separate page is easy to miss. Our own site keeps a standing [affiliate disclosure page](/affiliate-disclosure/) as an example, but the point-of-link disclosure still does the real work.",
+            "Video pins, inside the video: the FTC says the disclosure belongs in the video itself, not only in the description uploaded with it, and viewers are more likely to notice it when it is both spoken and shown on screen — some watch without sound, others miss superimposed text."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Wording that works — and wording that doesn't",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The FTC gives the model sentence for affiliates: 'I get commissions for purchases made through links in this post.' Adapted for a pin: 'Affiliate link — I earn a commission if you buy through this pin, at no extra cost to you.' The FTC also says 'paid link' placed right next to an affiliate link should be adequate. What does not work, per the FTC's own Q&A:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "'Affiliate link' by itself: consumers might not understand it means you are paid for purchases through the link.",
+            "'Commissionable link': probably not a clear disclosure.",
+            "A 'buy now' button with no words: not adequate.",
+            "Vague hashtags and shorthand: #partner, #ambassador, #collab, 'sp', 'spon', or a lone 'thanks' — ambiguous, and ambiguous fails.",
+            "A disclosure buried in a hashtag stack, after the fold, or only on your profile page: likely to be missed, which is the definition of failing the standard."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Amazon adds its own layer: the Associates Operating Agreement requires you to clearly and prominently state 'As an Amazon Associate I earn from qualifying purchases' on your site or other authorised locations. That sentence is Amazon's requirement on top of the FTC standard, not a replacement for pin-level disclosure — the [Amazon guide](/guides/amazon-associates-pinterest/) covers the full Amazon workflow."
+        }
+      ]
+    },
+    {
+      "heading": "What Pinterest adds on top",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest's Commercial and Branded Content Guidelines (last updated April 2025) require affiliates to follow the paid partnership guidelines: comply with applicable advertising laws, include a clear disclosure of the commercial nature of the content, operate generally one authentic account, keep affiliate content original and adding unique value, and be transparent about your links and how they behave — some shortener services are not supported, and a blocked link can be edited. Creating affiliate pins repetitively or in large volumes is treated as spam. If you reside in the European Economic Area, Pinterest additionally requires commercial content to include a clear disclosure of its commercial purpose using whatever functionality Pinterest makes available, such as a hashtag or label. Other countries have their own advertising regulators and rules — check the guidance that applies where you live and where your audience is; this page describes the US FTC position and Pinterest's platform rules."
+        }
+      ]
+    },
+    {
+      "heading": "Our own practice",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We run affiliate video pins ourselves: our WEXON account (@wexontech) publishes AliExpress affiliate video pins in a gadget niche, with the affiliate relationship disclosed in every video — the same standard described above, applied to our own content. This website carries a standing [affiliate disclosure](/affiliate-disclosure/) explaining how the site earns, and guides that mention programs link to the programs' official pages so readers can check current terms. We publish no income figures, because we have none to publish — disclosure is about honesty before the click, not about results after it. The [no-blog routes guide](/guides/make-money-on-pinterest-without-a-blog/) shows where disclosure sits when the pin links straight to a product instead of to your own page."
+        }
+      ]
+    },
+    {
+      "heading": "A pre-publish disclosure checklist",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Is there a material connection (commission, payment, free product, partnership, own product)? If yes, disclosure is required — no exceptions for 'my opinion is honest anyway'.",
+            "Is the disclosure on the pin itself, early in the description, in plain words an ordinary reader understands?",
+            "If the image or video is the endorsement, is the disclosure on the image / inside the video (spoken and shown for video)?",
+            "For a brand partnership, is the paid partnership label applied at creation — plus your own words?",
+            "Does the landing page carry its own disclosure before the links — and, for Amazon, the required Associates sentence?",
+            "Have you avoided the failures: hashtag stacks, vague terms, profile-only or footer-only disclosure, disclosure separated from the link?"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Run it on every pin, not once per account: the FTC's position is that each new endorsement without a disclosure could mislead viewers who never saw your earlier posts. Disclosure is per-pin hygiene, like the rest of the [SEO checklist](/guides/pinterest-seo-checklist/)."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I have to disclose affiliate links on Pinterest?",
+      "answer": "Yes. An affiliate commission is a material connection under the FTC's Endorsement Guides, and pins count as endorsements. Pinterest's guidelines also require transparency about the commercial nature of your content. Disclose on the pin itself, in plain words, before the click."
+    },
+    {
+      "question": "Is #ad enough on a pin?",
+      "answer": "#ad is an accepted disclosure term, and Pinterest lists it as a clear disclosure for paid partnerships. But placement still matters: it must be hard to miss — early, not buried in a hashtag stack — and for affiliate links a plain sentence ('I earn a commission if you buy through this link') is clearer than a hashtag alone. Don't rely on a platform tool by itself."
+    },
+    {
+      "question": "Does the paid partnership label replace my own disclosure?",
+      "answer": "No. Pinterest's label is designed for brand partnerships (one tagged brand, applied at creation, brand approves the tag). The FTC explicitly warns not to assume a platform's disclosure tool is good enough — use it in addition to your own clear disclosure, not instead of it."
+    },
+    {
+      "question": "What if the brand only sent me a free product?",
+      "answer": "Disclose it. Free or discounted products and other perks are material connections even if the brand didn't ask you to post about that product. The FTC's example wording is simple: 'Thanks to [brand] for the free product' — placed where it's hard to miss."
+    },
+    {
+      "question": "Do these rules apply outside the US?",
+      "answer": "This page describes the US FTC position and Pinterest's platform rules. The FTC notes US law can apply to posts from abroad if they foreseeably affect US consumers, and other countries have their own regulators. Pinterest requires EEA creators to use its disclosure functionality. Check the guidance for your country — this page is general information, not legal advice."
+    }
+  ],
+  "key_takeaways": [
+    "Commission, payment, free product or partnership = material connection = disclose, on the pin, before the click.",
+    "Standard: difficult to miss and easily understood — early in the description, plain words, same medium as the endorsement.",
+    "'I earn a commission if you buy through this link' works; 'affiliate link' alone, 'commissionable link', #partner and buried hashtags do not.",
+    "Paid partnership label supplements your own disclosure; it does not replace it. Amazon adds its own required sentence.",
+    "Per pin, every pin — a profile or footer disclosure alone is not enough. General information, not legal advice."
+  ],
+  "sources": [
+    {
+      "label": "FTC Disclosures 101 for Social Media Influencers",
+      "url": "https://www.ftc.gov/influencers"
+    },
+    {
+      "label": "FTC's Endorsement Guides: What People Are Asking",
+      "url": "https://www.ftc.gov/tips-advice/business-center/guidance/ftcs-endorsement-guides-what-people-are-asking"
+    },
+    {
+      "label": "Pinterest Commercial and Branded Content Guidelines",
+      "url": "https://policy.pinterest.com/en/commercial-and-branded-content-guidelines"
+    },
+    {
+      "label": "Pinterest Help: Paid partnerships for creators",
+      "url": "https://help.pinterest.com/business/article/paid-partnerships-for-creators"
+    },
+    {
+      "label": "Amazon Associates Operating Agreement",
+      "url": "https://affiliate-program.amazon.com/help/operating/agreement/"
+    },
+    {
+      "label": "FTC — .com Disclosures: four key points (summary)",
+      "url": "https://www.ftc.gov/business-guidance/blog/2013/03/ftc-reboots-com-disclosures-four-key-points-one-possible-way-bypass-issue-altogether"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+#
+# Sveltia CMS configuration for Pinterest Earning Method.
+# Content lives as JSON files in src/content/ and is rendered by src/build.py.
+# Saving in this panel commits to GitHub; the host (Cloudflare Pages) rebuilds
+# the site automatically. See README.md in the repo root for details.
+
+backend:
+  name: github
+  repo: thedigitalofficeservice-gif/pinterest-earning-method
+  branch: main
+
+# Uploaded images are committed to src/assets/ and served from /assets/img/
+# (build.py copies src/assets/* to dist/assets/img/).
+media_folder: src/assets
+public_folder: /assets/img
+
+collections:
+  # ------------------------------------------------------------------ guides
+  - name: guides
+    label: Guides
+    label_singular: Guide
+    folder: src/content/guides
+    format: json
+    create: true
+    identifier_field: slug
+    slug: "{{slug}}"
+    summary: "{{title}}"
+    sortable_fields: [order, title]
+    fields:
+      - name: order
+        label: Display order
+        widget: number
+        value_type: int
+        hint: Lower numbers appear first (guides index, feed, llms.txt). Existing guides use 0–29.
+      - name: slug
+        label: Slug (URL)
+        widget: string
+        pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', 'Lowercase letters, numbers and hyphens only']
+        hint: The guide's URL is /guides/<slug>/. NEVER change the slug of an existing guide — it would change the URL and break links and indexing.
+      - name: category
+        label: Category
+        widget: select
+        options:
+          - { label: Pinterest Growth, value: pinterest-growth }
+          - { label: Pinterest Analytics & Real Data, value: pinterest-analytics }
+          - { label: Pinterest SEO & Keywords, value: pinterest-seo }
+          - { label: Pinterest Strategy & Setup, value: pinterest-strategy }
+          - { label: Earning With Pinterest (Honest), value: pinterest-earning }
+      - { name: title, label: Title (H1), widget: string }
+      - { name: meta_title, label: Meta title (browser tab / search result), widget: string }
+      - { name: description, label: Meta description, widget: text }
+      - { name: excerpt, label: Excerpt (cards, feed, search), widget: text }
+      - name: read_mins
+        label: Reading time (minutes)
+        widget: number
+        value_type: int
+      - &sections_field
+        name: sections
+        label: Sections
+        widget: list
+        summary: "{{heading}}"
+        fields:
+          - { name: heading, label: Section heading (H2), widget: string }
+          - name: blocks
+            label: Blocks
+            widget: list
+            types:
+              - name: p
+                label: Paragraph
+                widget: object
+                summary: "{{text}}"
+                fields:
+                  - { name: text, label: Text, widget: text, hint: 'Links: write [link text](/guides/some-guide/) — the build turns them into links.' }
+              - name: h3
+                label: Sub-heading (H3)
+                widget: object
+                fields:
+                  - { name: text, label: Text, widget: string }
+              - name: ul
+                label: Bullet list
+                widget: object
+                fields:
+                  - { name: items, label: Items, widget: list }
+              - name: ol
+                label: Numbered list
+                widget: object
+                fields:
+                  - { name: items, label: Items, widget: list }
+              - name: callout
+                label: Callout box
+                widget: object
+                fields:
+                  - { name: title, label: Title, widget: string }
+                  - { name: text, label: Text, widget: text }
+              - name: table
+                label: Table
+                widget: object
+                fields:
+                  - { name: headers, label: Column headers, widget: list }
+                  - name: rows
+                    label: Rows (one list per row, same number of cells as headers)
+                    widget: list
+                    field: { name: row, label: Row cells, widget: list }
+              - name: img
+                label: Image
+                widget: object
+                fields:
+                  - { name: src, label: Image, widget: image }
+                  - { name: alt, label: Alt text (describe the image), widget: string }
+                  - { name: caption, label: Caption, widget: text }
+              - name: video
+                label: YouTube video (click-to-load)
+                widget: object
+                fields:
+                  - { name: youtube_id, label: YouTube video ID, widget: string, hint: 'The ID only, e.g. dQw4w9WgXcQ — not the full URL.' }
+                  - { name: title, label: Video title, widget: string }
+                  - { name: caption, label: Caption, widget: text }
+              - name: html
+                label: Raw HTML (advanced — calculator etc.)
+                widget: object
+                fields:
+                  - { name: html, label: HTML, widget: code, default_language: html }
+      - &faqs_field
+        name: faqs
+        label: FAQs
+        widget: list
+        required: false
+        summary: "{{question}}"
+        fields:
+          - { name: question, label: Question, widget: string }
+          - { name: answer, label: Answer, widget: text }
+      - name: key_takeaways
+        label: Key takeaways
+        widget: list
+        required: false
+      - name: sources
+        label: Sources (official references)
+        widget: list
+        required: false
+        summary: "{{label}}"
+        fields:
+          - { name: label, label: Label, widget: string }
+          - { name: url, label: URL, widget: string }
+
+  # -------------------------------------------------------------- categories
+  - name: categories
+    label: Categories (topic hubs)
+    label_singular: Category
+    folder: src/content/categories
+    format: json
+    create: true
+    identifier_field: slug
+    slug: "{{slug}}"
+    summary: "{{name}}"
+    sortable_fields: [order, name]
+    fields:
+      - name: order
+        label: Display order
+        widget: number
+        value_type: int
+        hint: Lower numbers appear first in navigation. Existing categories use 0–4.
+      - name: slug
+        label: Slug (URL)
+        widget: string
+        pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', 'Lowercase letters, numbers and hyphens only']
+        hint: The hub URL is /<slug>/. NEVER change the slug of an existing category.
+      - { name: name, label: Name, widget: string }
+      - { name: tagline, label: Tagline, widget: string }
+      - { name: description, label: Description (meta + cards), widget: text }
+      - { name: meta_title, label: Meta title, widget: string }
+      - name: icon
+        label: Icon
+        widget: select
+        options: [pin, chart, search, book, briefcase]
+        hint: Built-in icon names used by the build. Ask before adding new ones.
+      - { name: points, label: Key points (hub card bullets), widget: list }
+      - *sections_field
+      - *faqs_field
+      - name: keep_learning
+        label: Keep learning (guide slugs)
+        widget: list
+        hint: Slugs of guides to feature at the bottom of the hub, e.g. pinterest-seo-guide.
+
+  # ------------------------------------------------------------------- pages
+  - name: pages
+    label: Pages (static)
+    label_singular: Page
+    folder: src/content/pages
+    format: json
+    create: true
+    identifier_field: slug
+    slug: "{{slug}}"
+    summary: "{{title}}"
+    sortable_fields: [order, title]
+    fields:
+      - name: order
+        label: Display order
+        widget: number
+        value_type: int
+        hint: Existing pages use 0–6. Note — a brand-new page also needs its URL added to the sitemap list in src/build.py before it appears in sitemap.xml.
+      - name: slug
+        label: Slug (URL)
+        widget: string
+        pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', 'Lowercase letters, numbers and hyphens only']
+        hint: The page URL is /<slug>/. NEVER change the slug of an existing page.
+      - { name: title, label: Title (H1), widget: string }
+      - { name: meta_title, label: Meta title, widget: string }
+      - { name: description, label: Meta description, widget: text }
+      - *sections_field
+
+  # ------------------------------------------------------------ site settings
+  - name: settings
+    label: Site settings
+    files:
+      - name: site
+        label: Site
+        file: src/content/site.json
+        format: json
+        fields:
+          - { name: name, label: Site name, widget: string }
+          - { name: short, label: Short name, widget: string }
+          - { name: tagline, label: Tagline, widget: string }
+          - name: base_url
+            label: Base URL (canonical domain)
+            widget: string
+            hint: Used for canonical URLs, sitemap and feed. Change only when the site's domain changes.
+          - { name: contact_email, label: Contact email, widget: string }
+          - { name: description, label: Site description, widget: text }

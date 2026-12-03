@@ -1,0 +1,64 @@
+{
+  "order": 6,
+  "slug": "start-here",
+  "title": "Start Here: Your First 90 Days on Pinterest",
+  "meta_title": "Start Here: Your First 90 Days on Pinterest",
+  "description": "New to Pinterest growth? Follow this order: set up correctly, check demand, learn SEO, publish fresh pins, and read your first results — with our real timeline.",
+  "sections": [
+    {
+      "heading": "Before day 1 — what you need",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "You need three things before the 90 days start: a free [Pinterest business account](/guides/pinterest-business-account-setup/), one niche checked against real demand in [Pinterest Trends](/guides/pinterest-trends-niche-research/), and a willingness to publish steadily for the full 90 days before judging anything. You do not need followers, a budget, or a finished website on day 1. What 90 days can show you is whether pins are earning impressions, pin clicks and outbound clicks that grow month over month — our account went from 142 impressions to 2,183 in its first month. What it cannot show you is a finished income: treat the first outbound clicks as proof the system works, not as the payoff."
+        }
+      ]
+    },
+    {
+      "heading": "The path, in order",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Set up correctly first: [business account + claimed website](/guides/pinterest-business-account-setup/) — free, and everything measurable depends on it. The claim itself is walked through in [how to claim your website on Pinterest](/guides/claim-website-pinterest-rich-pins/). Record your day-one baseline.",
+            "Validate your niche in [Pinterest Trends](/guides/pinterest-trends-niche-research/) — demand first, content second. (We dropped gym products for gadgets at exactly this step.)",
+            "Read the [growth roadmap](/guides/how-to-grow-on-pinterest/) so you know which numbers move in which order.",
+            "Learn [Pinterest SEO](/guides/pinterest-seo-guide/) and build your keyword list with the [free keyword methods](/guides/pinterest-keyword-research/). Then run the [Pinterest SEO checklist](/guides/pinterest-seo-checklist/) before every publish.",
+            "Publish fresh pins on a fixed rhythm for 90 days — see [pin strategy](/guides/pinterest-pin-strategy/). Link every pin to the exact page it promises.",
+            "Review [Analytics](/guides/pinterest-analytics-explained/) monthly: fix the weakest funnel step, double down on topics earning outbound clicks.",
+            "Only then add an earning route — [affiliate](/guides/pinterest-affiliate-marketing-guide/), [ads](/guides/google-adsense-pinterest-blog/), [products](/guides/sell-digital-products-pinterest/) or services — one at a time. The honest overview is [how to make money on Pinterest](/guides/how-to-make-money-on-pinterest/)."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What 'good' looks like at day 90",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "A focused account with keyworded boards and a steady publishing rhythm you actually kept.",
+            "Impressions growing month over month; pin clicks following; first outbound clicks arriving.",
+            "A list of your proven topics and phrases to double down on — from your own data, not guesses.",
+            "A clear picture of your weakest funnel step and one change planned for the next 90 days."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Learn from our numbers",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Our account's real results — impressions, clicks, video views, screenshots — are published monthly on [Our Pinterest Results](/guides/our-pinterest-results/), and the pin-by-pin lessons are in [which pins get clicks](/guides/which-pins-get-clicks/). Small numbers, honestly labelled. If your first month looks like ours did, you are on the normal curve."
+        },
+        {
+          "type": "video",
+          "youtube_id": "7b7rNVnRpuk",
+          "title": "Start Here: Your First 90 Days on Pinterest, Step by Step",
+          "caption": "Our video version of this page: the first 90 days on Pinterest, step by step — the same path, in under a minute."
+        }
+      ]
+    }
+  ]
+}

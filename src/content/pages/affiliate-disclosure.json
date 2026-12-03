@@ -1,0 +1,45 @@
+{
+  "order": 4,
+  "slug": "affiliate-disclosure",
+  "title": "Affiliate Disclosure",
+  "meta_title": "Affiliate Disclosure | Pinterest Earning Method",
+  "description": "How Pinterest Earning Method earns money: affiliate links, how they work, and our promise that recommendations are editorial, not paid placements.",
+  "sections": [
+    {
+      "heading": "How this site earns money",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In short: some links on this site earn us a commission if you buy something through them. It costs you nothing extra, and it never changes what we recommend."
+        },
+        {
+          "type": "p",
+          "text": "Last updated: November 2026. Pinterest Earning Method is free to read. To keep it that way, some links on this site are affiliate links. If you click one and make a purchase, we may earn a commission from the retailer or program — at no additional cost to you."
+        }
+      ]
+    },
+    {
+      "heading": "Our promise",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Recommendations are editorial: we explain how programs and tools work, including their drawbacks and limits.",
+            "No company can pay to be recommended or to have criticism removed.",
+            "Where a guide discusses a program we participate in, the guidance is the same guidance we would publish anyway: honest, with the rules and downsides included.",
+            "Affiliate links are identified in context on the pages where they appear, in line with FTC guidance and equivalent rules in other markets."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Programs we may link to",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "These include, among others, Amazon Associates, the AliExpress Affiliate Program (Portals), and other affiliate networks and marketplaces discussed in our guides. Each program's terms govern its links; Amazon's disclosure requirement in particular is noted in our Amazon guide. Questions about this disclosure: thedigitalofficeservice@gmail.com."
+        }
+      ]
+    }
+  ]
+}

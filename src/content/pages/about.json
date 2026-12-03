@@ -1,0 +1,104 @@
+{
+  "order": 0,
+  "slug": "about",
+  "title": "About Pinterest Earning Method",
+  "meta_title": "About Us | Pinterest Earning Method",
+  "description": "What Pinterest Earning Method is: a free site about growing on Pinterest with real data — our account's numbers, screenshots and honest standards.",
+  "sections": [
+    {
+      "heading": "What this website is",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest Earning Method is a free educational website about growing on Pinterest — impressions, pin clicks, outbound clicks, Pinterest SEO, niche research and honest analytics — and, once growth exists, the legitimate routes from traffic to income."
+        },
+        {
+          "type": "p",
+          "text": "What makes this site different is evidence. We run one real beginner Pinterest account (@wexontech) and publish what it actually does: every number on this site comes from our own Pinterest Analytics, labelled by scope and date, with screenshots on the [Our Pinterest Results](/guides/our-pinterest-results/) page. Where we have no data — income, for example — we say so instead of inventing figures."
+        }
+      ]
+    },
+    {
+      "heading": "Who is responsible for this site",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest Earning Method is published and maintained by Digital Office Services, the small online publishing business behind this website. Editorial responsibility for the accuracy of every guide rests with the publisher — there are no outside contributors, sponsored authors or paid placements behind the content."
+        },
+        {
+          "type": "p",
+          "text": "Pinterest Earning Method is an independent publication. It is not affiliated with or endorsed by Pinterest, Inc., Amazon, Alibaba, Google or any other company mentioned on this site."
+        },
+        {
+          "type": "p",
+          "text": "Questions, corrections and complaints about any page go to the publisher directly at thedigitalofficeservice@gmail.com (or via the [Contact page](/contact/)) and are answered by the publisher, not by an agency or a bot. If a correction changes a guide's substance, the guide's 'Last reviewed' date is updated with it."
+        }
+      ]
+    },
+    {
+      "heading": "Our editorial standards",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "No invented income figures, commission rates, statistics or success stories — ever.",
+            "Every number from our account is labelled with its scope (whole account vs pins to this website) and date range.",
+            "Where program terms change over time, we say so and point you to the official source.",
+            "No guaranteed-earnings language. Pinterest rewards skill and consistency, not luck, and we write like it.",
+            "Affiliate relationships are disclosed openly (see our Affiliate Disclosure page).",
+            "Guides are reviewed and updated as platforms change their rules and features."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How our guides are researched and written",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Every guide starts from primary sources: Pinterest's own documentation (Pinterest Help Center, Pinterest Business, Pinterest Trends), each program's official terms (for example the Amazon Associates Operating Agreement and the AliExpress Portals terms), regulator guidance such as the FTC's endorsement rules — and our own account's analytics, which we publish rather than summarise from memory."
+        },
+        {
+          "type": "p",
+          "text": "Each guide is written to a fixed structure: the quick answer, how it works, the steps, the rules that keep you safe, and the mistakes to avoid — including ours. Where a fact changes over time — commission structures, cookie windows, eligibility — the guide says so and points you to the official page instead of printing a number we cannot guarantee."
+        },
+        {
+          "type": "p",
+          "text": "We publish no income claims and no screenshots of earnings. The screenshots on this site are analytics screenshots — impressions, clicks, views — because traffic is the stage our account is honestly at."
+        }
+      ]
+    },
+    {
+      "heading": "How content is reviewed and updated",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Every guide carries a 'Last reviewed' date on the page itself.",
+            "Guides are re-checked when a platform announces a policy or feature change that affects them, and on a regular review cycle otherwise.",
+            "Our results page is updated monthly with new screenshots; previous months are never overwritten.",
+            "When a correction is made, the guide's reviewed date is updated — we do not silently rewrite history."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Report an error or outdated information",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Platforms change faster than any website can track perfectly. If you find a statement here that is outdated, incorrect, or unclear, please tell us via the [Contact page](/contact/) — include the page address and the sentence you are questioning. Accuracy reports are read first, and verified corrections are made in the next update of that guide."
+        }
+      ]
+    },
+    {
+      "heading": "Who this is for",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Beginners who want one clear starting point, and growing creators, bloggers and small businesses who want Pinterest to become a serious traffic channel. Our content is written for an international, English-speaking audience, with examples relevant to the US, UK, Canada, Australia and worldwide."
+        }
+      ]
+    }
+  ]
+}

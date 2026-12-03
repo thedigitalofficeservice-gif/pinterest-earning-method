@@ -1,0 +1,184 @@
+{
+  "order": 2,
+  "slug": "pinterest-trends-niche-research",
+  "category": "pinterest-strategy",
+  "title": "Pinterest Trends: How We Picked Our Niche (Gym to Gadgets)",
+  "meta_title": "Pinterest Trends: How We Picked Our Niche",
+  "description": "How to use Pinterest Trends to pick a niche: our real story of dropping gym products for gadgets after the data showed where the searches actually are.",
+  "excerpt": "We started with gym products. Pinterest Trends showed almost no demand there — and clear demand for gadgets. Here is how to read Trends, and the niche decision it changed for us.",
+  "read_mins": 8,
+  "sections": [
+    {
+      "heading": "Quick answer: check demand before you create anything",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest Trends is Pinterest's free tool that shows how search interest for a topic moves over time. Before you build content around a niche, search it there. When we did this with our first idea — gym products — the topic had essentially no presence: flat, tiny interest. Gadgets and home finds, by contrast, showed strong, steady demand. So we changed niche before investing months in the wrong one. That single check is the highest-value hour a beginner can spend, and this guide shows how to do it."
+        }
+      ]
+    },
+    {
+      "heading": "Our story: gym first, data second, gadgets third",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Our account did not start with a strategy. The first direction was gym products — a niche chosen because it sounded commercial, not because anyone had checked Pinterest demand for it. When we finally opened Pinterest Trends and searched gym-related terms, the interest was negligible: Pinterest users were simply not searching for that on this platform. Gadgets, kitchen tools and home finds told the opposite story — consistent search interest, the kind of visual, problem-solving products people plan purchases around. We moved the account's product work to gadgets. The lesson is not 'gadgets good, gym bad' — it is that the platform's own data should veto your first guess before you spend months on it."
+        },
+        {
+          "type": "p",
+          "text": "One related observation, labelled as observation: Pinterest's audience skews female in most published platform demographics, and categories like beauty, nails, home and crafts are visibly strong in Trends. Our own account's Audience Insights still shows 'Not enough data to display', so we cannot verify our audience split yet — we treat the female-majority point as a market observation to check in your own Analytics once Pinterest unlocks it, not as a fact about our account."
+        }
+      ]
+    },
+    {
+      "heading": "How to read Pinterest Trends",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Go to [Pinterest Trends](https://trends.pinterest.com/) and set the region to your target audience (we target US/UK/CA searches).",
+            "Search your candidate topic. Look at the shape over 12–24 months: steady, growing, seasonal, or flat-near-zero?",
+            "Compare two or three candidate topics side by side. Relative shape matters more than absolute numbers — Trends shows indexed interest, not raw search counts.",
+            "Check the related terms and rising searches for the topic: they reveal the exact phrases people use, which become your pin titles.",
+            "Note seasonal peaks. If interest spikes in specific months, plan to publish 6–10 weeks before the peak.",
+            "Cross-check in Pinterest's own search bar: type the topic and read the autocomplete suggestions — those are real searches, and they feed straight into [keyword research](/guides/pinterest-keyword-research/)."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What 'good demand' looks like",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/demand-shapes.svg",
+          "alt": "Schematic diagram of three Pinterest Trends demand shapes: growing, flat/steady, and seasonal — with the advice to publish 45–90 days before seasonal peaks.",
+          "caption": "The three shapes to look for in Pinterest Trends (schematic). Check your own topic's real curve before deciding anything."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pattern in Trends",
+            "What it means",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Steady interest all year",
+              "Evergreen demand",
+              "Safe core niche; publish consistently"
+            ],
+            [
+              "Clear seasonal spikes",
+              "Planned, predictable demand",
+              "Publish 6–10 weeks ahead of each peak"
+            ],
+            [
+              "Rising over 12–24 months",
+              "Growing topic",
+              "Good timing to enter early"
+            ],
+            [
+              "Flat and near-zero",
+              "Pinterest users don't search this here",
+              "Choose a different niche — this was gym for us"
+            ],
+            [
+              "Spiky and unpredictable",
+              "News/trend-driven",
+              "Hard to build a pin library on; avoid as a core niche"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "From niche to pins: what we did next",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Choosing gadgets from Trends data shaped everything after: boards named for gadget and home searches, pins built around problem-solving products, and titles written from the phrases Trends and autocomplete surfaced. The same method applies to content niches: this website's own topics were checked the same way before guides were written. Once the niche is chosen, the [best niches guide](/guides/best-niches-for-pinterest/) puts our choice in context, and [Pinterest SEO](/guides/pinterest-seo-guide/) turns the demand you found into pin titles."
+        }
+      ]
+    },
+    {
+      "heading": "Pinterest Predicts 2027: the annual forecast (official list lands 8 December 2026)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Once a year Pinterest publishes Predicts — its own forecast of the trends it expects to grow, built from the searches happening on Pinterest itself. The 2027 edition is scheduled for release on 8 December 2026. We are writing this section before that date on purpose: the method below is ready now, and the actual 2027 list will be added here once Pinterest publishes it. We do not guess trends — a forecast copied from a blog that also hasn't seen the list helps nobody."
+        },
+        {
+          "type": "p",
+          "text": "How to use Predicts when it lands: (1) read the official list on Pinterest's own Predicts page; (2) shortlist only the trends that fit your niche and that you can genuinely create for; (3) cross-check each one in Pinterest Trends to see whether searches are already moving; (4) publish 45–90 days ahead of the moment people act on the trend, because Pinterest planning happens weeks before the event. A trend you cannot pin about honestly for a month is not your trend, however exciting the headline."
+        },
+        {
+          "type": "callout",
+          "title": "Status of this section",
+          "text": "Prepared 3 December 2026. The official Pinterest Predicts 2027 list releases on 8 December 2026; this section will be updated with the real list — and what it means for beginners — after that date. Until then, treat any '2027 trends' list you see elsewhere as speculation."
+        }
+      ]
+    },
+    {
+      "heading": "Limits of the tool — honestly",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Trends shows relative interest, not exact search volumes. Use it to compare and to time, not to forecast traffic numbers.",
+            "Region matters: set it to your audience's region or you will optimise for the wrong searches.",
+            "Demand is necessary, not sufficient. A high-demand niche with brutal competition still needs a specific angle — a sub-topic, a format, a promise — to stand out.",
+            "Re-check yearly. Niches rise and fade; the tool that vetoed gym for us can veto your current niche later."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "When does Pinterest Predicts 2027 come out?",
+      "answer": "Pinterest's Predicts 2027 report is scheduled for release on 8 December 2026. This guide's Predicts section will be updated with the official list after that date — we don't publish guessed trends. Until then, use Pinterest Trends itself to check whether a topic's searches are already moving."
+    },
+    {
+      "question": "Is Pinterest Trends free?",
+      "answer": "Yes — it is Pinterest's own free tool at trends.pinterest.com. You may need to be signed in with a business account for full features."
+    },
+    {
+      "question": "How do I know if a niche is too small?",
+      "answer": "If the interest line sits flat near zero across 12–24 months and Pinterest's search autocomplete offers almost no related phrases, demand is too thin. That was our gym result."
+    },
+    {
+      "question": "Should I pick a niche I love or one with demand?",
+      "answer": "Demand first, then find the angle inside it you can sustain. A niche you love with no Pinterest searches will not grow; a demand-backed niche you can tolerate for 90 days of pinning will."
+    },
+    {
+      "question": "Does Trends work outside the US?",
+      "answer": "Trends covers several regions; set the region to where your audience is. We operate from Pakistan but target US/UK/CA searches, so we read the US data."
+    }
+  ],
+  "key_takeaways": [
+    "Check demand in Pinterest Trends before creating anything — it vetoed our first niche (gym) and pointed us to gadgets.",
+    "Read shape, not absolute numbers: steady, seasonal, rising, or flat-near-zero.",
+    "Related terms and autocomplete phrases become your pin titles.",
+    "Publish 6–10 weeks ahead of seasonal peaks.",
+    "Label audience assumptions as observations until your own Analytics confirms them."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Trends",
+      "url": "https://trends.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Business",
+      "url": "https://business.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Help Center",
+      "url": "https://help.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Predicts (official annual trend report)",
+      "url": "https://business.pinterest.com/pinterest-predicts/"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "order": 12,
+  "slug": "start-a-blog-pinterest-traffic",
+  "category": "pinterest-strategy",
+  "title": "How to Get Traffic From Pinterest to Your Website",
+  "meta_title": "How to Get Traffic From Pinterest to Your Site",
+  "description": "How to get traffic from Pinterest to your website: the 4-step chain from discovery to visit, exact-page linking, and our real conversion rates at every step.",
+  "excerpt": "Pinterest traffic is a chain of four steps, and most beginners lose people at the last one. Here is the chain, our real rates at each step, and how to strengthen the weakest link.",
+  "read_mins": 9,
+  "sections": [
+    {
+      "heading": "Quick answer: traffic is a chain, fix the weakest link",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/traffic-chain.svg",
+          "alt": "Flow diagram of the Pinterest traffic chain: discovery (impressions), pin click, outbound click, website visit — each step loses most people.",
+          "caption": "The four-step traffic chain. Beginners usually lose people at the outbound click — the step where the pin's promise meets the page."
+        },
+        {
+          "type": "p",
+          "text": "Pinterest traffic happens in four steps: discovery (your pin is shown), open (someone clicks the pin), outbound (someone clicks through to your site), visit (they land and stay). Each step keeps only a fraction of the people from the step before. On our pins to this website (30 days, 25 November 2026) the chain ran 2,183 impressions → 74 pin clicks → 9 outbound clicks. Your job is not to 'get more traffic' in general — it is to find which step loses the most people and fix that one. This guide walks the chain."
+        }
+      ]
+    },
+    {
+      "heading": "Step 1: discovery — be shown",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Discovery is impressions, and impressions come from relevance: keyword-first titles, descriptions and board names matched to real searches, on fresh pins published consistently. If discovery is your weak step (impressions near zero), nothing downstream matters yet — start with [impressions](/guides/pinterest-impressions/) and the [SEO guide](/guides/pinterest-seo-guide/). A new website does not need Google rankings for this step; Pinterest search is its own discovery system."
+        }
+      ]
+    },
+    {
+      "heading": "Step 2: the open — earn the pin click",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Of our 2,183 impressions, 74 became pin clicks (3.39%). The open is earned by the pin's face: a vertical 2:3 image, readable text, and a title that promises something specific. If impressions are healthy but pin clicks are not, your pins are being shown to the right people with the wrong packaging — or shown to the wrong people entirely (a keyword mismatch). Compare your pin-click rate month to month; it is the cleanest packaging metric you have."
+        }
+      ]
+    },
+    {
+      "heading": "Step 3: the outbound click — keep the promise",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Only 9 of our 74 pin clicks became website visits (0.41% of impressions). The outbound click is where beginners lose the most, usually for one of three reasons: the pin links to a homepage instead of the promised page; the pin answers the whole question so nobody needs the click; or the landing page's title doesn't match the pin's promise, so the visitor bounces mentally before clicking. Fixes: link to the exact page, let the pin tease the full answer rather than containing it, and align page titles with pin titles. Our early homepage links were a textbook case of the first failure."
+        }
+      ]
+    },
+    {
+      "heading": "Step 4: the visit — make it count",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A visit that bounces in five seconds was still counted as traffic, but it built nothing. The landing page should deliver the promised thing immediately — the answer, the steps, the product — and offer a natural next step: a related guide, a checklist, a category page. On this site, every guide ends with related guides and a path back to [Start Here](/start-here/) for exactly this reason. Measure visits with your website analytics once installed; until then, Pinterest's outbound clicks are your traffic truth."
+        }
+      ]
+    },
+    {
+      "heading": "Why Pinterest suits new websites",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google takes months to trust a new site; Pinterest search does not care how new your website is — it cares whether your pin matches a search. That makes Pinterest one of the few channels where a brand-new site can earn its first visitors in weeks. Our first outbound clicks arrived within the first month of steady pinning, while Google had indexed only our homepage in the same period. The two channels also feed each other: Google crawled this site's [SEO guide](/guides/pinterest-seo-guide/) on 27 November 2026 after following a link from one of our YouTube Shorts — off-site links create discovery paths everywhere."
+        }
+      ]
+    },
+    {
+      "heading": "The traffic checklist",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Step",
+            "Metric",
+            "Our rate (25 Nov 2026)",
+            "Fix if weak"
+          ],
+          "rows": [
+            [
+              "Discovery",
+              "Impressions",
+              "2,183 (30 days)",
+              "Keywords, fresh pins, niche demand"
+            ],
+            [
+              "Open",
+              "Pin-click rate",
+              "3.39%",
+              "Image, title, promise clarity"
+            ],
+            [
+              "Outbound",
+              "Outbound rate",
+              "0.41%",
+              "Exact-page links, promise/landing match"
+            ],
+            [
+              "Visit",
+              "Time on page / next click",
+              "Not yet measured",
+              "Deliver fast, offer a next step"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What traffic makes possible",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Traffic is the prerequisite for every earning route — affiliate commissions, ads on your own pages, product sales, client enquiries. None of them works at zero visits, and all of them become possible once the chain above runs steadily. The honest overview of those routes, with no income claims, is [how to make money on Pinterest](/guides/how-to-make-money-on-pinterest/). Build the chain first."
+        }
+      ]
+    },
+    {
+      "heading": "Watch: our video on this",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We publish one short video per guide on our YouTube channel. This is the one for this guide."
+        },
+        {
+          "type": "video",
+          "youtube_id": "6xKa99ZjTEI",
+          "title": "Your Blog Is the Asset",
+          "caption": "Our video on the traffic chain: pins are rented attention, your blog is the asset you own. The four steps above are the written version."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How long before Pinterest sends real traffic?",
+      "answer": "Our first outbound clicks arrived within the first month of daily fresh pins; meaningful volume takes a season. Judge the chain monthly, step by step."
+    },
+    {
+      "question": "Why do my pins get clicks but no website visits?",
+      "answer": "Usually the destination: homepage links, or a landing page that doesn't match the pin's promise. Link to the exact page and align titles."
+    },
+    {
+      "question": "Does my website need to rank on Google first?",
+      "answer": "No. Pinterest search is independent of Google rankings. Our site earned Pinterest visits while Google had indexed only 2 of its 28 pages."
+    },
+    {
+      "question": "How many pins does one page need?",
+      "answer": "Several fresh designs over time, each with its own keyword angle — not dozens at once. Spread them across weeks so each gets its own test audience."
+    }
+  ],
+  "key_takeaways": [
+    "Traffic = discovery → open → outbound → visit. Fix the weakest step, not 'traffic' in general.",
+    "Our chain (25 Nov 2026): 2,183 → 74 → 9. Outbound rate 0.41%.",
+    "Exact-page links and promise/landing alignment fix the most common leak.",
+    "Pinterest works for new websites before Google does — search, not domain age, decides.",
+    "Traffic first, earning routes second. Always in that order."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Help Center — Analytics",
+      "url": "https://help.pinterest.com/en/business/article/pinterest-analytics"
+    },
+    {
+      "label": "Pinterest Business",
+      "url": "https://business.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Trends",
+      "url": "https://trends.pinterest.com/"
+    },
+    {
+      "label": "Google Search Central — How Google Search Works",
+      "url": "https://developers.google.com/search/docs/fundamentals/how-search-works"
+    },
+    {
+      "label": "Google Search Central — SEO Starter Guide",
+      "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+    }
+  ]
+}

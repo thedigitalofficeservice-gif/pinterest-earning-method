@@ -1,0 +1,101 @@
+{
+  "order": 2,
+  "slug": "pinterest-seo",
+  "name": "Pinterest SEO & Keywords",
+  "tagline": "The keyword system that decides whether Pinterest shows your pins at all.",
+  "description": "Pinterest SEO and keyword research for beginners: keywords in titles, descriptions and boards, free keyword methods, and the exact system behind our own pins.",
+  "meta_title": "Pinterest SEO & Keyword Research Guides",
+  "icon": "search",
+  "points": [
+    "Keyword-first titles, descriptions and board names",
+    "Free keyword research with Pinterest's own tools",
+    "Fresh pins: what Pinterest counts as new"
+  ],
+  "sections": [
+    {
+      "heading": "Pinterest SEO — quick answer",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest SEO is the practice of putting the exact words people search for into your pin titles, descriptions, board names and image text, so Pinterest can match your pins to searches. It is the skill underneath every other result on this site: impressions, clicks and traffic all start with being found. Our [Pinterest SEO guide](/guides/pinterest-seo-guide/) teaches the full system, and the [keyword research guide](/guides/pinterest-keyword-research/) shows the free methods we use to find those words."
+        }
+      ]
+    },
+    {
+      "heading": "Why keywords come before everything else",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest ranks pins mainly on relevance to a search, the quality and freshness of the pin, and how people engage with it. Of those, relevance is the one a beginner fully controls on day one. A beautiful pin with no searchable words is invisible; a plain pin titled with the exact phrase people type has a chance. That is why our routine writes the keyword first, then the hook — and why this section sits at the centre of the site."
+        },
+        {
+          "type": "p",
+          "text": "Work through the [SEO guide](/guides/pinterest-seo-guide/) first, then build your own keyword list with the [keyword research guide](/guides/pinterest-keyword-research/). Apply both inside a steady [pin strategy](/guides/pinterest-pin-strategy/) and check the results monthly in [Analytics](/guides/pinterest-analytics-explained/). Keep the [Pinterest SEO checklist](/guides/pinterest-seo-checklist/) open while you publish — it turns this system into a two-minute audit."
+        }
+      ]
+    },
+    {
+      "heading": "Where keywords go",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Place",
+            "What to write",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "Pin title",
+              "The search phrase first, then the benefit",
+              "The strongest relevance signal Pinterest reads"
+            ],
+            [
+              "Pin description",
+              "Natural sentences containing related phrases",
+              "Supports matching for longer, specific searches"
+            ],
+            [
+              "Board name",
+              "The topic people search, not a cute name",
+              "Boards are ranking assets, not folders"
+            ],
+            [
+              "Image text",
+              "Short, readable words on the pin image",
+              "Pinterest reads image text; people read it too"
+            ],
+            [
+              "Alt text",
+              "A plain description of the image with the topic",
+              "Accessibility and an extra relevance signal"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is Pinterest SEO the same as Google SEO?",
+      "answer": "No. Pinterest SEO is about matching pins to searches inside Pinterest; Google SEO is about ranking web pages. The keyword habit transfers, but the ranking systems are different. This site teaches Pinterest SEO."
+    },
+    {
+      "question": "How many keywords should one pin target?",
+      "answer": "One main phrase per pin, supported by related phrases in the description. Stuffing a title with unrelated keywords hurts relevance instead of helping it."
+    },
+    {
+      "question": "Do hashtags matter on Pinterest?",
+      "answer": "Far less than keywords in the title and description. A few relevant hashtags are fine; they are not a substitute for searchable titles."
+    },
+    {
+      "question": "What is a fresh pin?",
+      "answer": "A pin Pinterest has not seen before: a new image, or the same link presented with a genuinely new design and title. Fresh pins are what Pinterest's distribution favours; near-identical repeats are not."
+    }
+  ],
+  "keep_learning": [
+    "pinterest-seo-guide",
+    "pinterest-keyword-research",
+    "pinterest-pin-strategy"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "order": 3,
+  "slug": "terms",
+  "title": "Terms and Conditions",
+  "meta_title": "Terms and Conditions | Pinterest Earning Method",
+  "description": "The terms for using Pinterest Earning Method: educational content only, no earnings guarantees, intellectual property and liability.",
+  "sections": [
+    {
+      "heading": "Educational content only",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Last updated: November 2026. All content on Pinterest Earning Method is published for general education. It is not financial, business or legal advice, and it does not create any professional relationship between you and this website. Decisions about your business, accounts and money are yours; consider qualified professional advice for your specific situation."
+        }
+      ]
+    },
+    {
+      "heading": "No earnings guarantee",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We make no guarantee or promise of income or results. Examples and explanations describe how methods work; your results depend on your niche, effort, market conditions and factors outside anyone's control. Any third-party figures referenced are attributed and provided for context, not as predictions."
+        }
+      ]
+    },
+    {
+      "heading": "Accuracy and third parties",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We work to keep information accurate and current, but platforms and programs change their rules without notice. Always confirm program terms, fees and policies on the official source before acting. This site is not affiliated with or endorsed by Pinterest, Inc., Amazon, Alibaba, Google or any other company mentioned; all trademarks belong to their owners."
+        }
+      ]
+    },
+    {
+      "heading": "Intellectual property and acceptable use",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The content of this site is protected by copyright. You may share links and quote briefly with attribution; you may not republish articles wholesale or present our work as your own. You agree not to misuse this website, attempt to disrupt it, or use it for unlawful purposes."
+        }
+      ]
+    },
+    {
+      "heading": "Liability",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "To the maximum extent permitted by law, this website is provided 'as is' without warranties, and we are not liable for losses arising from reliance on its content. These terms may be updated; continued use of the site constitutes acceptance of the current version."
+        }
+      ]
+    }
+  ]
+}

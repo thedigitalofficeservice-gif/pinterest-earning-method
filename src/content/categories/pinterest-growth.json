@@ -1,0 +1,105 @@
+{
+  "order": 0,
+  "slug": "pinterest-growth",
+  "name": "Pinterest Growth",
+  "tagline": "How a new Pinterest account actually grows: impressions, views and steady pinning.",
+  "description": "How to grow on Pinterest from zero: impressions, views, the algorithm, pin strategy and the beginner mistakes that stall new accounts — with our real numbers.",
+  "meta_title": "Pinterest Growth: Impressions, Views & Strategy",
+  "icon": "pin",
+  "points": [
+    "Why new accounts start at near-zero impressions",
+    "What the Pinterest algorithm actually rewards",
+    "A pinning routine you can sustain for 90 days"
+  ],
+  "sections": [
+    {
+      "heading": "Pinterest growth — quick answer",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Growing on Pinterest means growing three numbers in order: impressions (how often Pinterest shows your pins), pin clicks (how often people open them), and outbound clicks (how often people leave Pinterest for your website). Our own beginner account went from 142 impressions to 2,183 impressions in the last 30 days measured on 25 November 2026 — with pin clicks rising from 2 to 74 and the first 9 outbound clicks arriving in the same window. That is what early growth actually looks like: slow, then compounding. Start with the [growth roadmap](/guides/how-to-grow-on-pinterest/), then fix [impressions](/guides/pinterest-impressions/) before anything else."
+        }
+      ]
+    },
+    {
+      "heading": "What growth is made of",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest is a visual search engine, not a social feed. People type what they want to make, plan or buy, and Pinterest matches pins to those searches using keywords in titles, descriptions, board names and image text. A new account starts with no history, so Pinterest tests your pins on small audiences first. Consistent fresh pins with clear keywords give the system more chances to learn what your account is about — that learning period is why impressions are low at the start and why they rise when you keep publishing."
+        },
+        {
+          "type": "p",
+          "text": "The guides in this section follow the order the numbers move: first [impressions](/guides/pinterest-impressions/), then why individual [pins get no views](/guides/why-pins-get-no-views/), then [how the algorithm ranks pins](/guides/pinterest-algorithm/), then a sustainable [pin strategy](/guides/pinterest-pin-strategy/), and the [mistakes](/guides/pinterest-mistakes-to-avoid/) that quietly stall beginners — including ours."
+        }
+      ]
+    },
+    {
+      "heading": "Our numbers, honestly labelled",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Metric (claimed-site pins, last 30 days)",
+            "12 Nov 2026 (15 pins)",
+            "25 Nov 2026 (36 pins)"
+          ],
+          "rows": [
+            [
+              "Impressions",
+              "142",
+              "2,183"
+            ],
+            [
+              "Pin clicks",
+              "2",
+              "74"
+            ],
+            [
+              "Outbound clicks (website visits)",
+              "0",
+              "9"
+            ],
+            [
+              "Pin-click rate",
+              "1.41%",
+              "3.39%"
+            ],
+            [
+              "Outbound rate",
+              "0.00%",
+              "0.41%"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "These are one beginner account's early numbers, published so you can calibrate expectations — not platform benchmarks. The full, dated record lives on [Our Pinterest Results](/guides/our-pinterest-results/), updated monthly with screenshots."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How long does it take to grow on Pinterest?",
+      "answer": "Weeks to months, not days. Our account needed most of its first month before impressions moved from triple digits into the thousands, and outbound clicks arrived later still. Judge progress monthly, on impressions first and outbound clicks second."
+    },
+    {
+      "question": "Do I need followers to grow on Pinterest?",
+      "answer": "No. Pinterest is search-driven: a pin can rank for its keywords with zero followers. Our account reached 10k monthly views with 1 follower. Followers help distribution; they are not a requirement to be found."
+    },
+    {
+      "question": "How many pins should a beginner publish?",
+      "answer": "Consistency beats volume. We publish 3 fresh video pins a day at fixed times. A sustainable rhythm you keep for 90 days outperforms a burst you abandon in two weeks. See the [pin strategy guide](/guides/pinterest-pin-strategy/)."
+    },
+    {
+      "question": "Why are my impressions stuck at zero?",
+      "answer": "New accounts are tested on small audiences, and pins without clear keywords give Pinterest nothing to match. The [impressions guide](/guides/pinterest-impressions/) walks through the causes in order."
+    }
+  ],
+  "keep_learning": [
+    "how-to-grow-on-pinterest",
+    "pinterest-impressions",
+    "pinterest-algorithm"
+  ]
+}

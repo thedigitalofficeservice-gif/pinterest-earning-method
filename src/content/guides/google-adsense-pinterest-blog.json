@@ -1,0 +1,156 @@
+{
+  "order": 20,
+  "slug": "google-adsense-pinterest-blog",
+  "category": "pinterest-earning",
+  "title": "Google AdSense for a Pinterest Blog: The Real Application Process",
+  "meta_title": "AdSense Low Value Content: Why Rejected, How to Fix",
+  "description": "AdSense 'low value content' rejection: what it means, why our site was rejected on 30 Nov, and the exact fixes before requesting review again.",
+  "excerpt": "We applied for AdSense ourselves, waited three weeks in 'Getting ready', and were rejected for 'Low-value content'. Here is the real process, what the rejection means, and what we're fixing.",
+  "read_mins": 9,
+  "sections": [
+    {
+      "heading": "Quick answer: AdSense reviews for value, not for traffic tricks",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google AdSense pays publishers to show ads on their websites — Pinterest traffic can feed those pages, but AdSense approval is about your website's content value, not your Pinterest account. Our own application is the case study: we applied on 9 November 2026, deployed the AdSense code and a correct ads.txt, sat in 'Getting ready' for about three weeks, and on 30 November 2026 the status changed to 'Needs attention' with the reason 'Low-value content'. Ownership was verified, ads.txt showed 'Authorised', and the Policy Centre showed no issues — the rejection was about content value, not technical setup. This guide walks the real process and the fixes, so your application doesn't repeat ours."
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/adsense-start.png",
+          "alt": "Google AdSense start page, where publishers sign up and manage site reviews.",
+          "caption": "Google AdSense (adsense.google.com) — applications, site reviews, ads.txt status and the Policy Centre live here."
+        }
+      ]
+    },
+    {
+      "heading": "The application process, as it actually went",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/adsense-timeline.svg",
+          "alt": "Timeline of our AdSense application: applied 9 November 2026, rejected 30 November 2026 for low-value content, site rebuilt and review requested again 2 December 2026, currently 'Getting ready' under review.",
+          "caption": "Our real AdSense timeline. The rejection was for 'Low-value content' — this guide is the fix list we worked through before reapplying."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Create an AdSense account and add your site. Google gives you a code snippet to place on your pages (ownership verification) and an ads.txt line to publish at your domain root.",
+            "Deploy both exactly as given. Our ads.txt line was verified byte-identical and showed 'Authorised' in AdSense — technical setup was never the problem.",
+            "Request review. The status becomes 'Getting ready' while Google assesses the site. Ours stayed there from 9 November to 30 November 2026.",
+            "The decision arrives in the Sites list: approved ('Ready'), or 'Needs attention' with a reason. Ours: 'Low-value content', with guidance that the site must provide authentic high-quality information, show ongoing curation, and generate genuine user interest.",
+            "Fix, then request review again. We have NOT re-requested yet — reapplying into the same content state risks the same answer. The fixes are the rest of this guide."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What 'Low-value content' actually means",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google's message, in substance: the site does not yet meet the criteria for participation because its content doesn't demonstrate enough original value. For a site like ours at application time, the plausible gaps were visible in our own audit: accurate but generic text with no first-hand proof, zero images across all pages, an anonymous publisher, frozen update dates, and near-zero traffic. None of those is a policy violation — the Policy Centre showed 'No current issues' — they are value signals. The fix is not a trick; it is making the site demonstrably original: first-hand data, real screenshots, a named publisher, current dates, and content people actually search for."
+        }
+      ]
+    },
+    {
+      "heading": "The fix list (what we're doing before reapplying)",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "First-hand proof on every guide: our own Pinterest Analytics data and screenshots, dated and labelled by scope. (This site's repositioning is built on exactly that.)",
+            "Images on every page — screenshots of real tools and real results, not stock decoration.",
+            "Ongoing curation made visible: correct update dates on pages and in the sitemap, and a results page updated monthly.",
+            "Genuine user interest: content matched to real searches (Pinterest growth queries), with traffic arriving from Pinterest itself.",
+            "A custom domain and real backlinks over time — authority signals a free subdomain can't provide."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "AdSense + Pinterest traffic: how they fit",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest sends readers; AdSense monetises pageviews on your site. The chain is the [traffic chain](/guides/start-a-blog-pinterest-traffic/): impressions → pin clicks → outbound clicks → visits → ad impressions. Two cautions. First, ad earnings scale with visits, and early Pinterest traffic is small — our first month produced 9 outbound clicks, which would earn approximately nothing; AdSense is a later-stage route, not a starting one. Second, never click your own ads or ask others to — invalid traffic ends accounts. Build genuine visits first; the ads are the last step, not the first."
+        }
+      ]
+    },
+    {
+      "heading": "Before you apply: the checklist",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Original content with first-hand value — data, screenshots, experience — not rewritten generic text.",
+            "Images on your pages; a site with zero images reads as low-value at a glance.",
+            "Complete site: About, Contact, Privacy Policy, Terms — a real publication, not a landing page.",
+            "Correct ads.txt and ownership code deployed exactly as Google provides.",
+            "Some genuine traffic arriving (Pinterest counts) and content matched to real searches.",
+            "Patience: review takes weeks. 'Getting ready' for three weeks was our experience, not a malfunction."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How long does AdSense review take?",
+      "answer": "Weeks, commonly. Our site sat in 'Getting ready' from 9 to 30 November 2026 before the decision. Don't resubmit or re-add code while waiting — it restarts queues."
+    },
+    {
+      "question": "What does 'Low-value content' mean?",
+      "answer": "Google judged the site's content not yet valuable/original enough for the program. It's a value assessment, not a policy strike — our Policy Centre showed no issues. Fix originality, proof, images, freshness and traffic, then reapply."
+    },
+    {
+      "question": "My ads.txt shows 'Not found' — what do I do?",
+      "answer": "Check the file is at your domain root with the exact line Google provided, then wait — Google re-crawls on its own schedule. Ours flipped from 'Not found' to 'Authorised' with no changes. Don't remove and re-add the site; that restarts review."
+    },
+    {
+      "question": "Can Pinterest traffic get me approved?",
+      "answer": "Traffic helps demonstrate genuine user interest, but approval is primarily about content value. Pinterest is a good traffic source for the 'interest' signal; it can't substitute for original content."
+    },
+    {
+      "question": "Should I reapply immediately after rejection?",
+      "answer": "Only after real fixes. Reapplying into the same content state risks the same answer. We are fixing first, then re-requesting review."
+    }
+  ],
+  "key_takeaways": [
+    "Our real timeline: applied 9 Nov 2026 → 'Getting ready' ~3 weeks → rejected 30 Nov, 'Low-value content'.",
+    "Technical setup (code, ads.txt 'Authorised', ownership) was never the problem — content value was.",
+    "Fixes: first-hand data + screenshots, images everywhere, current dates, real traffic, custom domain.",
+    "Don't reapply into the same state; don't remove/re-add the site (restarts review).",
+    "AdSense monetises visits — build the Pinterest traffic chain first."
+  ],
+  "sources": [
+    {
+      "label": "Google AdSense Help",
+      "url": "https://support.google.com/adsense/"
+    },
+    {
+      "label": "Google AdSense",
+      "url": "https://adsense.google.com/start/"
+    },
+    {
+      "label": "Pinterest Business",
+      "url": "https://business.pinterest.com/"
+    },
+    {
+      "label": "Google AdSense Help — ads.txt guide",
+      "url": "https://support.google.com/adsense/answer/12171612"
+    },
+    {
+      "label": "Google AdSense Help — Make sure your site's pages are ready for AdSense",
+      "url": "https://support.google.com/adsense/answer/7299563"
+    },
+    {
+      "label": "Google AdSense Help — Eligibility requirements for AdSense",
+      "url": "https://support.google.com/adsense/answer/9724?hl=en-uk"
+    },
+    {
+      "label": "Google Search Central — How Google Search Works",
+      "url": "https://developers.google.com/search/docs/fundamentals/how-search-works"
+    }
+  ]
+}

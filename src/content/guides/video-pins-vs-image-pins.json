@@ -1,0 +1,144 @@
+{
+  "order": 6,
+  "slug": "video-pins-vs-image-pins",
+  "category": "pinterest-analytics",
+  "title": "Video Pins vs Image Pins: Our Numbers (Small Sample, Honest Answer)",
+  "meta_title": "Video Pins vs Image Pins: Our Real Numbers",
+  "description": "Video pins vs image pins on Pinterest: our real numbers — outbound rates, average play times 0:02 to 0:27, and why our sample can't declare a winner.",
+  "excerpt": "We ran both formats on one beginner account. Video pins earned distribution faster; outbound rates were nearly identical. Here are the numbers — and why we won't declare a winner from them.",
+  "read_mins": 8,
+  "sections": [
+    {
+      "heading": "Quick answer: too close to call on our data",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "On our account, video pins earned impressions faster than image pins, but the outbound-click rates were nearly identical — and the samples are far too small to declare a winner. In the 25 November 2026 audit of pins to this website, video ads #1–#19 recorded roughly 829 impressions and 2 outbound clicks (0.24%), while static and older pins recorded roughly 1,663 impressions and 5 outbound clicks (0.30%). One click either way would flip that comparison. The honest answer is: choose the format you can produce consistently and well, measure your own rates monthly, and distrust anyone who declares a universal winner from data this size — including us."
+        }
+      ]
+    },
+    {
+      "heading": "What our video pins actually did",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/video-pins-overview.png",
+          "alt": "Pinterest Analytics Video Pins view: 8.98k impressions, 935 video views, 1.8k minutes total play time, 13 outbound clicks in 30 days.",
+          "caption": "Whole-account video pins, 30 days to 29 November 2026: 8,980 impressions, 935 video views, 1,800 minutes of play time, 13 outbound clicks."
+        },
+        {
+          "type": "p",
+          "text": "Two scopes again. Whole account (30 days to 29 November 2026): video pins took 8,980 of 10,637 impressions and 13 of 24 outbound clicks — video carried distribution this month. Pins to this website (30 days to 25 November): 24 video pins recorded 1.24k impressions, 143 video views, 538 minutes of total play time, 3 outbound clicks and 0 saves. Video gets shown; whether it sends more traffic per impression than images is what our sample cannot yet answer."
+        }
+      ]
+    },
+    {
+      "heading": "The retention reality: most viewers leave early",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest gives video pins five metrics — video views, average play time, total play time, played to 95%, and 10-second plays — and no retention graph. In our 25 November audit of 30-second video ads, average play times ranged from 0:02 and 0:05 at the worst to 0:24, 0:26 and 0:27 at the best. Ten-second plays typically ran at 50–80% of views: roughly half of viewers leave inside 10 seconds. Played-to-95% was mostly 0–2 per video (one video reached 5). The practical lesson is brutal and simple: the first seconds decide everything. A video pin whose point arrives at second 20 is a video pin almost nobody finishes. Our routine now puts the hook in the first 3 seconds and real value inside 10 — and the best-retention pins are the ones that do."
+        }
+      ]
+    },
+    {
+      "heading": "Where image pins still win",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Saves: reference-style image pins (checklists, steps, comparisons) are built to be saved. Our saves were near zero across both formats — a content problem, not a format verdict — but save-worthy content is naturally static.",
+            "Production cost: a good image pin takes minutes; a good video pin takes scripting, voiceover and editing. At equal rates, the cheaper format wins on volume.",
+            "Clarity: a static pin's whole message is visible at a glance in search results. A video must earn the first 3 seconds before it says anything."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where video pins win",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Distribution speed: on our account this month, video pins accumulated impressions faster than our static pins.",
+            "Demonstration: anything that moves, transforms or needs showing beats describing. Product demos and screen walkthroughs are video's home ground.",
+            "Watch time as a signal: a pin people watch for 27 of 30 seconds sends a stronger engagement signal than a glance."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How to decide for your account",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Pick the format you can produce well, every day, for 90 days. Consistency is the variable that actually moved our numbers.",
+            "If you choose video: hook in 3 seconds, value by 10, one idea per pin, captions on screen (most viewing is muted).",
+            "If you choose images: vertical 2:3, readable text, one clear promise, save-worthy content.",
+            "Measure outbound rate per format monthly on your own account. After a few hundred impressions per format, your data beats anyone's opinion — including this guide's.",
+            "Consider running both: video for distribution, images for saves. That is where our own routine is heading."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Watch: our video on this",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We publish one short video per guide on our YouTube channel. This is the one for this guide."
+        },
+        {
+          "type": "video",
+          "youtube_id": "rt90Cbt_Tuw",
+          "title": "Video or Image Pins? Our Data Says",
+          "caption": "Our video summary of this comparison: video earned distribution faster on our account, outbound rates were nearly identical, and the samples are too small to declare a winner."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Are video pins better than image pins on Pinterest?",
+      "answer": "On our small sample: video earned impressions faster, outbound rates were nearly identical (0.24% vs 0.30%), and one click would flip the comparison. Too small to declare a winner — measure your own account."
+    },
+    {
+      "question": "How long should a Pinterest video pin be?",
+      "answer": "Our routine uses 30 seconds. Whatever the length, average play time is the metric to watch: our best pins averaged 0:24–0:27 on 30-second videos; our worst, 0:02."
+    },
+    {
+      "question": "Why do people stop watching my video pins?",
+      "answer": "Usually the hook: half our viewers left inside 10 seconds. Put the point in the first 3 seconds and real value by 10, with on-screen text for muted viewing."
+    },
+    {
+      "question": "Do video pins get saves?",
+      "answer": "They can, but ours barely did (0–1). Save-worthy content — checklists, steps, references — tends to be static. Format follows content purpose."
+    }
+  ],
+  "key_takeaways": [
+    "Our outbound rates: video 0.24% vs static 0.30% — one click flips it. No winner declared.",
+    "Video carried distribution: 8,980 of 10,637 whole-account impressions in 30 days.",
+    "Average play times ranged 0:02–0:27 on 30-second ads; ~half of viewers leave inside 10 seconds.",
+    "Hook in 3 seconds, value by 10 — retention is decided almost immediately.",
+    "Choose the format you can sustain for 90 days; measure your own rates monthly."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Help Center — Analytics",
+      "url": "https://help.pinterest.com/en/business/article/pinterest-analytics"
+    },
+    {
+      "label": "Pinterest Business",
+      "url": "https://business.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Help Center — Review Pin specs",
+      "url": "https://help.pinterest.com/en/article/review-pin-specs"
+    },
+    {
+      "label": "Pinterest Help Center — Pin performance and distribution",
+      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+    }
+  ]
+}

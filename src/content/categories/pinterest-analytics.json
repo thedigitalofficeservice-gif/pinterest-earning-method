@@ -1,0 +1,74 @@
+{
+  "order": 1,
+  "slug": "pinterest-analytics",
+  "name": "Pinterest Analytics & Real Data",
+  "tagline": "Read Pinterest Analytics properly — and see our account's real numbers, screenshots included.",
+  "description": "Pinterest Analytics explained with real screenshots: impressions vs pin clicks vs outbound clicks vs saves, and which of our 36 pins earned clicks.",
+  "meta_title": "Pinterest Analytics Explained (Real Screenshots)",
+  "icon": "chart",
+  "points": [
+    "The four metrics that matter, in plain language",
+    "What Pinterest does NOT show you",
+    "Our full per-pin data, published monthly"
+  ],
+  "sections": [
+    {
+      "heading": "Pinterest Analytics — quick answer",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest Analytics reports four numbers that matter: impressions (your pin was shown), pin clicks (someone opened your pin), outbound clicks (someone clicked through to your website), and saves (someone saved your pin to a board). Each step is a smaller subset of the one before, so the honest way to read them is as a funnel. On our account's pins pointing to this website, the last 30 days measured on 25 November 2026 ran 2,183 impressions → 74 pin clicks → 9 outbound clicks, with 0 saves. The [analytics guide](/guides/pinterest-analytics-explained/) defines each metric; [which pins get clicks](/guides/which-pins-get-clicks/) shows the pin-by-pin reality behind those totals."
+        }
+      ]
+    },
+    {
+      "heading": "Why we publish our own data",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Most Pinterest advice is written from memory or copied from other blogs. We run one real beginner account (@wexontech) and publish what it actually does — including the pins that earned nothing. That makes the numbers small, but it also makes them checkable. Every figure on this site is labelled with its scope (whole account vs pins to this website) and its date range, because mixing scopes is how growth stories get inflated."
+        },
+        {
+          "type": "p",
+          "text": "Start with [Pinterest Analytics explained](/guides/pinterest-analytics-explained/), then read [our 36 pins, pin by pin](/guides/which-pins-get-clicks/) and the [video vs image comparison](/guides/video-pins-vs-image-pins/). The living record is [Our Pinterest Results](/guides/our-pinterest-results/), updated monthly."
+        }
+      ]
+    },
+    {
+      "heading": "What Pinterest does not show you",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Video pins get only five metrics: video views, average play time, total play time, played to 95%, and 10-second plays. There is no percentage-watched graph and no drop-off curve.",
+            "Audience demographics stay hidden until your account passes a minimum audience size — our own Audience Insights still shows 'Not enough data to display'.",
+            "Displayed totals and per-pin sums can differ, because Pinterest groups pins with the same image and link. We publish displayed totals as the headline and say so."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the difference between pin clicks and outbound clicks?",
+      "answer": "A pin click opens your pin inside Pinterest. An outbound click leaves Pinterest for your website. Outbound clicks are the traffic metric; pin clicks measure interest. The [analytics guide](/guides/pinterest-analytics-explained/) covers the full funnel."
+    },
+    {
+      "question": "Why do my impressions not turn into website visits?",
+      "answer": "Because each funnel step loses most people: on our data, 3.39% of impressions became pin clicks and 0.41% became website visits. That is normal early-account behaviour, not a penalty."
+    },
+    {
+      "question": "Does Pinterest show how long people watch my video pins?",
+      "answer": "Partly. You get average play time, 10-second plays and played-to-95% counts — but no retention graph. The [video vs image guide](/guides/video-pins-vs-image-pins/) shows what those numbers look like on real pins."
+    },
+    {
+      "question": "How often should I check Pinterest Analytics?",
+      "answer": "Monthly for decisions, weekly at most for curiosity. Daily checking on a new account mostly measures noise."
+    }
+  ],
+  "keep_learning": [
+    "pinterest-analytics-explained",
+    "which-pins-get-clicks",
+    "our-pinterest-results"
+  ]
+}

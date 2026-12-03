@@ -1,0 +1,472 @@
+{
+  "order": 24,
+  "slug": "pinterest-seo-checklist",
+  "category": "pinterest-seo",
+  "title": "Pinterest SEO Checklist: Pre-Publish & Weekly Audit",
+  "meta_title": "Pinterest SEO Checklist: Pre-Publish & Weekly Audit",
+  "description": "Tick-box Pinterest SEO checklist: audit setup, keywords, pins, boards and reviews before you publish — every step linked to the guide that teaches it.",
+  "excerpt": "A tick-box audit for Pinterest SEO: setup, keywords, pins, boards and reviews — each check linked to the guide that teaches it. Run it before every publish.",
+  "read_mins": 8,
+  "sections": [
+    {
+      "heading": "Quick answer: a two-minute audit, not another guide",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/audit-loop.svg",
+          "alt": "Checklist diagram of the two-minute pre-publish audit: title, description, board, link, image, and freshness — checked before every publish.",
+          "caption": "The two-minute audit this checklist teaches. Run it before every publish; the full tick-box version is below."
+        },
+        {
+          "type": "p",
+          "text": "This page is a tick-box audit, not a second SEO guide. The [Pinterest SEO guide](/guides/pinterest-seo-guide/) teaches the system — how Pinterest search works and why each step matters. This checklist is the routine that makes sure you applied that system: a one-time setup audit, a two-minute check before every pin you publish, a five-minute weekly check, and a thirty-minute monthly review. Every tick below links to the guide that teaches it, so if a check fails you can learn the step instead of guessing."
+        },
+        {
+          "type": "p",
+          "text": "One honest limit before you start: ticking every box does not guarantee ranking or traffic. Pinterest still needs time, demand for your topic, and people engaging with your pins. What the checklist does is remove the fixable misses that quietly cost beginners weeks — on our account, twelve pins sharing one title earned zero clicks for weeks, and pins linked to our homepage earned impressions with zero website visits. Those were checklist failures, not algorithm punishment. Run the audit, fix what fails, then judge results monthly like the [growth roadmap](/guides/how-to-grow-on-pinterest/) describes."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Setup audit (once, then quarterly): business account, claimed website, Rich Pin markup, baseline numbers.",
+            "Per-pin audit (about two minutes, every publish): phrase, title, description, image, alt text, freshness, destination.",
+            "Weekly check (five minutes): pins went out on schedule; note early clicks, change nothing yet.",
+            "Monthly review (thirty minutes): read the funnel, list what earned outbound clicks, plan next month from winners."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "1. Account and setup audit (run once, recheck quarterly)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Setup comes first because everything measurable depends on it. Without a business account and a claimed website you cannot see domain-level results, so every later check is guesswork. Work through these once; recheck them quarterly or whenever you change websites."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "☐ Check",
+            "Done when",
+            "Learn it"
+          ],
+          "rows": [
+            [
+              "Business account active",
+              "You can open Pinterest Analytics",
+              "[Business account setup](/guides/pinterest-business-account-setup/)"
+            ],
+            [
+              "Website claimed and verified",
+              "Claim shows verified and domain analytics are visible",
+              "[Claim your website + Rich Pins](/guides/claim-website-pinterest-rich-pins/)"
+            ],
+            [
+              "Rich Pin markup on your pages",
+              "Article pages carry Open Graph or Schema.org tags; a fresh pin shows the extra info within about 24 hours",
+              "[Claim your website + Rich Pins](/guides/claim-website-pinterest-rich-pins/)"
+            ],
+            [
+              "Profile says what you pin about",
+              "Name and bio use the words people search, not only a brand name",
+              "[Business account setup](/guides/pinterest-business-account-setup/)"
+            ],
+            [
+              "Day-one baseline recorded",
+              "Starting impressions, pin clicks and outbound clicks noted with a date",
+              "[Analytics explained](/guides/pinterest-analytics-explained/) · [Our results](/guides/our-pinterest-results/)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "We claimed this website on 11 November 2026 with the HTML tag route. If your claim fails, the usual cause is claiming a slightly different address than the one your site actually lives on — the [claim guide](/guides/claim-website-pinterest-rich-pins/) walks through the fixes in order."
+        }
+      ]
+    },
+    {
+      "heading": "2. Keyword research checklist (one row per pin)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Every pin starts as one row in a simple list: one main search phrase, written down before you design anything. The free workflow — autocomplete, guided search, Trends, your own analytics — is taught in full in the [keyword research guide](/guides/pinterest-keyword-research/). This section is just the audit version of it."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "☐ Check",
+            "Done when",
+            "Learn it"
+          ],
+          "rows": [
+            [
+              "One main phrase chosen, exact wording recorded",
+              "Phrase copied as typed in Pinterest search, not paraphrased",
+              "[Keyword research](/guides/pinterest-keyword-research/)"
+            ],
+            [
+              "Demand checked in Trends",
+              "Shape is steady, rising or seasonal — not flat near zero; seasonal topics scheduled 6–10 weeks ahead of the peak",
+              "[Pinterest Trends](/guides/pinterest-trends-niche-research/)"
+            ],
+            [
+              "Search intent matched",
+              "Top pins for the phrase match your format (steps, list, ideas, how-to)",
+              "[Keyword research](/guides/pinterest-keyword-research/)"
+            ],
+            [
+              "Phrase specific enough for a new account",
+              "Specific phrase beats a broad crowd phrase",
+              "[Keyword research](/guides/pinterest-keyword-research/)"
+            ],
+            [
+              "List row started",
+              "Phrase, source, demand shape, planned title and destination filled in",
+              "[Keyword research](/guides/pinterest-keyword-research/)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "3. Pin creation checklist (run before every publish)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This is the two-minute audit you run on every pin, in this order. Title first, destination last — if either fails, fix it before publishing, because both are cheap to fix now and expensive to discover a month later. The reasoning behind each rule is in the [SEO guide](/guides/pinterest-seo-guide/); this table is the pass/fail version."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "☐ Check",
+            "Done when",
+            "Learn it"
+          ],
+          "rows": [
+            [
+              "Title: phrase first, then benefit — and distinct",
+              "Search phrase opens the title; no other pin uses the same title",
+              "[SEO guide](/guides/pinterest-seo-guide/) · [Which pins get clicks](/guides/which-pins-get-clicks/)"
+            ],
+            [
+              "Description: natural sentences, related phrases",
+              "2–3 readable sentences with a clear reason to click — not a keyword dump",
+              "[SEO guide](/guides/pinterest-seo-guide/)"
+            ],
+            [
+              "Affiliate disclosure present (if the pin carries an affiliate link)",
+              "Disclosure on the pin and on the landing page",
+              "[Affiliate marketing guide](/guides/pinterest-affiliate-marketing-guide/)"
+            ],
+            [
+              "Image text readable at thumbnail size",
+              "Key phrase or short version legible when small",
+              "[SEO guide](/guides/pinterest-seo-guide/)"
+            ],
+            [
+              "Alt text written",
+              "Plain, accurate description including the topic — not left blank",
+              "[SEO guide](/guides/pinterest-seo-guide/)"
+            ],
+            [
+              "Fresh: new design and new title angle",
+              "Not an identical re-pin of an existing pin",
+              "[Pin strategy](/guides/pinterest-pin-strategy/)"
+            ],
+            [
+              "Destination is the exact page promised — and tested",
+              "Clicking the pin lands on the promised page, never the homepage",
+              "[SEO guide](/guides/pinterest-seo-guide/) · [Which pins get clicks](/guides/which-pins-get-clicks/)"
+            ],
+            [
+              "Promise matches the page",
+              "Page title and content deliver what the pin promises",
+              "[Which pins get clicks](/guides/which-pins-get-clicks/)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "4. Board setup checklist",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Boards are ranking assets, not folders. A board named for a search helps Pinterest place every pin saved to it; a cute personal name helps no one find anything. Audit boards when you create them, then tidy quarterly."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "☐ Check",
+            "Done when",
+            "Learn it"
+          ],
+          "rows": [
+            [
+              "Board name reads like a search",
+              "Name uses the words people type for that topic",
+              "[SEO guide](/guides/pinterest-seo-guide/)"
+            ],
+            [
+              "Board description keyworded",
+              "One or two natural sentences naming the topic",
+              "[SEO guide](/guides/pinterest-seo-guide/)"
+            ],
+            [
+              "Pin saved to its most relevant board first",
+              "First save is the strongest topical match",
+              "[SEO guide](/guides/pinterest-seo-guide/)"
+            ],
+            [
+              "Boards focused, not overlapping",
+              "A handful of sharp boards; no near-duplicates",
+              "[Pin strategy](/guides/pinterest-pin-strategy/)"
+            ],
+            [
+              "Quarterly tidy scheduled",
+              "Merge or rename anything that does not read like a search",
+              "[Pin strategy](/guides/pinterest-pin-strategy/)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "5. Publish routine checklist",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A checklist per pin only works inside a rhythm you keep. Our account publishes 3 fresh video pins a day at fixed times; yours can be one a day — the audit is the same. What matters is that the rhythm survives busy weeks."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "☐ Check",
+            "Done when",
+            "Learn it"
+          ],
+          "rows": [
+            [
+              "Fixed rhythm kept this week",
+              "Pins went out at the planned times — no burst, then silence",
+              "[Pin strategy](/guides/pinterest-pin-strategy/)"
+            ],
+            [
+              "Every pin fresh and keyworded",
+              "Quality held at your chosen volume; if quality drops, the volume is wrong",
+              "[Pin strategy](/guides/pinterest-pin-strategy/)"
+            ],
+            [
+              "Batch link check done",
+              "Every destination clicked once before scheduling",
+              "[Pin strategy](/guides/pinterest-pin-strategy/)"
+            ],
+            [
+              "One variable changed at a time",
+              "Next experiment isolated so the result means something",
+              "[SEO guide](/guides/pinterest-seo-guide/)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "6. Weekly and monthly review checklist",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Reviews are where the checklist pays off: your own numbers tell you which phrases and topics to repeat. Keep weekly checks to five minutes and monthly reviews to thirty — daily judging on a new account mostly measures noise, and deleting slow pins destroys the evidence you need. Definitions for every number below are in [Analytics explained](/guides/pinterest-analytics-explained/)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "When",
+            "☐ Check",
+            "Done when",
+            "Learn it"
+          ],
+          "rows": [
+            [
+              "Weekly (5 min)",
+              "Pins published on schedule",
+              "No gaps in the rhythm",
+              "[Pin strategy](/guides/pinterest-pin-strategy/)"
+            ],
+            [
+              "Weekly (5 min)",
+              "Unusual early clicks noted",
+              "Written down — not acted on yet",
+              "[Pin strategy](/guides/pinterest-pin-strategy/)"
+            ],
+            [
+              "Monthly (30 min)",
+              "Funnel read: impressions → pin clicks → outbound clicks",
+              "Weakest step named in one sentence",
+              "[Analytics explained](/guides/pinterest-analytics-explained/)"
+            ],
+            [
+              "Monthly (30 min)",
+              "Top Pins sorted by outbound clicks; winners listed",
+              "Next month's topics come from winners",
+              "[Which pins get clicks](/guides/which-pins-get-clicks/)"
+            ],
+            [
+              "Monthly (30 min)",
+              "Saves checked (keep-worthiness)",
+              "If saves sit near zero, more save-worthy formats planned",
+              "[How the algorithm works](/guides/pinterest-algorithm/)"
+            ],
+            [
+              "Monthly (30 min)",
+              "Impressions judged on a 30-day view",
+              "Trend assessed — not a 7-day comparison against a peak",
+              "[Pinterest impressions](/guides/pinterest-impressions/)"
+            ],
+            [
+              "Monthly (30 min)",
+              "Winning phrases expanded, dead phrases retired",
+              "Result column updated for every pin",
+              "[Keyword research](/guides/pinterest-keyword-research/)"
+            ],
+            [
+              "Monthly (30 min)",
+              "Numbers logged with scope and date range",
+              "This month comparable to last month",
+              "[Our results](/guides/our-pinterest-results/)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Common fails: what a missed tick actually costs",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Most of these cost us real weeks before we understood them. None of them needs a new tool to fix — each one is a tick that was skipped. The full list of twelve, with fixes, is in [12 Pinterest mistakes beginners make](/guides/pinterest-mistakes-to-avoid/)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Missed tick",
+            "What it cost us",
+            "Fix"
+          ],
+          "rows": [
+            [
+              "Same title on many pins",
+              "Twelve pins with one identical title earned zero clicks for weeks",
+              "One distinct, phrase-first title per pin — [Which pins get clicks](/guides/which-pins-get-clicks/)"
+            ],
+            [
+              "Pins linked to the homepage",
+              "Impressions arrived while outbound clicks stayed at zero",
+              "Link the exact page promised — [SEO guide](/guides/pinterest-seo-guide/)"
+            ],
+            [
+              "Clever titles with no searchable words",
+              "Pinterest had nothing to match the pins against",
+              "Phrase first, hook second — [Pinterest impressions](/guides/pinterest-impressions/)"
+            ],
+            [
+              "Content nobody saves",
+              "Zero saves across our first 36 pins to this website, capping distribution",
+              "Plan save-worthy formats — [How the algorithm works](/guides/pinterest-algorithm/)"
+            ],
+            [
+              "Judging daily and deleting slow pins",
+              "Pins earned first clicks weeks later, untouched — deleted pins teach nothing",
+              "Judge monthly; fix future pins — [Pin strategy](/guides/pinterest-pin-strategy/)"
+            ],
+            [
+              "Bursts, then silence",
+              "Fresh-pin evidence stops, and impressions slide with it",
+              "Fixed rhythm you can hold for 90 days — [Pin strategy](/guides/pinterest-pin-strategy/)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Your first run (15 minutes)",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Run the setup audit (section 1). If the website is not claimed yet, claim it first — [how to claim your website on Pinterest](/guides/claim-website-pinterest-rich-pins/).",
+            "Pick one phrase for your next pin using the keyword checks (section 2) and write the list row.",
+            "Build the pin, then run the pin creation checks (section 3) top to bottom. Fix failures before publishing — title and destination first.",
+            "Save it to its most relevant board (section 4), publish on your fixed rhythm (section 5), and put the weekly and monthly reviews in your calendar (section 6).",
+            "New to the whole sequence? The [Start Here roadmap](/start-here/) puts this checklist in order with the rest of your first 90 days."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Watch: our video on this",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We publish one short video per guide on our YouTube channel. This is the one for this guide."
+        },
+        {
+          "type": "video",
+          "youtube_id": "itruApkVSTY",
+          "title": "Pinterest SEO Checklist for Beginners: 5 Steps Before You Pin",
+          "caption": "Our video walkthrough of the pre-publish audit: five steps before you pin, in under a minute. The full tick-box version is above."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How is this checklist different from the Pinterest SEO guide?",
+      "answer": "The [SEO guide](/guides/pinterest-seo-guide/) teaches the system — how Pinterest search works and why each step matters. This checklist is the audit routine: tick-box checks you run before publishing and on review days, each linked back to the guide that teaches it. Read the guide to learn; use this page to verify."
+    },
+    {
+      "question": "How often should I run the full checklist?",
+      "answer": "Setup checks once, then quarterly. Pin creation checks before every publish (about two minutes). Weekly checks in five minutes. Monthly review in thirty minutes. Running the full audit daily is unnecessary — pins rank over weeks, not hours."
+    },
+    {
+      "question": "Should I fix old pins that fail the checklist?",
+      "answer": "Generally, fix future pins and leave the library intact. Pins are placed slowly — several of ours earned their first outbound click weeks after publishing, untouched. Deleting slow pins removes both the pin and the evidence. The exception is a broken or wrong destination link: fix that wherever you find it."
+    },
+    {
+      "question": "What if a pin fails one check — publish anyway?",
+      "answer": "Fix the title and the destination before publishing; both take seconds and both decide whether the pin can be found and clicked at all. Alt text and description wording are also quick fixes. Publishing a pin you know fails a basic check just creates another zero to explain later."
+    },
+    {
+      "question": "Will ticking every box guarantee rankings or traffic?",
+      "answer": "No. The checklist removes fixable misses; it cannot create demand for a topic, speed up Pinterest's testing of a new account, or make people engage. Our account still needed most of a month of daily keyworded pins to move from 142 to 2,183 impressions. Judge on 30-day trends, and treat the checklist as hygiene, not a promise."
+    }
+  ],
+  "key_takeaways": [
+    "Setup once, pin checks every publish, review weekly and monthly — that rhythm is the checklist.",
+    "The three ticks that matter most: one phrase per pin, a distinct phrase-first title, and the exact page promised as the destination.",
+    "This page audits; the linked guides explain. If a check fails, learn the step instead of guessing.",
+    "A missed tick is cheap before publish and expensive after — duplicate titles cost us weeks of zero clicks.",
+    "No checklist guarantees ranking. Remove the misses, publish steadily, and judge on 30-day trends."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Business",
+      "url": "https://business.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Help Center",
+      "url": "https://help.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Trends",
+      "url": "https://trends.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Help Center — Review Pin specs",
+      "url": "https://help.pinterest.com/en/article/review-pin-specs"
+    },
+    {
+      "label": "Pinterest Help Center — Pin performance and distribution",
+      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+    }
+  ]
+}

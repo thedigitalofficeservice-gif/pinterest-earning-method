@@ -1,0 +1,219 @@
+{
+  "order": 0,
+  "slug": "how-to-grow-on-pinterest",
+  "category": "pinterest-growth",
+  "title": "How to Grow on Pinterest: The Beginner's Roadmap (With Our Real Numbers)",
+  "meta_title": "How to Grow on Pinterest: Beginner's Roadmap",
+  "description": "How to grow a Pinterest account from zero: the roadmap we followed, our real 30-day numbers, and the order that matters — impressions first, clicks second.",
+  "excerpt": "Growing on Pinterest means growing three numbers in order: impressions, pin clicks, outbound clicks. Here is the roadmap we actually followed, with our real 30-day numbers — small, honest, and checkable.",
+  "read_mins": 10,
+  "sections": [
+    {
+      "heading": "Quick answer: what growth on Pinterest actually is",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Growth on Pinterest is not followers. It is a funnel of three numbers: impressions (Pinterest showed your pin), pin clicks (someone opened your pin), and outbound clicks (someone left Pinterest for your website). A new account starts near zero on all three because Pinterest has no history to judge you by, so it tests your pins on small audiences. Growth is what happens when steady, keyworded, fresh pins give the system enough evidence to show you to more people. On our beginner account, the pins pointing to this website went from 142 impressions (12 November 2026) to 2,183 impressions in the last 30 days measured on 25 November 2026 — pin clicks 2 → 74, outbound clicks 0 → 9. Small numbers. Real ones. This guide explains the order they moved in, and how to copy the process."
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/pinterest-analytics-overview.png",
+          "alt": "Pinterest Analytics overview for the @wexontech account, last 30 days: 10.64k impressions, 363 engagements, 24 outbound clicks, 1 save, 415 total audience.",
+          "caption": "Our account's Analytics overview, 30 October – 29 November 2026 (whole account, all boards). Impressions 10,637; engagements 363; outbound clicks 24; saves 1; total audience 415. The graph is the shape of early growth: flat, then climbing."
+        }
+      ]
+    },
+    {
+      "heading": "The three numbers, in the order they move",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/growth-chart.svg",
+          "alt": "Bar chart of our impressions for pins to this website: 142 in the 30 days to 12 November 2026 (15 pins) rising to 2,183 in the 30 days to 25 November 2026 (36 pins).",
+          "caption": "Our impressions growth, pins to this website only (Pinterest Analytics displayed totals). More fresh pins meant more searches matched — growth came from accumulation, not one viral pin."
+        },
+        {
+          "type": "p",
+          "text": "Impressions move first. Pinterest cannot send you clicks until it decides to show your pins, and it decides that from relevance (your keywords), freshness (new pins), and early engagement. Pin clicks move second: of every 100 impressions, only a few people open the pin — on our data, 3.39% by 25 November. Outbound clicks move last and slowest: 0.41% of impressions became website visits. Beginners who judge week two by outbound clicks conclude 'Pinterest doesn't work'; beginners who judge by impressions see the system warming up. Read the full definitions in [Pinterest Analytics explained](/guides/pinterest-analytics-explained/)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Metric (pins to this website, last 30 days)",
+            "12 Nov 2026 (15 pins)",
+            "25 Nov 2026 (36 pins)"
+          ],
+          "rows": [
+            [
+              "Impressions (Pinterest displayed total)",
+              "142*",
+              "2,183"
+            ],
+            [
+              "Pin clicks",
+              "2",
+              "74"
+            ],
+            [
+              "Outbound clicks",
+              "0",
+              "9"
+            ],
+            [
+              "Engagements",
+              "—",
+              "83"
+            ],
+            [
+              "Saves",
+              "0",
+              "0"
+            ],
+            [
+              "Pin-click rate",
+              "1.41%",
+              "3.39%"
+            ],
+            [
+              "Outbound rate",
+              "0.00%",
+              "0.41%"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "*The 12 November figure is the sum of per-pin rows; Pinterest's displayed totals and per-pin sums differ because Pinterest groups pins with the same image and link. We publish displayed totals as the headline and say so — the full dated record is on [Our Pinterest Results](/guides/our-pinterest-results/)."
+        }
+      ]
+    },
+    {
+      "heading": "The roadmap, step by step",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Set up a free [business account and claim your website](/guides/pinterest-business-account-setup/). Without Analytics you are guessing.",
+            "Pick a niche from demand, not from what you like: check it in [Pinterest Trends](/guides/pinterest-trends-niche-research/) first. We dropped gym products for gadgets this way.",
+            "Learn [Pinterest SEO](/guides/pinterest-seo-guide/) and build a keyword list with the [free keyword methods](/guides/pinterest-keyword-research/).",
+            "Publish fresh pins on a rhythm you can keep for 90 days. We publish 3 video pins a day at fixed times; the rhythm matters more than the number. See [pin strategy](/guides/pinterest-pin-strategy/).",
+            "Link every pin to the exact page it promises — never your homepage. Our early homepage links are a large part of why outbound clicks lagged impressions.",
+            "Read Analytics monthly. Find the pins earning pin clicks, make more like them, and fix the [mistakes](/guides/pinterest-mistakes-to-avoid/) the data exposes."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What actually changed our numbers",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Three things coincided with the rise from 142 to 2,183 impressions. First, volume with variety: the pin count went from 15 to 36, each with its own keyword-first title, giving Pinterest more distinct searches to match us against. Second, time: pins rank slowly, and several pins that had zero clicks on 12 November had earned their first outbound click by 25 November with no edits at all — the system simply needed weeks to place them. Third, consistency: a fixed daily rhythm meant new evidence arrived every day. What did NOT change the numbers: follower count (still 1), and saves (still 0 on those pins — our content was clickable before it was save-worthy, a weakness the [algorithm guide](/guides/pinterest-algorithm/) explains)."
+        }
+      ]
+    },
+    {
+      "heading": "What growth does not look like",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "It is not linear. Our daily impressions graph is flat, then spiky, then climbing — individual pins sit near zero for weeks and then get picked up.",
+            "It is not followers. We reached 10k monthly views with 1 follower because Pinterest search does not need an audience to rank a pin.",
+            "It is not income. Nine outbound clicks is proof the chain works, not a business. Earning routes come after traffic — see the honest [earning overview](/guides/how-to-make-money-on-pinterest/).",
+            "It is not guaranteed. These are one beginner account's early numbers in one niche. Your niche, keywords and consistency will move your curve differently."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How to grow on Pinterest as a beginner: the first 30 days",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If you are starting from zero, your first month has one job: set the account up correctly and give Pinterest enough fresh, keyworded pins to learn what you are about. Here is the exact sequence we followed, in order — each step links to the guide that covers it in full."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Create a free [business account](/guides/pinterest-business-account-setup/) (or convert your personal one). This unlocks Analytics; without it you cannot see impressions, pin clicks or outbound clicks.",
+            "[Claim your website](/guides/claim-website-pinterest-rich-pins/) so Pinterest attributes your pins to your domain and you can measure website visits properly.",
+            "Set up 3–5 focused [boards](/guides/pinterest-board-strategy/), named with the words people actually search — one clear topic each. Save every new pin to its most relevant board first.",
+            "Build a keyword list before you publish: use the [free keyword methods](/guides/pinterest-keyword-research/) (Pinterest search suggestions and Trends), then run each pin through the [SEO checklist](/guides/pinterest-seo-checklist/). Titles come first — one search phrase per pin, per the [SEO guide](/guides/pinterest-seo-guide/).",
+            "Publish fresh pins on a rhythm you can keep. We publish 3 fresh video pins a day at fixed times; one good fresh pin a day beats a burst you abandon. The [pin strategy guide](/guides/pinterest-pin-strategy/) covers frequency and batching.",
+            "Link every pin to the exact page it promises — never your homepage. Our early homepage links earned impressions with zero website visits.",
+            "At day 30, review Analytics in order: impressions first, pin clicks second, outbound clicks last. The [impressions guide](/guides/pinterest-impressions/) explains what low early numbers mean and when to worry."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "What did that first month look like for us? Our account started near zero. By 12 November 2026, 15 pins pointing to this website had earned 142 impressions and zero outbound clicks. By 25 November, 36 pins had earned 2,183 impressions, 74 pin clicks and the first 9 outbound clicks. Across the whole account (all boards), 30 October – 29 November 2026 produced 10,637 impressions. Those numbers moved together with pin count, keyword-first titles and time — we cannot credit any single step, and your niche and consistency will produce a different curve. The honest beginner expectation: impressions in the hundreds in month one, outbound clicks possibly zero, and no follower count required at any point — we reached 10k monthly views with 1 follower."
+        }
+      ]
+    },
+    {
+      "heading": "Your first 90 days",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Days 1–7: business account, claimed website, niche checked in Trends, keyword list started. Days 8–30: publish fresh pins daily or near-daily; expect impressions in the hundreds, outbound clicks possibly zero — that was our first month too. Days 31–60: first pins start ranking; pin clicks appear; make second and third designs for the topics earning clicks. Days 61–90: outbound clicks should exist if your links point at exact pages; review monthly, double down on the top topics, and only then consider a second format or an earning route. The [Start Here page](/start-here/) lays this out as a checklist."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How long does it take to grow on Pinterest?",
+      "answer": "Our account took most of a month to move from triple-digit impressions to thousands, and outbound clicks arrived later. Treat 90 days of steady pinning as the first fair test, and judge monthly."
+    },
+    {
+      "question": "How many pins a day should a beginner publish?",
+      "answer": "As many fresh pins as you can sustain without quality collapse. We publish 3 a day. One good fresh pin daily for 90 days beats 30 pins in a weekend followed by silence."
+    },
+    {
+      "question": "Why do my impressions rise but my website visits don't?",
+      "answer": "Because the funnel narrows at every step: on our data only 0.41% of impressions became visits. Check that pins link to the exact page promised, and that the pin title matches what the page delivers. See [which pins get clicks](/guides/which-pins-get-clicks/)."
+    },
+    {
+      "question": "Do saves matter for growth?",
+      "answer": "Yes — saves are one of the engagement signals Pinterest names, and our zero-save start is a real weakness we are fixing with more save-worthy content. But saves are not the only signal; clicks and outbound clicks count too."
+    },
+    {
+      "question": "Do I need followers to grow on Pinterest as a beginner?",
+      "answer": "No. Pinterest is search-driven: a pin can rank for its keywords with zero followers. Our account reached 10k monthly views with 1 follower. Followers help distribution; they are not a requirement to be found."
+    }
+  ],
+  "key_takeaways": [
+    "Growth = impressions → pin clicks → outbound clicks, in that order. Judge each stage by its own number.",
+    "Our real 30-day move: 142 → 2,183 impressions, 2 → 74 pin clicks, 0 → 9 outbound clicks (pins to this website).",
+    "Keywords, fresh pins and a sustainable daily rhythm are the levers a beginner actually controls.",
+    "Link every pin to the exact page it promises — never the homepage.",
+    "Followers are not required: 10k monthly views with 1 follower."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Help Center — Analytics",
+      "url": "https://help.pinterest.com/en/business/article/pinterest-analytics"
+    },
+    {
+      "label": "Pinterest Business",
+      "url": "https://business.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Trends",
+      "url": "https://trends.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Help Center — Pin performance and distribution",
+      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+    },
+    {
+      "label": "Pinterest Help Center — Create a Pin from an image or video",
+      "url": "https://help.pinterest.com/en/article/create-a-pin-from-an-image-or-video"
+    },
+    {
+      "label": "Pinterest Community Guidelines",
+      "url": "https://policy.pinterest.com/en/community-guidelines-2025"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "order": 7,
+  "slug": "pinterest-pin-strategy",
+  "category": "pinterest-growth",
+  "title": "Pin Strategy: How Many Pins, How Often, and Why Fresh Beats Repeated",
+  "meta_title": "Pinterest Pin Strategy: How Many Pins & How Often",
+  "description": "Pinterest pin strategy for beginners: how many pins per day, why fresh pins beat repeats, batching, and the exact 3-a-day routine behind our account's growth.",
+  "excerpt": "How many pins a day? The honest answer: as many fresh pins as you can sustain. Here is the routine behind our numbers, why fresh beats repeated, and how to batch a week of pins.",
+  "read_mins": 8,
+  "sections": [
+    {
+      "heading": "Quick answer: consistency beats volume",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "There is no magic number of pins per day. What moved our account — from 142 to 2,183 impressions in a month on pins to this website — was a fixed daily rhythm of fresh pins sustained without gaps: 3 new video pins a day at 07:00, 15:00 and 20:00 Pakistan time, every day. A beginner publishing one good fresh pin daily for 90 days will outgrow someone who publishes 50 pins in a weekend and stops. Strategy is choosing a rhythm you can keep, making every pin fresh and keyworded, and reviewing monthly."
+        }
+      ]
+    },
+    {
+      "heading": "Fresh pins: the rule underneath everything",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest's distribution favours fresh pins — pins it has not seen before. Fresh means a new image, or the same destination presented with a genuinely new design and title. It does not mean re-pinning the identical image to more boards, and it does not mean near-identical copies with one word changed. Each fresh pin is a new chance to match a search; repeats compete with your own earlier pin for the same match. Our duplicate-title experiment proved the cost: twelve pins with one identical title earned zero clicks in their first weeks, while distinct titles around them grew. One destination can absolutely have many pins — they just each need their own design and their own keyword angle."
+        }
+      ]
+    },
+    {
+      "heading": "How many pins per day? A decision framework",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Your situation",
+            "Sustainable rhythm",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Complete beginner, limited time",
+              "1 fresh pin/day",
+              "Builds the habit and the evidence base without burnout"
+            ],
+            [
+              "Beginner with a content library (blog, shop)",
+              "2–3 fresh pins/day",
+              "More distinct searches covered; our current rhythm"
+            ],
+            [
+              "Established account with proven topics",
+              "3–5 fresh pins/day",
+              "Scale what the data already validated"
+            ],
+            [
+              "Anyone tempted by 20+/day",
+              "Don't",
+              "Quality and distinctness collapse; spam patterns risk the account"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The right number is the largest one you can hold for 90 days with every pin still distinct and keyworded. If quality drops, the number is wrong, whatever it is."
+        }
+      ]
+    },
+    {
+      "heading": "How many pins should you post per day? What Pinterest actually says",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest does not publish an official ideal number of pins per day. Its business help page on pin performance and distribution says to create pins frequently and consistently to grow your following and reach, and to aim to create original content weekly — that is a floor about originality, not a daily quota. The only hard numbers Pinterest publishes are tool ceilings (its bulk creation tool accepts up to 200 pins at a time, and RSS auto-publish creates up to 200 pins per day); those are capacity limits for large catalogues, not recommendations for a beginner account. Any blog quoting an official daily target — 15, 25, 50 — is quoting old webinar folklore or another tool's advice, not current Pinterest guidance."
+        },
+        {
+          "type": "p",
+          "text": "More pins only help when each one is genuinely fresh. The same help page warns against repeatedly saving the same pins or uploading content that already exists on Pinterest: you may get flagged as spam and temporarily blocked from creating pins. That is the real risk of high volume — not a magic threshold, but repetition. Twenty near-identical pins compete with each other for the same searches and look like the behaviour Pinterest's spam rules describe. Our own practice is 3 fresh pins a day at fixed times, held since 19 November 2026; across the following month, impressions on pins pointing to this website rose from 142 to 2,183. We state that as context, not proof: titles, topics and pin count all changed together, so frequency alone cannot claim the credit. The honest rule is the one in the table above — pick the largest daily number you can keep fresh, keyworded and on-schedule for 90 days, and use scheduling (next section) to hold it without living on the platform."
+        }
+      ]
+    },
+    {
+      "heading": "Seasonal content calendar: publish 45–90 days early",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest is a planning platform: people search for Halloween ideas in September, Christmas gifts in October, and New Year organisation in December. A seasonal pin published in the event's own week is usually too late — the searches already peaked. The working rule is to publish seasonal pins 45–90 days before the moment people act. The table below is general planning guidance (not Pinterest data): pair each month with the searches building toward it, then confirm the shape for your own topics in [Pinterest Trends](/guides/pinterest-trends-niche-research/) before you commit a batch."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Publish in",
+            "Searches building toward",
+            "Pin angles that fit"
+          ],
+          "rows": [
+            [
+              "January",
+              "New Year goals, organisation, fitness starts",
+              "Routines, planners, small-space organisation"
+            ],
+            [
+              "February",
+              "Valentine's Day, early spring cleaning",
+              "Gift ideas, cards, spring refresh on a budget"
+            ],
+            [
+              "March",
+              "Easter, spring home and garden",
+              "Easter decor, garden planning, spring cleaning checklists"
+            ],
+            [
+              "April",
+              "Mother's Day (May), spring projects",
+              "Gift guides, handmade ideas, outdoor projects"
+            ],
+            [
+              "May",
+              "Summer, weddings, Father's Day (June)",
+              "Summer routines, wedding planning, gift ideas"
+            ],
+            [
+              "June",
+              "Summer travel, back-to-school planning begins",
+              "Travel checklists, school-supply planning"
+            ],
+            [
+              "July",
+              "Back-to-school peak, late summer",
+              "School routines, dorm ideas, study setups"
+            ],
+            [
+              "August",
+              "Autumn decor, Halloween planning starts",
+              "Fall home ideas, Halloween costumes and decor"
+            ],
+            [
+              "September",
+              "Halloween peak, Thanksgiving planning",
+              "Halloween party ideas, autumn recipes and decor"
+            ],
+            [
+              "October",
+              "Christmas planning and gift searches",
+              "Gift guides, Christmas decor, advent ideas"
+            ],
+            [
+              "November",
+              "Christmas peak, New Year planning begins",
+              "Christmas recipes, last-minute gifts, planners"
+            ],
+            [
+              "December",
+              "New Year, January organisation searches",
+              "Goal planners, decluttering, fresh-start routines"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Two cautions. First, this calendar is a starting grid, not a promise: your niche may peak in different weeks, and Pinterest Trends shows your topic's real curve — trust the curve over the grid. Second, seasonal pins still need the same fundamentals as any pin: one clear search phrase, a fresh image, and a link to a page that keeps the promise. Seasonality multiplies good pins; it does not rescue vague ones."
+        }
+      ]
+    },
+    {
+      "heading": "Batching: how we produce 3 a day without living on Pinterest",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/pinning-week.svg",
+          "alt": "Diagram of our pinning week: batch-create a week of fresh pins in one sitting, publish 3 a day at fixed times, first-save each pin to its most relevant board, glance weekly, review monthly.",
+          "caption": "Our actual rhythm since 19 November 2026: batch production, three fixed daily slots, monthly decisions. Consistency beats volume."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Pick the week's topics from your keyword list — one search phrase per pin, no repeats.",
+            "Write titles keyword-first, then the hook. The title is decided before any design work.",
+            "Produce in batches: same template family, different content. We rotate visual styles so the account doesn't look like one repeated template.",
+            "Schedule at fixed times. Pinterest's own scheduler and established tools both work; fixed times make your data comparable week to week.",
+            "Link each pin to the exact page it promises. Batch the link check too — a wrong destination wastes the whole pin."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Boards: fewer, sharper",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Boards are ranking assets, not folders. Name each board for a search people actually make, keep the count focused (a handful of sharp boards beats thirty vague ones), and save each new pin to its single most relevant board first. Board names carry keywords just like titles do — 'Gadget' worked for our product board because it matches searches; a cute name would not have. Review boards quarterly: merge near-duplicates, rename anything that doesn't read like a search. The full board setup — how many boards, naming, sections, covers and the quarterly tidy — is in the [board strategy guide](/guides/pinterest-board-strategy/); this page covers the pin rhythm that fills them."
+        }
+      ]
+    },
+    {
+      "heading": "The 90-day review rhythm",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Weekly (5 minutes): confirm pins went out on schedule; note any pin with unusual early clicks.",
+            "Monthly (30 minutes): read the funnel in [Analytics](/guides/pinterest-analytics-explained/); sort by outbound clicks; list next month's topics from what earned clicks.",
+            "Day 90: full review against [Our Pinterest Results](/guides/our-pinterest-results/)-style baselines. Keep the rhythm, change the topics, or change the format — one variable at a time."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How many pins per day is best for a new account?",
+      "answer": "The most you can sustain with every pin fresh and keyworded. We run 3 a day; 1 a day held for 90 days beats bursts. There is no official number."
+    },
+    {
+      "question": "Is posting more pins per day better?",
+      "answer": "Only if every extra pin is genuinely fresh — a new design with its own keyword angle. Pinterest's own help warns that repeatedly uploading content that already exists can get you flagged as spam and temporarily blocked from creating pins. More distinct pins cover more searches; more near-identical pins compete with themselves. Sustainability beats volume."
+    },
+    {
+      "question": "Can I pin the same link multiple times?",
+      "answer": "Yes — with a new design and a new keyword angle each time. Identical repeats compete with themselves and can look like spam."
+    },
+    {
+      "question": "What time of day should I pin?",
+      "answer": "Pick fixed times and keep them, so your data stays comparable. We use 07:00, 15:00 and 20:00 local time. Consistency matters more than the specific hour."
+    },
+    {
+      "question": "Should I delete old pins that never got clicks?",
+      "answer": "Generally no — pins get placed slowly and some of ours earned first clicks weeks later untouched. Fix future pins; leave the library intact."
+    }
+  ],
+  "key_takeaways": [
+    "Consistency beats volume: a fixed daily rhythm for 90 days is the strategy.",
+    "Fresh pins only: new design + distinct keyword title per pin, even for the same link.",
+    "Our rhythm: 3 fresh video pins a day at fixed times — impressions 142 → 2,183 in a month.",
+    "Boards named for searches, each pin to its most relevant board first.",
+    "Review monthly on outbound clicks; change one variable at a time."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Business",
+      "url": "https://business.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Help Center",
+      "url": "https://help.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Help Center — Pin performance and distribution",
+      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+    },
+    {
+      "label": "Pinterest Trends",
+      "url": "https://trends.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Help Center — Create a Pin from an image or video",
+      "url": "https://help.pinterest.com/en/article/create-a-pin-from-an-image-or-video"
+    },
+    {
+      "label": "Pinterest Help Center — Review Pin specs",
+      "url": "https://help.pinterest.com/en/article/review-pin-specs"
+    },
+    {
+      "label": "Pinterest Community Guidelines",
+      "url": "https://policy.pinterest.com/en/community-guidelines-2025"
+    }
+  ]
+}

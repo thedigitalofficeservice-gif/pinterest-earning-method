@@ -1,0 +1,174 @@
+{
+  "order": 11,
+  "slug": "pinterest-business-account-setup",
+  "category": "pinterest-strategy",
+  "title": "Pinterest Business Account Setup: Claim Your Website + Rich Pins",
+  "meta_title": "Pinterest Business Account Setup Guide",
+  "description": "Pinterest business account setup step by step: create or convert, claim your website, Rich Pins and Analytics — the exact setup we use ourselves.",
+  "excerpt": "A free business account is the foundation of everything on Pinterest: Analytics, Rich Pins and a claimed website. Here is the exact setup we run on our own account.",
+  "read_mins": 9,
+  "sections": [
+    {
+      "heading": "Quick answer: free, 15 minutes, non-negotiable",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/setup-steps.svg",
+          "alt": "Flow diagram of business account setup: create the free business account, claim your website, complete the profile, create 3–5 search-named boards, publish the first fresh pin.",
+          "caption": "The setup order that matters. Claiming your website early is what makes Analytics — and therefore every later decision — possible."
+        },
+        {
+          "type": "p",
+          "text": "A Pinterest business account is free and unlocks the tools growth depends on: Analytics (so you can measure anything), website claiming (so your pins carry your domain's authority and your content is attributed to you), and Rich Pins (extra information pulled automatically from your pages). We set ours up before publishing anything serious and claimed this website on 11 November 2026. Every guide on this site assumes this setup is done — if you skip it, you are pinning blind."
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/pinterest-business.png",
+          "alt": "Pinterest Business homepage, the starting point for creating a free business account.",
+          "caption": "Pinterest Business (business.pinterest.com) — where business accounts, Analytics and claiming live."
+        }
+      ]
+    },
+    {
+      "heading": "Step 1: create or convert to a business account",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Go to [Pinterest Business](https://business.pinterest.com/) and choose to create a business account — or, if you already have a personal account with pins you want to keep, convert it instead (conversion keeps your pins, boards and followers).",
+            "Use an email you control long-term; this account will hold your Analytics history and claimed domain.",
+            "Choose your business type honestly (creator, blogger, shop, service). It affects which features Pinterest surfaces, not your ranking.",
+            "Complete the profile: a clear name (your brand, searchable), a profile photo, and a bio that says who you help and with what — keyworded, like a pin title."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Step 2: claim your website",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Claiming connects your domain to your account: pins from your site are attributed to you, your profile photo appears on them, and you unlock website analytics (which pins send you traffic). Pinterest's own instructions are the authority — follow [Claim your website](https://help.pinterest.com/en/business/article/claim-your-website) in the Help Center. The usual routes are adding a meta tag to your site's homepage, uploading an HTML file, or a DNS TXT record; on most site builders the meta tag is simplest. We claimed this site with the meta-tag route. After claiming, verify in Settings that the domain shows as claimed, then check Analytics → your claimed domain to confirm data is flowing. The full claim walkthrough — all four methods compared, the exact menu path, and what to do when Verify fails — is in [how to claim your website on Pinterest](/guides/claim-website-pinterest-rich-pins/)."
+        }
+      ]
+    },
+    {
+      "heading": "Step 3: Rich Pins — mostly automatic now",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Rich Pins pull extra information from your pages (article titles, product details, recipe data) using the structured data already on your site. Pinterest now applies Rich Pin treatment automatically when it detects valid metadata on your pages — there is no separate application to submit. What you control is the quality of your pages' metadata: clear titles, descriptions and structured data. If a pin from your site is not showing rich information, check the page's metadata first, not Pinterest's settings."
+        }
+      ]
+    },
+    {
+      "heading": "Step 4: set up boards for searches",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Create a small set of boards named for the searches you target — 'Pinterest SEO Tips', not 'My Favourites'. Write a keyworded description for each board. Save each new pin to its most relevant board first. Boards are ranking assets; treat their names with the same discipline as pin titles (see the [SEO guide](/guides/pinterest-seo-guide/))."
+        }
+      ]
+    },
+    {
+      "heading": "Step 5: find Analytics and take your baseline",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Analytics lives in the business hub (analytics.pinterest.com). On day one, record your baseline: impressions, pin clicks, outbound clicks, saves — even if they are all zero. That baseline is what makes future growth visible and honest. Our own baseline was 142 impressions and 0 outbound clicks; a month later it was 2,183 and 9. Without the baseline, that story is unprovable. The [analytics guide](/guides/pinterest-analytics-explained/) explains every metric; [Our Pinterest Results](/guides/our-pinterest-results/) shows the monthly record we keep."
+        }
+      ]
+    },
+    {
+      "heading": "Step 6: connect your other profiles",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Add your website link and social profiles to your Pinterest profile so visitors can find you elsewhere, and link back to Pinterest from your website's footer. These are small trust and discovery signals — and they make your brand recognisable across platforms, which matters when the same person meets you twice."
+        }
+      ]
+    },
+    {
+      "heading": "Common setup mistakes",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Staying on a personal account 'for now' — you lose Analytics history you can never recover.",
+            "Skipping the website claim, then wondering why website analytics are empty.",
+            "Cute board names with no searchable words.",
+            "A bio that says nothing searchable. Treat it like a pin title: who, what, for whom.",
+            "Publishing for weeks before taking a baseline — then having no honest before/after.",
+            "Letting the account email go stale — enforcement notices and appeal links arrive by email, so keep it current and monitored; if your account is ever suspended, the [suspension guide](/guides/pinterest-account-suspended/) covers diagnosis and the official appeal routes."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Watch: our video on this",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We publish one short video per guide on our YouTube channel. This is the one for this guide."
+        },
+        {
+          "type": "video",
+          "youtube_id": "CrX9UUzm4Z0",
+          "title": "Students: Skip This, Pin Blind",
+          "caption": "Our video on this setup: skip the business account and you pin blind — no Analytics, no claimed site. The free setup above takes about 15 minutes."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is a Pinterest business account free?",
+      "answer": "Yes, completely. Analytics, claiming and Rich Pins are all free features of a business account."
+    },
+    {
+      "question": "Will converting my personal account lose my pins?",
+      "answer": "No — conversion keeps your pins, boards and followers. It adds business features on top."
+    },
+    {
+      "question": "How do I claim my website if I use a site builder?",
+      "answer": "Most builders support the meta-tag method: Pinterest gives you a tag, you paste it into your site's head/settings area, then verify in Pinterest Settings. Pinterest's Help Center has per-platform instructions."
+    },
+    {
+      "question": "Do I need to apply for Rich Pins?",
+      "answer": "No — Pinterest now applies Rich Pin treatment automatically when it detects valid structured data on your pages. Keep your pages' metadata clean and check a pin from your site to confirm."
+    },
+    {
+      "question": "Can I claim more than one website?",
+      "answer": "Pinterest allows claiming websites you own; check the current limits in Settings → Claimed accounts, as features change."
+    }
+  ],
+  "key_takeaways": [
+    "Business account first — free, and everything measurable depends on it.",
+    "Claim your website (we did, 11 Nov 2026) so pins are attributed and website analytics flow.",
+    "Rich Pins are automatic from your pages' metadata — keep metadata clean.",
+    "Boards named for searches; bio written like a pin title.",
+    "Record your day-one baseline. Future growth is only provable against it."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Business",
+      "url": "https://business.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Help Center — Claim your website",
+      "url": "https://help.pinterest.com/en/business/article/claim-your-website"
+    },
+    {
+      "label": "Pinterest Help Center — Analytics",
+      "url": "https://help.pinterest.com/en/business/article/pinterest-analytics"
+    },
+    {
+      "label": "Pinterest Help Center — Create rich Pins",
+      "url": "https://help.pinterest.com/en/business/article/rich-pins"
+    },
+    {
+      "label": "Pinterest Help Center — Create a Pin from an image or video",
+      "url": "https://help.pinterest.com/en/article/create-a-pin-from-an-image-or-video"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "order": 21,
+  "slug": "sell-digital-products-pinterest",
+  "category": "pinterest-earning",
+  "title": "Selling Digital Products on Pinterest: Process, Honestly",
+  "meta_title": "Selling Digital Products on Pinterest: Process",
+  "description": "Selling digital products with Pinterest: choosing, building, listing and pinning a product — the real process, including our not-yet-launched one.",
+  "excerpt": "Digital products are Pinterest's highest-margin route — and the one with the most hype. Here is the real process: pick, build, list, pin. Including our own product, built but not yet launched.",
+  "read_mins": 9,
+  "sections": [
+    {
+      "heading": "Quick answer: product first, pins second, patience throughout",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/product-steps.svg",
+          "alt": "Flow diagram for selling a digital product on Pinterest: pick one specific problem, build the smallest useful product, list it where buyers are, pin the problem not the product, measure outbound clicks monthly.",
+          "caption": "The honest sequence. Pins come fourth, not first — a product nobody searches for stays unsold however good the pins are."
+        },
+        {
+          "type": "p",
+          "text": "Selling digital products on Pinterest means creating something downloadable once — a planner, template, workbook, printable or guide — listing it on a storefront, and using pins matched to buyer searches to send customers to it. The margin is attractive because delivery is automatic, but the route demands the most upfront work of any on this site: a genuinely useful product, a listing that converts, and traffic. We built a digital product ourselves (a 16-sheet Excel workbook with 500+ formulas, QA-checked) — and, honestly, it is built but not yet launched, so this guide teaches the process from first-hand building experience, with no sales figures to show and none invented."
+        }
+      ]
+    },
+    {
+      "heading": "Step 1: pick a product people search for",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Start from demand, like everything on Pinterest: check [Pinterest Trends](/guides/pinterest-trends-niche-research/) and search autocomplete for the problem your product solves ('budget planner printable', 'content calendar template', 'meal prep planner'). Digital products that work on Pinterest are practical tools people plan with — the save-worthy category. Validate specificity: 'planner' is a crowd; 'weekly meal prep planner for beginners' is a search. If nobody searches for the problem, the product has no Pinterest future however good it is."
+        }
+      ]
+    },
+    {
+      "heading": "Step 2: build something genuinely useful",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Our own product is an Excel workbook for running a small agency's operations — 16 connected sheets, 500+ formulas, built and QA-checked with zero formula errors before any thought of selling it. That order matters: the product must survive a buyer's first ten minutes. Whatever you build, finish it to the standard you'd want as a customer, test it on someone who isn't you, and document what it does precisely. A half-finished template generates refunds and kills the pin traffic you worked for."
+        }
+      ]
+    },
+    {
+      "heading": "Step 3: list it where buyers already are",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Storefront options include Etsy (built-in search traffic, fees per sale), Gumroad (simple, creator-friendly), or your own site (full control, you bring all traffic). We prepared our product for Gumroad (store created, listing copy written, price decided) — the upload step is still pending, which is exactly the honest state many products sit in. Choose based on where your buyers already shop and how much traffic you can send yourself; Pinterest pins can feed any of them."
+        }
+      ]
+    },
+    {
+      "heading": "Step 4: pin the product like a search result",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "One pin per buyer search phrase — the problem, the outcome, the format ('printable', 'template', 'spreadsheet').",
+            "Show the product in use: screenshots, pages, the finished result. Digital products sell on visible usefulness.",
+            "Link pins to the listing (or to your own product page that links onward), with honest descriptions of what's included.",
+            "Make save-worthy companions: a free checklist or sample page pins well and pre-sells the full product.",
+            "Track outbound clicks per pin; double down on the phrases that send buyers, not just viewers."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Step 5: price and expectations, honestly",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We set our workbook's launch price at $29 — a deliberate decision, not a market promise. Price from the product's usefulness and comparable listings, not from income goals. And set expectations by the traffic chain: product sales are outbound clicks that convert, and early Pinterest traffic is small (our account's first month: 9 outbound clicks across all pins). A digital product is a long-tail asset: built once, pinned for months, judged quarterly — not a launch-week lottery."
+        }
+      ]
+    },
+    {
+      "heading": "What we won't claim",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "No sales figures: our product is not launched yet, so there are none.",
+            "No 'passive income' language: building, listing, pinning and supporting a product is work; the delivery is automatic, the business isn't.",
+            "No market-size statistics: search demand you can check yourself in Trends beats any number printed here."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Watch: our video on this",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We publish one short video per guide on our YouTube channel. This is the one for this guide."
+        },
+        {
+          "type": "video",
+          "youtube_id": "B5Ksx482LM8",
+          "title": "Pinterest Users Plan Weeks Ahead",
+          "caption": "Our video on why Pinterest suits digital products: people plan weeks ahead, so a useful product pinned early keeps being found. This guide is the full sequence."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What digital products sell on Pinterest?",
+      "answer": "Practical planning tools: planners, templates, workbooks, printables, checklists — products people search for by problem and save for later. Validate the exact phrases in Trends and autocomplete first."
+    },
+    {
+      "question": "Do I need my own website to sell digital products?",
+      "answer": "No — Etsy or Gumroad can host the listing, and pins link there. Your own site adds control and a place for supporting content, but it isn't required to start."
+    },
+    {
+      "question": "How do I price a digital product?",
+      "answer": "From usefulness and comparable listings, not income targets. We priced our workbook at $29 as a launch decision. Test, then adjust on real conversion data."
+    },
+    {
+      "question": "How long until a digital product sells via Pinterest?",
+      "answer": "It depends on traffic, which takes months to build. Treat the product as a long-tail asset pinned steadily and judged quarterly."
+    }
+  ],
+  "key_takeaways": [
+    "Product first: validate demand in Trends/autocomplete before building.",
+    "Build to a standard that survives a buyer's first ten minutes — QA before listing.",
+    "List where buyers are (Etsy/Gumroad/own site); pins feed any of them.",
+    "Pin buyer searches, show the product in use, track outbound clicks per phrase.",
+    "Our product: built, priced at $29, not yet launched — no sales claims, ever."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Trends",
+      "url": "https://trends.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Business",
+      "url": "https://business.pinterest.com/"
+    },
+    {
+      "label": "FTC Endorsement Guides",
+      "url": "https://www.ftc.gov/influencers"
+    },
+    {
+      "label": "Pinterest Commercial and Branded Content Guidelines",
+      "url": "https://policy.pinterest.com/en/commercial-and-branded-content-guidelines"
+    }
+  ]
+}

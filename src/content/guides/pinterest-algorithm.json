@@ -1,0 +1,130 @@
+{
+  "order": 14,
+  "slug": "pinterest-algorithm",
+  "category": "pinterest-growth",
+  "title": "How the Pinterest Algorithm Works: The 4 Signals Pinterest Names",
+  "meta_title": "How the Pinterest Algorithm Works (4 Signals)",
+  "description": "How the Pinterest algorithm works: the 4 signals Pinterest itself names — engagement, relevance, uniqueness and quality — mapped to our real account data.",
+  "excerpt": "Pinterest names four ranking factors: engagement, relevance, uniqueness and quality. Here is what each means in practice, and how our own account's data exposes the weak one.",
+  "read_mins": 8,
+  "sections": [
+    {
+      "heading": "Quick answer: four named signals",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/algorithm-factors.svg",
+          "alt": "Diagram of the four ranking factors Pinterest names: relevance, engagement, uniqueness and quality.",
+          "caption": "Pinterest names four ranking factors. Relevance is the one a beginner fully controls on day one — start there."
+        },
+        {
+          "type": "p",
+          "text": "Pinterest describes its ranking in terms of four broad factors: engagement (how people interact with a pin), relevance (how well the pin matches a search), uniqueness (how fresh and distinct the pin is), and quality (how trustworthy and well-made the pin and its source are). There is no single 'algorithm hack' — there is a matching system that rewards pins which are clearly about something searchable, genuinely new, and proven to interest the people shown them. Our account's data maps cleanly onto the four: relevance and uniqueness we fixed first (keyword titles, fresh pins daily) and impressions followed; engagement — specifically saves — is still our weak signal, at 0–1 saves."
+        }
+      ]
+    },
+    {
+      "heading": "Signal 1: relevance — can Pinterest tell what it's about?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Relevance is keyword matching: the words in your pin title, description, board name, image text and the page you link to, compared against what the searcher typed. It is the signal a beginner controls most completely, and the one our early pins failed — generic titles matched nothing in particular. The fix is the whole [SEO system](/guides/pinterest-seo-guide/): one search phrase per pin, first in the title, supported in the description, on a board named for the search."
+        }
+      ]
+    },
+    {
+      "heading": "Signal 2: uniqueness — is this pin fresh?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest favours fresh pins: content it has not seen before. A new image, or the same destination with a genuinely new design and title, counts as fresh; re-pinning identical content does not. Uniqueness is why a steady rhythm of new pins outperforms a static library — each fresh pin is a new ranking candidate. It is also why our twelve duplicate-title pins underperformed: identical titles signalled sameness where the system rewards distinctness. See [pin strategy](/guides/pinterest-pin-strategy/)."
+        }
+      ]
+    },
+    {
+      "heading": "Signal 3: engagement — do people interact?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When a test audience clicks, saves or watches a pin, distribution widens; when they scroll past, it stalls. Saves are the strongest 'worth keeping' signal, clicks show interest, and outbound clicks show the pin delivered someone to a destination. Our funnel — 3.39% pin-click rate, 0.41% outbound rate, near-zero saves — tells a precise story: our pins earn opens, some earn visits, almost none earn keeps. That pattern points at content format (announcements vs reference material), not at a penalty. If your engagement is weak, diagnose by step with the [analytics guide](/guides/pinterest-analytics-explained/)."
+        }
+      ]
+    },
+    {
+      "heading": "Signal 4: quality — is this pin and source trustworthy?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Quality covers the pin itself (clear image, readable text, honest promise) and the source behind it (a claimed website, a complete profile, pages that deliver what pins promise). Claiming your website, keeping metadata clean, and linking to exact pages all feed this signal. So does consistency: an account that publishes steadily looks like a real publisher. Our [business account setup guide](/guides/pinterest-business-account-setup/) covers the trust basics."
+        }
+      ]
+    },
+    {
+      "heading": "How the signals combine: the test-audience model",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In practice, a new pin is shown to a small audience first. Relevance decides who that audience is; engagement decides whether distribution widens; uniqueness decides how much the system favours the pin over older copies; quality breaks ties. This explains the beginner experience exactly: pins sit near zero while being tested, then move — sometimes weeks later, untouched, as ours did. It also explains why no single trick works: you need to be matchable, fresh, interesting and trustworthy at the same time."
+        }
+      ]
+    },
+    {
+      "heading": "What to do with this",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Relevance first: keyword-first titles from real searches ([keyword research](/guides/pinterest-keyword-research/)).",
+            "Uniqueness always: fresh design + distinct title per pin, on a fixed rhythm.",
+            "Engagement by format: hooks in 3 seconds for video; save-worthy structure (steps, checklists) for images.",
+            "Quality basics: claimed website, exact-page links, honest promises, complete profile.",
+            "Measure monthly by funnel step; strengthen the weakest signal, one at a time."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is there a Pinterest shadowban?",
+      "answer": "Pinterest does not publish a 'shadowban' concept. Low distribution on a new account is almost always the test-audience model plus weak relevance — both fixable. Check keywords and freshness before assuming suppression."
+    },
+    {
+      "question": "Does posting time affect the algorithm?",
+      "answer": "Far less than relevance and freshness. Fixed times help your data comparability; they are not a ranking lever by themselves."
+    },
+    {
+      "question": "Do followers affect ranking?",
+      "answer": "Only indirectly. Search matching does the heavy lifting — our account reached 10k monthly views with 1 follower."
+    },
+    {
+      "question": "How long does a pin take to rank?",
+      "answer": "Weeks is normal. Several of our pins earned first clicks weeks after publishing with no edits. Judge pins at 30+ days."
+    }
+  ],
+  "key_takeaways": [
+    "Four named signals: engagement, relevance, uniqueness, quality.",
+    "Relevance (keywords) and uniqueness (fresh pins) are the beginner's controllable levers.",
+    "Our weak signal is saves (0–1) — a content-format problem, not a penalty.",
+    "New pins are tested on small audiences first; slow starts are the system working, not failing.",
+    "Strengthen the weakest signal monthly; change one variable at a time."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Business",
+      "url": "https://business.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Help Center",
+      "url": "https://help.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Trends",
+      "url": "https://trends.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Help Center — Pin performance and distribution",
+      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "order": 4,
+  "slug": "pinterest-earning",
+  "name": "Earning With Pinterest (Honest)",
+  "tagline": "The real earning routes — taught as processes, with no income claims and no hype.",
+  "description": "How earning with Pinterest actually works: affiliate programs, AdSense, digital products and traffic routes — real processes, official rules, no hype.",
+  "meta_title": "Earning With Pinterest: Honest Process Guides",
+  "icon": "briefcase",
+  "points": [
+    "Affiliate programs that allow Pinterest traffic, and their rules",
+    "The AdSense application process — including our own rejection",
+    "What must exist before any of this pays: traffic"
+  ],
+  "sections": [
+    {
+      "heading": "Earning with Pinterest — the honest version",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest does not pay you for views. There is no general per-view payment for ordinary accounts, and the Creator Rewards program that once paid for Idea Pins ended on 30 November 2022. Money on Pinterest comes from sending people who are already planning something to a page that earns: an affiliate product, a blog with ads, your own product, or a service. Every route in this section needs traffic first — which is why this site teaches [growth](/pinterest-growth/) before earning. Start with [how to make money on Pinterest](/guides/how-to-make-money-on-pinterest/) for the full honest picture."
+        }
+      ]
+    },
+    {
+      "heading": "What these guides are — and are not",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "These are process guides: how to open the account, what the official rules say, how disclosure works, what to check before you pin a link. They contain no income figures, no commission promises and no screenshots of earnings, because we have none to show — our own account is still at the traffic-building stage, and we say so. Where we have first-hand experience, we use it: we applied for AdSense ourselves and were rejected for 'Low-value content' on 30 November 2026, and the [AdSense guide](/guides/google-adsense-pinterest-blog/) documents that process honestly."
+        },
+        {
+          "type": "p",
+          "text": "The process guides: [affiliate marketing on Pinterest](/guides/pinterest-affiliate-marketing-guide/), [Amazon Associates](/guides/amazon-associates-pinterest/), [AliExpress Portals](/guides/aliexpress-affiliate-pinterest/), [Google AdSense for a Pinterest blog](/guides/google-adsense-pinterest-blog/), [selling digital products](/guides/sell-digital-products-pinterest/), and [Pinterest for YouTube creators](/guides/pinterest-for-youtube-creators/) — the last one backed by our own cross-posting data."
+        }
+      ]
+    },
+    {
+      "heading": "The order that matters",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Grow first: impressions and outbound clicks are the prerequisite for every route here. See the [growth roadmap](/guides/how-to-grow-on-pinterest/).",
+            "Pick ONE route that matches what you already have: a blog, a product, a channel, or nothing yet.",
+            "Learn that route's official rules before pinning a single link — terms change, and the program's own page is the authority.",
+            "Disclose every affiliate relationship on every pin. It is required by Pinterest policy and by regulators such as the FTC.",
+            "Judge the route on outbound clicks and your program dashboard — never on impressions alone."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does Pinterest pay for views?",
+      "answer": "No. Pinterest has no general per-view payment for ordinary accounts. You earn by sending Pinterest users to pages that earn — affiliate products, ads on your own site, your products or your services."
+    },
+    {
+      "question": "Which earning route is fastest to start?",
+      "answer": "Affiliate marketing needs no product of your own, but 'fastest to start' is not 'fast to earn': every route needs traffic first, and traffic takes months of steady pinning."
+    },
+    {
+      "question": "Do I need a blog to earn with Pinterest?",
+      "answer": "Not for every route — affiliate links can be pinned directly where program terms allow — but a website you control makes disclosure, context and measurement far easier. Our own model is pins → guides on this site."
+    },
+    {
+      "question": "Why are there no income figures on this site?",
+      "answer": "Because we have none to publish honestly. Our account is at the growth stage; when there is real data, it will appear on [Our Pinterest Results](/guides/our-pinterest-results/) with screenshots, like everything else here."
+    }
+  ],
+  "keep_learning": [
+    "how-to-make-money-on-pinterest",
+    "pinterest-affiliate-marketing-guide",
+    "google-adsense-pinterest-blog"
+  ]
+}

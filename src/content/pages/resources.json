@@ -1,0 +1,65 @@
+{
+  "order": 5,
+  "slug": "resources",
+  "title": "Resources: Tools and Official References",
+  "meta_title": "Resources & Official References | Pinterest Earning Method",
+  "description": "The essential tools and official documentation behind our guides: Pinterest Business, Trends, Analytics, design tools and program help centres.",
+  "sections": [
+    {
+      "heading": "Start with the official sources",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Links below last checked: 3 December 2026. Official pages move; if a link breaks, tell us via the [Contact page](/contact/)."
+        },
+        {
+          "type": "p",
+          "text": "Platform rules live on platform websites. Before acting on any program detail, check the official source — these are the pages that count."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "[Pinterest Business](https://business.pinterest.com/) — business accounts, ads and shopping features.",
+            "[Pinterest Help Center](https://help.pinterest.com/) — account, pins, Rich Pins and policy documentation.",
+            "[Pinterest Trends](https://trends.pinterest.com/) — the free tool that shows what people search for by season and region.",
+            "[Pinterest Help Center — Claim your website](https://help.pinterest.com/en/business/article/claim-your-website) — the claiming instructions the business-account setup guide relies on.",
+            "[Pinterest Help Center — Analytics](https://help.pinterest.com/en/business/article/pinterest-analytics) — what each metric means, from Pinterest itself.",
+            "[Amazon Associates Central](https://affiliate-program.amazon.com/) — the Operating Agreement and current program rules.",
+            "[AliExpress Portals](https://portals.aliexpress.com/) — affiliate registration, links, reports and terms.",
+            "[Google AdSense Help](https://support.google.com/adsense/) — eligibility, policies and payments documentation.",
+            "[FTC Endorsement Guides](https://www.ftc.gov/influencers) — the disclosure rules for affiliate and sponsored content in the US.",
+            "[Pinterest Community Guidelines](https://policy.pinterest.com/en/community-guidelines-2025) — the acceptable-use and spam rules every account is judged by.",
+            "[Pinterest Predicts](https://business.pinterest.com/pinterest-predicts/) — Pinterest's official annual trend report (the 2027 edition releases 8 December 2026).",
+            "[Google Search Central](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) — Google's own SEO fundamentals, for the website side of your traffic.",
+            "[Google AdSense Help — ads.txt guide](https://support.google.com/adsense/answer/12171612) — creating and fixing your ads.txt file."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Tools most beginners actually need",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Canva (free plan) — pin design, product mockups and simple graphics.",
+            "Pinterest Analytics (built in) — your impressions, saves and outbound clicks; your most important dashboard.",
+            "Pinterest Trends (free) — demand and seasonality checks before you commit to a niche or topic.",
+            "A keyword list you maintain yourself — a simple spreadsheet of phrases, updated from Pinterest autocomplete.",
+            "Your affiliate dashboards — program reports are the ground truth for clicks, orders and payments.",
+            "A scheduler you trust — Pinterest's built-in scheduler or an established third-party tool, once your volume justifies it."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A note on tools and courses",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This niche sells a lot of expensive tools and courses. Almost everything in our guides can be started with the free tools above. Spend money only when a specific bottleneck — your time, a feature you genuinely need — justifies it, and be deeply skeptical of any tool or course that markets itself with income screenshots."
+        }
+      ]
+    }
+  ]
+}

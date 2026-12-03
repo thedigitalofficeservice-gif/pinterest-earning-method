@@ -1,0 +1,188 @@
+{
+  "order": 17,
+  "slug": "pinterest-affiliate-marketing-guide",
+  "category": "pinterest-earning",
+  "title": "Pinterest Affiliate Marketing: Programs, Rules and Disclosure",
+  "meta_title": "Pinterest Affiliate Marketing Guide: Rules & Programs",
+  "description": "Pinterest affiliate marketing explained: which programs allow Pinterest traffic, disclosure rules, cookies and the checklist before you pin any link.",
+  "excerpt": "Affiliate marketing is Pinterest's most accessible earning route — and the one with the most rules. Here are the programs, the disclosure requirements, and the checklist to run before pinning a single link.",
+  "read_mins": 10,
+  "sections": [
+    {
+      "heading": "Quick answer: allowed, with rules that differ by program",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest allows affiliate links, and affiliate marketing is the earning route that needs no product of your own. But 'allowed by Pinterest' is only half the question: each affiliate program sets its own rules about where its links may appear, how disclosure must look, and how long its cookie lasts. The safe workflow is: choose a program whose terms fit Pinterest traffic, disclose the affiliate relationship clearly on every pin, link to pages you control where possible, and judge results on outbound clicks and your program dashboard. This guide is the checklist; the program-specific guides cover [Amazon](/guides/amazon-associates-pinterest/) and [AliExpress](/guides/aliexpress-affiliate-pinterest/) in depth."
+        }
+      ]
+    },
+    {
+      "heading": "How affiliate marketing on Pinterest works",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/affiliate-flow.svg",
+          "alt": "Flow diagram of compliant affiliate marketing on Pinterest: join a program and read its terms, get your tracked link, pin with disclosure, send the click somewhere honest, review clicks monthly.",
+          "caption": "The compliant flow. Disclosure comes before the click, every time — and each program's own terms decide where links may live."
+        },
+        {
+          "type": "p",
+          "text": "You join a program, get tracked links, and place them where Pinterest users planning a purchase will find them — on pins directly where terms allow, or (safer and usually better) on your own pages that pins link to. When someone buys through your link within the cookie window, you earn a commission set by the program. Pinterest suits this because its users search with buying intent: 'small kitchen gadgets', 'budget home office ideas', 'gift for coffee lovers'. Your job is matching that intent to products honestly — clear photos, accurate prices, real usefulness — not spraying links."
+        }
+      ]
+    },
+    {
+      "heading": "Programs compared",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Program",
+            "Best for",
+            "Pinterest fit",
+            "Check before you pin"
+          ],
+          "rows": [
+            [
+              "Amazon Associates",
+              "Almost any niche; trusted catalogue",
+              "Strong via your own website (see the Amazon guide)",
+              "Accepted traffic sources; cookie about 24 hours; strict disclosure + link rules"
+            ],
+            [
+              "AliExpress Portals",
+              "Visual, low-price gadgets and home finds",
+              "Strong for home, decor and gadget boards",
+              "Cookie around 30 days — check the current figure; shipping times vary"
+            ],
+            [
+              "Awin (incl. ShareASale)",
+              "Home, fashion, travel, craft brands in one network",
+              "Broadest single network for Pinterest niches",
+              "Terms vary by merchant — check each merchant's rules"
+            ],
+            [
+              "Etsy Affiliates",
+              "Handmade, vintage, craft supplies",
+              "Strong for crafts and handmade niches",
+              "Two programs exist — check which one you joined"
+            ],
+            [
+              "CJ / impact.com",
+              "Premium and larger brands",
+              "Fashion, beauty, home, travel",
+              "Availability and terms vary by brand"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Start with one or two programs that fit your niche. Add more only when the first ones earn clicks and your dashboard shows which products convert."
+        }
+      ]
+    },
+    {
+      "heading": "Disclosure: required, on every pin",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Every pin carrying an affiliate link needs a clear disclosure that a reader understands before clicking — wording like 'This pin contains affiliate links' in the description, and the same honesty on the landing page. This is required by Pinterest policy and by regulators such as the FTC in the US (and equivalents elsewhere). Disclosure is not a conversion killer; hidden affiliate relationships are a trust and account killer. The [affiliate disclosure guide](/guides/pinterest-affiliate-disclosure/) covers the rules, wording and placement across programs; the FTC's endorsement guidance is linked in the sources below — read it once, properly."
+        }
+      ]
+    },
+    {
+      "heading": "Direct links vs your own pages",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinning raw affiliate links is allowed by Pinterest, but program terms may restrict it, and you lose control of context, disclosure placement and measurement. The durable model — the one this site uses — is pins → your own page (review, comparison, guide) → affiliate links on that page. You control the disclosure, the product context and the analytics, and one page can earn from many pins. It also keeps you compliant with programs that require declared traffic sources you own. If you have no website at all, the [no-blog routes guide](/guides/make-money-on-pinterest-without-a-blog/) maps the destinations that work without one — and where direct links are a program risk. If Pinterest blocks a Pin's link as spam, the [blocked-link guide](/guides/pinterest-link-blocked-as-spam/) covers the official fix."
+        }
+      ]
+    },
+    {
+      "heading": "The pre-pin checklist",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Read the program's own terms for Pinterest/social traffic rules and disclosure requirements. Terms change; the program's page is the authority.",
+            "Confirm your traffic sources are declared correctly in the program account (website, social profiles as required).",
+            "Write the disclosure into the pin description and the landing page.",
+            "Check the product page: photo, price and description must match what your pin shows. Mismatches kill trust and conversions.",
+            "Use the program's official link tools — never shorten, cloak or alter affiliate links in ways the terms forbid.",
+            "Track outbound clicks in Pinterest Analytics and conversions in the program dashboard. Judge monthly."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What affiliate marketing needs first: traffic",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Commissions are a percentage of clicks, and clicks are a percentage of impressions. Our account's first month produced 9 outbound clicks total — honest proof the chain works, and a reminder that affiliate income is downstream of the [growth chain](/guides/start-a-blog-pinterest-traffic/). Build impressions → pin clicks → outbound clicks first; the affiliate layer monetises a chain that already runs."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Are affiliate links allowed on Pinterest?",
+      "answer": "Yes, with clear disclosure — but each program's own terms also apply, and some restrict where links may appear. Check the program's terms before pinning, every time terms change."
+    },
+    {
+      "question": "Do I need a blog for Pinterest affiliate marketing?",
+      "answer": "No, but a website you control makes disclosure, context and measurement far easier, and some programs require declared owned traffic sources. Pins → your page → affiliate links is the durable model."
+    },
+    {
+      "question": "Which affiliate program is best for beginners?",
+      "answer": "The one whose products match your niche's searches. Amazon's catalogue fits most niches; AliExpress suits visual low-price finds. Start with one or two, not ten."
+    },
+    {
+      "question": "How long do affiliate cookies last?",
+      "answer": "It varies: Amazon's is about 24 hours; AliExpress Portals' is around 30 days (check the current figure). Longer cookies help slow, seasonal searches; neither matters if the product page is weak."
+    }
+  ],
+  "key_takeaways": [
+    "Pinterest allows affiliate links; each program's terms decide the details. Read them first.",
+    "Disclose on every pin and landing page — required by Pinterest policy and regulators.",
+    "Pins → your page → affiliate links beats raw links for control, compliance and measurement.",
+    "Start with 1–2 programs matched to your niche's searches.",
+    "Traffic first: commissions are downstream of outbound clicks."
+  ],
+  "sources": [
+    {
+      "label": "Amazon Associates Central",
+      "url": "https://affiliate-program.amazon.com/"
+    },
+    {
+      "label": "AliExpress Portals",
+      "url": "https://portals.aliexpress.com/"
+    },
+    {
+      "label": "FTC Endorsement Guides",
+      "url": "https://www.ftc.gov/influencers"
+    },
+    {
+      "label": "Pinterest Help Center",
+      "url": "https://help.pinterest.com/"
+    },
+    {
+      "label": "Amazon Associates Operating Agreement",
+      "url": "https://affiliate-program.amazon.com/help/operating/agreement/"
+    },
+    {
+      "label": "Pinterest Commercial and Branded Content Guidelines",
+      "url": "https://policy.pinterest.com/en/commercial-and-branded-content-guidelines"
+    },
+    {
+      "label": "Pinterest Community Guidelines",
+      "url": "https://policy.pinterest.com/en/community-guidelines-2025"
+    },
+    {
+      "label": "FTC — .com Disclosures: four key points (summary)",
+      "url": "https://www.ftc.gov/business-guidance/blog/2013/03/ftc-reboots-com-disclosures-four-key-points-one-possible-way-bypass-issue-altogether"
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "order": 4,
+  "slug": "pinterest-analytics-explained",
+  "category": "pinterest-analytics",
+  "title": "Pinterest Analytics Explained: Impressions vs Pin Clicks vs Outbound Clicks vs Saves",
+  "meta_title": "Pinterest Analytics Explained: Every Metric",
+  "description": "Pinterest Analytics explained in plain language: impressions, pin clicks, outbound clicks, saves and video metrics — with our real screenshots and rates.",
+  "excerpt": "Pinterest Analytics has four numbers that matter and a funnel that connects them. Here is what each metric means, what Pinterest hides, and what our real rates look like.",
+  "read_mins": 9,
+  "sections": [
+    {
+      "heading": "Quick answer: four metrics, one funnel",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/funnel-our-numbers.svg",
+          "alt": "Funnel diagram: 2,183 impressions became 74 pin clicks (3.39%) and 9 outbound clicks (0.41%) on our account's pins to this website, 30 days to 25 November 2026.",
+          "caption": "Our real funnel, 30 days to 25 November 2026 (36 pins to this website). Read every metric as a step in this funnel, never on its own."
+        },
+        {
+          "type": "p",
+          "text": "Pinterest Analytics reports a funnel. Impressions: your pin was shown. Pin clicks: someone opened your pin. Outbound clicks: someone clicked through to your website. Saves: someone saved your pin to their board. Each step is a smaller subset of the one before, and each answers a different question — Am I being shown? Am I interesting? Am I sending traffic? Am I worth keeping? On our pins to this website (last 30 days, 25 November 2026) the funnel ran 2,183 impressions → 74 pin clicks → 9 outbound clicks, with 0 saves. Read your own funnel the same way and the weak step tells you what to fix."
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/pinterest-analytics-overview.png",
+          "alt": "Pinterest Analytics overview showing impressions, engagements, outbound clicks, saves, total audience and engaged audience for the last 30 days.",
+          "caption": "The Analytics overview cards: impressions, engagements, outbound clicks, saves, total audience, engaged audience. Pin clicks appear in the performance graph's metric selector and in Top Pins sorting."
+        }
+      ]
+    },
+    {
+      "heading": "Impressions: 'Pinterest showed my pin'",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "An impression is one showing of your pin — in search results, in the home feed, or on a board. It is the top of the funnel and the first proof of distribution. Impressions respond to relevance (keywords), freshness (new pins) and early engagement. Low impressions on a new account are normal; the [impressions guide](/guides/pinterest-impressions/) covers causes and fixes. Never judge a pin by impressions alone: our most-impressed pin (366 impressions) earned zero outbound clicks."
+        }
+      ]
+    },
+    {
+      "heading": "Pin clicks: 'someone opened my pin'",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A pin click (also called a closeup) means someone tapped your pin to see it bigger — your image and title earned attention. The pin-click rate (pin clicks ÷ impressions) measures how compelling your pins look in the feed. Ours rose from 1.41% to 3.39% across our first month as titles became keyword-first and images clearer. If impressions are healthy but pin clicks are near zero, the problem is the pin's face: image, title, or a mismatch between the two."
+        }
+      ]
+    },
+    {
+      "heading": "Outbound clicks: 'someone visited my website'",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "An outbound click is the traffic metric: the person left Pinterest for your page. It is the rarest step — 0.41% of our impressions — and the one that pays for everything else. Outbound clicks need three things: a pin that earns the open, a promise the landing page keeps, and a link to the exact page promised (never your homepage). If pin clicks are healthy but outbound clicks are zero, check the destination first. Our full pin-by-pin outbound data is in [which pins get clicks](/guides/which-pins-get-clicks/)."
+        }
+      ]
+    },
+    {
+      "heading": "Saves: 'someone kept my pin for later'",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A save means a user stored your pin on their board — the strongest 'this is useful' signal Pinterest names, and one of the engagement factors behind distribution. Saves favour content people plan around: checklists, how-tos, recipes, ideas to try later. Our early pins earned clicks but almost no saves (0 across 36 pins to this website; 1 account-wide), which likely capped our distribution. If your saves are zero, your content may be interesting in the moment but not worth keeping — a fixable content problem, covered in the [algorithm guide](/guides/pinterest-algorithm/)."
+        }
+      ]
+    },
+    {
+      "heading": "Engagements, total audience, engaged audience",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Engagements: the combined count of interactions (pin clicks, saves, outbound clicks and similar actions) — a summary number, useful for trend-watching, too blunt for decisions.",
+            "Total audience: the number of people who saw your pins in the period. Ours: 415 (whole account, 30 days to 29 November 2026).",
+            "Engaged audience: the number who interacted. Ours: 19. The gap between the two is normal — most viewers never interact with anything."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Video metrics: the five Pinterest gives you",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For video pins, Pinterest reports exactly five metrics: video views, average play time, total play time, played to 95%, and 10-second plays. There is no percentage-watched curve and no drop-off graph — anyone showing you one for Pinterest is showing you another platform. On our whole account's video pins (30 days to 29 November 2026): 8,980 impressions, 935 video views, 1,800 minutes total play time, 13 outbound clicks. Per-pin average play times on our 30-second video ads ranged from 0:02 to 0:27 in the 25 November audit, and 10-second plays typically ran at 50–80% of views — about half of viewers leave inside 10 seconds, which is why the first seconds of a video pin carry the whole result. See [video pins vs image pins](/guides/video-pins-vs-image-pins/)."
+        }
+      ]
+    },
+    {
+      "heading": "What Pinterest does not show you",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/audience-insights.png",
+          "alt": "Pinterest Audience Insights showing 'Not enough data to display' for interests, age, gender, location and device.",
+          "caption": "Our Audience Insights today: every breakdown says 'Not enough data to display'. Pinterest unlocks demographics only after a minimum audience — until then, any claim about 'my audience' is a guess."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Audience demographics (age, gender, location, device) until your audience passes a minimum size.",
+            "Video retention curves — only the five summary metrics above.",
+            "Exact search volumes. Trends shows relative interest, not counts.",
+            "A single clean total: displayed totals and per-pin sums can differ because Pinterest groups pins with the same image and link. We publish displayed totals and note the difference."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Free calculator: your engagement rate and outbound click rate",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Two rates turn raw Analytics numbers into something comparable month to month. Engagement rate = (saves + pin clicks + comments) ÷ impressions — how often people who saw your pins did anything at all. Outbound click rate = outbound clicks ÷ impressions — how often an impression became a website visit, the number this whole site is built around. Enter your own figures below; everything runs in your browser and nothing is sent anywhere. There is deliberately no earnings estimate — Pinterest pays $0 per view, and a calculator that invents income would be lying to you."
+        },
+        {
+          "type": "html",
+          "html": "<div class=\"calc\" id=\"pinCalc\">\n<h3>Pinterest rate calculator</h3>\n<div class=\"row\">\n<div><label for=\"cImp\">Impressions</label><input id=\"cImp\" type=\"number\" min=\"0\" inputmode=\"numeric\" value=\"2183\"></div>\n<div><label for=\"cPinClicks\">Pin clicks</label><input id=\"cPinClicks\" type=\"number\" min=\"0\" inputmode=\"numeric\" value=\"74\"></div>\n<div><label for=\"cSaves\">Saves</label><input id=\"cSaves\" type=\"number\" min=\"0\" inputmode=\"numeric\" value=\"0\"></div>\n<div><label for=\"cComments\">Comments</label><input id=\"cComments\" type=\"number\" min=\"0\" inputmode=\"numeric\" value=\"0\"></div>\n<div><label for=\"cOut\">Outbound clicks</label><input id=\"cOut\" type=\"number\" min=\"0\" inputmode=\"numeric\" value=\"9\"></div>\n</div>\n<div class=\"out\">\n<div class=\"res\"><div class=\"lab\">Engagement rate</div><div class=\"val\" id=\"cEngRate\">—</div><div class=\"sub\" id=\"cEngSub\"></div></div>\n<div class=\"res\"><div class=\"lab\">Outbound click rate</div><div class=\"val\" id=\"cOutRate\">—</div><div class=\"sub\" id=\"cOutSub\"></div></div>\n</div>\n<p class=\"note\">Pre-filled with our real numbers: pins to this website, 30 days to 25 November 2026 (2,183 impressions, 74 pin clicks, 0 saves, 9 outbound clicks). Replace them with yours. Rates from tiny impression counts swing wildly — judge them monthly, on 30-day totals.</p>\n</div>"
+        },
+        {
+          "type": "p",
+          "text": "Worked example, from our own account: in the 30 days to 25 November 2026, the 36 pins pointing to this website recorded 2,183 impressions, 74 pin clicks, 0 saves and 9 outbound clicks. Engagement rate = (0 + 74 + 0) ÷ 2,183 = 3.39%. Outbound click rate = 9 ÷ 2,183 = 0.41%. For comparison, our whole account in the 30 days to 29 November 2026 recorded 363 engagements on 10,637 impressions — 3.41% by Pinterest's own engagements figure. Those are beginner numbers, published so you can calibrate, not benchmarks to chase. Pinterest's displayed 'engagements' can include actions beyond the three inputs here, which is why the calculator labels its formula plainly instead of pretending to be Pinterest's."
+        },
+        {
+          "type": "p",
+          "text": "How to use the rates: if impressions grow but engagement rate falls, your new pins are reaching people who don't care — tighten keywords and promises. If engagement holds but outbound rate falls, people open pins and don't click through — the page behind the pin isn't keeping the promise. Track both monthly alongside the raw counts, per the routine below."
+        }
+      ]
+    },
+    {
+      "heading": "How to read your analytics monthly",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Start at the funnel: impressions → pin clicks → outbound clicks. Find the step with the worst rate; that is your bottleneck.",
+            "Sort Top Pins by outbound clicks, not impressions. Make more of what sends traffic.",
+            "Compare this month to last month on the same scope (whole account vs one board vs one destination). Never mix scopes.",
+            "Check saves separately: zero saves with healthy clicks means 'interesting but not keepable' content.",
+            "Write down one change for next month. Analytics you don't act on is just weather reporting."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Watch: our video on this",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We publish one short video per guide on our YouTube channel. This is the one for this guide."
+        },
+        {
+          "type": "video",
+          "youtube_id": "heSy0x5Rp7w",
+          "title": "Judge Pinterest on Clicks, Not Impressions",
+          "caption": "Our video on reading the funnel: impressions flatter, outbound clicks pay the bills. It was published for our analytics coverage and links this guide's topic."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is a good outbound click rate on Pinterest?",
+      "answer": "There is no official benchmark. Ours was 0.41% of impressions in our first month (pins to this website). Compare your rate to your own previous month, and to the step before it in the funnel."
+    },
+    {
+      "question": "Why don't my per-pin numbers add up to the total?",
+      "answer": "Pinterest groups pins with the same image and link in some views, and data is estimated in real time. Use displayed totals as headlines and per-pin rows for detail — and say which you are using."
+    },
+    {
+      "question": "How often does Pinterest Analytics update?",
+      "answer": "Most metrics update in near real time; audience metrics lag by about a day. Daily swings on a small account are mostly noise — decide monthly."
+    },
+    {
+      "question": "Can I see which searches found my pins?",
+      "answer": "Not directly in Analytics. Use Pinterest Trends and search autocomplete to understand demand, and your pin titles to match it — see [keyword research](/guides/pinterest-keyword-research/)."
+    }
+  ],
+  "key_takeaways": [
+    "Four metrics, one funnel: impressions → pin clicks → outbound clicks, with saves as the 'worth keeping' signal.",
+    "Our real rates (25 Nov 2026): pin-click rate 3.39%, outbound rate 0.41%, saves 0.",
+    "Video pins get only five metrics — no retention graph exists.",
+    "Audience demographics stay hidden until your audience is big enough; ours still shows 'Not enough data'.",
+    "Sort by outbound clicks to find what actually sends traffic."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Help Center — Analytics",
+      "url": "https://help.pinterest.com/en/business/article/pinterest-analytics"
+    },
+    {
+      "label": "Pinterest Business",
+      "url": "https://business.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Trends",
+      "url": "https://trends.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Help Center — Pin performance and distribution",
+      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+    },
+    {
+      "label": "Pinterest Help Center — Review Audience Insights",
+      "url": "https://help.pinterest.com/en/business/article/audience-insights"
+    }
+  ]
+}

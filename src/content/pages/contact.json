@@ -1,0 +1,44 @@
+{
+  "order": 1,
+  "slug": "contact",
+  "title": "Contact Us",
+  "meta_title": "Contact | Pinterest Earning Method",
+  "description": "Contact Pinterest Earning Method: questions, corrections and feedback about our Pinterest growth guides — email us and we will get back to you.",
+  "sections": [
+    {
+      "heading": "Get in touch",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Questions about a guide, a correction we should make, or a topic you'd like us to cover? Email us and we'll get back to you."
+        },
+        {
+          "type": "p",
+          "text": "Email: [thedigitalofficeservice@gmail.com](mailto:thedigitalofficeservice@gmail.com)"
+        },
+        {
+          "type": "p",
+          "text": "We read everything, but please understand: we can't review individual Pinterest accounts for free or give personal financial advice. For learning, start with the guides — that's what they're for."
+        }
+      ]
+    },
+    {
+      "heading": "Corrections",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Platform rules and program terms change. If you spot something outdated or wrong, tell us — accuracy is this site's whole reason to exist, and corrections are genuinely welcome."
+        }
+      ]
+    },
+    {
+      "heading": "What to include in your message",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "To help us answer, include the page address and the exact sentence you are asking about — for a correction, that is the fastest route to a fix. Tell us what you were trying to do when the question came up. We read every message and reply as soon as we can; corrections are read first. There is no fixed turnaround time, so please do not re-send the same message — one copy is enough."
+        }
+      ]
+    }
+  ]
+}

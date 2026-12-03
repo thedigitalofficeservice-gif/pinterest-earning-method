@@ -1,0 +1,168 @@
+{
+  "order": 22,
+  "slug": "pinterest-for-youtube-creators",
+  "category": "pinterest-earning",
+  "title": "Pinterest for YouTube Creators: Cross-Traffic With Real Numbers",
+  "meta_title": "How to Promote YouTube Videos on Pinterest (Real Data)",
+  "description": "How to promote YouTube videos on Pinterest: pinning videos, cross-posting Shorts, and our cross-platform numbers — including the day a Short got us indexed.",
+  "excerpt": "We run the same videos on Pinterest and YouTube Shorts. Here is what cross-traffic actually looks like at beginner scale — small numbers, one surprising Google result, and the workflow that produced both.",
+  "read_mins": 8,
+  "sections": [
+    {
+      "heading": "Quick answer: pin searchable videos, expect slow compounding",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest can send viewers to YouTube videos and YouTube can send readers to your website — but at beginner scale both flows are a trickle, not a flood. We publish the same 30-second videos as Pinterest video pins and YouTube Shorts. In our first days, Shorts earned single-digit views (Day 1: 8, 4 and 5 views across three Shorts) while the same videos' pins earned comparable impressions — and then something unexpected happened: on 27 November 2026, Google crawled and indexed this site's [SEO guide](/guides/pinterest-seo-guide/) after following a link from one of our Shorts. Cross-traffic at this scale is less about volume and more about discovery paths."
+        }
+      ]
+    },
+    {
+      "heading": "Our real cross-platform numbers",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Day",
+            "Video",
+            "Pinterest (impressions / views)",
+            "YouTube Short views"
+          ],
+          "rows": [
+            [
+              "Day 1 (26 Nov 2026)",
+              "Ad #22",
+              "15 / 6",
+              "8"
+            ],
+            [
+              "Day 1",
+              "Ad #23",
+              "12 / 6",
+              "4"
+            ],
+            [
+              "Day 1",
+              "Ad #24",
+              "5 / 6",
+              "5 (+1 like)"
+            ],
+            [
+              "Day 2 (27 Nov 2026)",
+              "Ad #25",
+              "15 / 6",
+              "4"
+            ],
+            [
+              "Day 2",
+              "Ad #26",
+              "14 / 4",
+              "3"
+            ],
+            [
+              "Day 2",
+              "Ad #27",
+              "5 / 6",
+              "6"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Small numbers, labelled as such. YouTube's own audience data for the channel showed 57.1% of Shorts viewers stayed to watch vs 42.9% swiping away — below the level that typically earns wider distribution, which is why the Shorts stayed in single digits. The lesson matches Pinterest's: the first seconds decide. Our hooks got stronger from ad #33 onward for exactly this reason."
+        }
+      ]
+    },
+    {
+      "heading": "The workflow that works",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/crosspost-steps.svg",
+          "alt": "Flow diagram of cross-posting: make one honest video, publish as a Pinterest video pin with a keyword-first title, publish as a Short with a shorter title, compare outbound clicks monthly.",
+          "caption": "One video, two platforms, two different titles. We judge both on outbound clicks, not views."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Make one vertical video (9:16) that stands alone: hook in 3 seconds, value by 10, one idea, on-screen text for muted viewing.",
+            "Publish as a Pinterest video pin with a keyword-first title and a link to the exact guide page it teaches.",
+            "Publish the same file as a YouTube Short with the guide link in the description (note: clickable description links and comment pinning may require YouTube's phone verification — a one-off step on your own device).",
+            "Pin your best-performing Shorts' topics back on Pinterest with fresh designs — let each platform's data choose the next topic.",
+            "Track both dashboards monthly. Judge topics on combined outbound behaviour, not one platform's vanity metric."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What each platform is actually for",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Pinterest: search-driven discovery with a long tail — pins keep matching searches for months.",
+            "YouTube Shorts: fast feedback on hooks and topics — retention data arrives in days.",
+            "Your website: the destination both feed, where guides, ads and products live. Ours earned its first Google-indexed guide via a Short's link — proof that off-site links create discovery everywhere."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Mistakes to avoid",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Pinning every video identically: each pin needs its own keyword title for Pinterest search, not the YouTube title copied over.",
+            "Announcing instead of teaching: 'new video out' pins earn nothing; pins that teach the video's point earn clicks.",
+            "Expecting either platform to rescue the other at zero scale. Both need the same 90 days of consistent, searchable content.",
+            "Ignoring retention: if viewers swipe in 2 seconds on Shorts, the same hook fails on Pinterest. Fix the first 3 seconds once, benefit twice."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does pinning YouTube videos on Pinterest actually send views?",
+      "answer": "At beginner scale, a trickle — our Shorts earned single-digit views in their first days. The compounding value is discovery paths: one Short's link led Google to index our SEO guide."
+    },
+    {
+      "question": "Should I post the same video to both platforms?",
+      "answer": "Yes — one vertical file, two keyworded titles (each platform's search differs), each linking to the same guide page. That's our daily routine."
+    },
+    {
+      "question": "Why aren't my Shorts getting pushed?",
+      "answer": "Retention: our channel showed 57.1% stayed vs 42.9% swiped — below typical push thresholds. Strengthen the first 3 seconds; the same fix improves Pinterest video pins."
+    },
+    {
+      "question": "Do I need phone verification on YouTube?",
+      "answer": "For clickable external links in descriptions and some features, yes — a one-off verification on your own device. Until then, links are plain text; the workflow still functions."
+    }
+  ],
+  "key_takeaways": [
+    "Cross-traffic at beginner scale is a trickle — its real value is discovery paths.",
+    "Our Day 1–2 Shorts: 3–8 views each; retention 57.1% stayed — hooks decide everything.",
+    "One vertical video, two keyworded titles, one destination page.",
+    "A Short's link got our SEO guide indexed by Google (27 Nov 2026).",
+    "Let each platform's data choose the next topic; fix the first 3 seconds once, benefit twice."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Business",
+      "url": "https://business.pinterest.com/"
+    },
+    {
+      "label": "YouTube Help",
+      "url": "https://support.google.com/youtube/"
+    },
+    {
+      "label": "Pinterest Help Center",
+      "url": "https://help.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Help Center — Pin performance and distribution",
+      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "order": 3,
+  "slug": "pinterest-strategy",
+  "name": "Pinterest Strategy & Setup",
+  "tagline": "Choose a niche with data, set the account up correctly, and turn growth into traffic.",
+  "description": "Pinterest strategy for beginners: pick a niche with Pinterest Trends, set up a business account, claim your site, and turn growth into real traffic.",
+  "meta_title": "Pinterest Strategy: Niches, Setup & Traffic",
+  "icon": "book",
+  "points": [
+    "Niche selection with Pinterest Trends data",
+    "Business account + claimed website, step by step",
+    "From pins to website visits: the traffic chain"
+  ],
+  "sections": [
+    {
+      "heading": "Pinterest strategy — quick answer",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Strategy on Pinterest is three decisions made in order: pick a niche people actually search for (using [Pinterest Trends](/guides/pinterest-trends-niche-research/), not guesses), set up a free [business account with a claimed website](/guides/pinterest-business-account-setup/) so you can measure anything at all, then run the [traffic chain](/guides/start-a-blog-pinterest-traffic/) — discovery, pin click, outbound click, website visit — and improve the weakest step. We changed our own niche this way: gym products showed almost no presence in Trends, gadgets showed clear demand, so we moved. The full story is in the [Trends guide](/guides/pinterest-trends-niche-research/)."
+        }
+      ]
+    },
+    {
+      "heading": "Decisions before content",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Most beginners reverse the order: they pin for weeks, then wonder why nothing moves. The niche decides whether searches exist; the setup decides whether you can see results; only then does content volume matter. The [best niches guide](/guides/best-niches-for-pinterest/) shows what the data supports, and the honest [growth-to-earning page](/guides/how-to-make-money-on-pinterest/) explains where money can eventually come from — after traffic exists, never before."
+        }
+      ]
+    },
+    {
+      "heading": "The order that works",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Research the niche in [Pinterest Trends](/guides/pinterest-trends-niche-research/) — demand first, content second.",
+            "Set up the [business account and claim your website](/guides/pinterest-business-account-setup/).",
+            "Learn [Pinterest SEO](/guides/pinterest-seo-guide/) and build a keyword list.",
+            "Publish fresh pins on a steady rhythm — see [pin strategy](/guides/pinterest-pin-strategy/).",
+            "Read [Analytics](/guides/pinterest-analytics-explained/) monthly and double down on what earns outbound clicks."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do I choose a Pinterest niche?",
+      "answer": "Start from demand: search your candidate topics in Pinterest Trends and in Pinterest's own search bar. If people are not searching for it there, no amount of pinning fixes that. Our gym-to-gadgets switch is documented in the [Trends guide](/guides/pinterest-trends-niche-research/)."
+    },
+    {
+      "question": "Do I need a business account?",
+      "answer": "Yes — it is free and it unlocks Analytics, Rich Pins and website claiming. Without it you cannot measure growth at all. The [setup guide](/guides/pinterest-business-account-setup/) walks through it."
+    },
+    {
+      "question": "Can Pinterest send traffic to a brand-new website?",
+      "answer": "Yes, slowly. Pinterest search does not require your website to rank on Google. Our first outbound clicks arrived within the first month of steady pinning. The [traffic guide](/guides/start-a-blog-pinterest-traffic/) explains the chain."
+    },
+    {
+      "question": "When does Pinterest growth turn into income?",
+      "answer": "Only after traffic exists, and only through routes like affiliate links, ads on your own site, products or services. Pinterest itself does not pay per view. The [honest earning page](/guides/how-to-make-money-on-pinterest/) lays this out without hype."
+    }
+  ],
+  "keep_learning": [
+    "pinterest-trends-niche-research",
+    "pinterest-business-account-setup",
+    "start-a-blog-pinterest-traffic"
+  ]
+}
