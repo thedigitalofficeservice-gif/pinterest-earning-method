@@ -4,16 +4,16 @@
   "category": "pinterest-growth",
   "title": "Pinterest Link Blocked as Spam: Why It Happens and How to Fix It",
   "meta_title": "Pinterest Link Blocked as Spam: How to Fix It",
-  "description": "Pinterest blocked your link as spam? Confirm the block, remove shorteners and redirects, edit the Pin, and contact Pinterest officially — from its own pages.",
+  "description": "Pinterest blocked your link as spam? Confirm the block, remove shorteners and redirects, edit the Pin, and contact Pinterest officially \u2014 from its own pages.",
   "excerpt": "A blocked link is a link problem, not an account problem. Here is how to confirm the block, what Pinterest says triggers it, the official fix, and how to stop it happening again.",
-  "read_mins": 9,
+  "read_mins": 16,
   "sections": [
     {
       "heading": "Quick answer: it's the link, not your account",
       "blocks": [
         {
           "type": "p",
-          "text": "When Pinterest blocks a link as spam, the Pin still exists and your account usually still works — what breaks is the click: instead of your page, the visitor gets a notice that Pinterest blocked the link because it may lead to spam. Pinterest's Help Center explains the action in one sentence: it sometimes blocks links that redirect to other pages, contain misleading, inappropriate or spammy content, or otherwise violate its Terms of Service or Community Guidelines. The official fix for a single Pin is equally plain: edit the Pin's website link to a direct link that works — Pinterest advises linking directly to the source, because it does not allow certain redirects or URL shorteners. If every link to your whole domain is blocked, editing one Pin is not the whole answer, and the route runs through Pinterest's Help Center contact form. Pinterest publishes no unblock timeline, so any page promising your links back in a set number of hours is guessing. One honest note: our own links have never been blocked, so this guide is built from Pinterest's published rules, not from a recovery story. The account-level version of this problem — a suspension you meet at login — is covered in the [suspension guide](/guides/pinterest-account-suspended/); general prevention is in [12 Pinterest mistakes beginners make](/guides/pinterest-mistakes-to-avoid/). This page covers the link itself: diagnosis, the official fix, and prevention."
+          "text": "When Pinterest blocks a link as spam, the Pin still exists and your account usually still works \u2014 what breaks is the click: instead of your page, the visitor gets a notice that Pinterest blocked the link because it may lead to spam. Pinterest's Help Center explains the action in one sentence: it sometimes blocks links that redirect to other pages, contain misleading, inappropriate or spammy content, or otherwise violate its Terms of Service or Community Guidelines. The official fix for a single Pin is equally plain: edit the Pin's website link to a direct link that works \u2014 Pinterest advises linking directly to the source, because it does not allow certain redirects or URL shorteners. If every link to your whole domain is blocked, editing one Pin is not the whole answer, and the route runs through Pinterest's Help Center contact form. Pinterest publishes no unblock timeline, so any page promising your links back in a set number of hours is guessing. One honest note: our own links have never been blocked, so this guide is built from Pinterest's published rules, not from a recovery story. The account-level version of this problem \u2014 a suspension you meet at login \u2014 is covered in the [suspension guide](/guides/pinterest-account-suspended/); general prevention is in [12 Pinterest mistakes beginners make](/guides/pinterest-mistakes-to-avoid/). This page covers the link itself: diagnosis, the official fix, and prevention."
         }
       ]
     },
@@ -54,7 +54,7 @@
             ],
             [
               "The Pin opens a blank page, or a page that isn't yours",
-              "A broken link — Pinterest says it may automatically replace a link that leads to a blank page",
+              "A broken link \u2014 Pinterest says it may automatically replace a link that leads to a blank page",
               "Edit the Pin's Website field to the correct page (below)"
             ]
           ]
@@ -70,22 +70,22 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Pinterest's rules are written in three places, and they agree with each other. The Help Center's 'Fix a broken link' article gives the short version: links that redirect to other pages, contain misleading, inappropriate or spammy content, or otherwise violate the Terms or Community Guidelines may be blocked. The Community Guidelines' Spam section gives the principle behind it — a 'no surprises' rule: Pinners should be able to reasonably anticipate where a link will take them, and links with excessive or deceptive redirection, as well as shortener services abused for spam, may be blocked. The Affiliate Guidelines add the commercial layer: be transparent about your links and their behavior, some shortener services are not currently supported, and creating affiliate Pins repetitively or in large volumes falls under the spam policy. Put together, the triggers Pinterest actually names are:"
+          "text": "Pinterest's rules are written in three places, and they agree with each other. The Help Center's 'Fix a broken link' article gives the short version: links that redirect to other pages, contain misleading, inappropriate or spammy content, or otherwise violate the Terms or Community Guidelines may be blocked. The Community Guidelines' Spam section gives the principle behind it \u2014 a 'no surprises' rule: Pinners should be able to reasonably anticipate where a link will take them, and links with excessive or deceptive redirection, as well as shortener services abused for spam, may be blocked. The Affiliate Guidelines add the commercial layer: be transparent about your links and their behavior, some shortener services are not currently supported, and creating affiliate Pins repetitively or in large volumes falls under the spam policy. Put together, the triggers Pinterest actually names are:"
         },
         {
           "type": "ul",
           "items": [
-            "URL shorteners Pinterest doesn't support. Pinterest does not publish a list of which shortener services are unsupported, so there is no safe list to check yours against — the official advice is simply to link directly to the source.",
-            "Redirects and redirect chains. Links that redirect to other pages may be blocked; excessive or deceptive redirection is named explicitly. Affiliate-network redirects, link-cloaking plugins and link-in-bio middlemen all add hops between the click and the page the Pin promised.",
-            "Misleading destinations. The Pin promises one thing and the page delivers another — or the 'page' is a thin shell whose only job is to bounce the visitor somewhere else. Websites are expected to have original content that adds unique value.",
+            "URL shorteners Pinterest doesn't support. Pinterest publishes no list of unsupported services, so there is no safe list to check yours against \u2014 the official advice is to link directly to the source.",
+            "Redirects and redirect chains. Links that redirect to other pages may be blocked; excessive or deceptive redirection is named explicitly. Affiliate-network redirects, link-cloaking plugins and link-in-bio middlemen all add hops between the click and the promised page.",
+            "Misleading destinations. The Pin promises one thing and the page delivers another \u2014 or the 'page' is a thin shell that only bounces the visitor elsewhere. Websites are expected to have original content that adds unique value.",
             "Unsafe, deceptive or untrustworthy websites. Pinterest's business guidance says to maintain a safe domain: follow the guidelines, provide service information, and avoid spam, suspicious reviews or unsafe images. A hacked site that suddenly redirects visitors is the classic accidental case.",
-            "Repetitive affiliate pinning. Creating affiliate Pins repetitively or in large volumes is treated as spam, as is repeatedly saving the same Pins — Pinterest's distribution guidance warns duplicate Pins may be flagged as spam.",
-            "Redirection used to reach a site that is not permitted on Pinterest. This is named as evasion, not as a grey area: attempting to bypass the anti-spam systems is itself a Spam policy violation."
+            "Repetitive affiliate pinning. Creating affiliate Pins repetitively or in large volumes is treated as spam, as is repeatedly saving the same Pins \u2014 Pinterest's distribution guidance warns duplicate Pins may be flagged as spam.",
+            "Redirection used to reach a site not permitted on Pinterest. This is named as evasion: attempting to bypass the anti-spam systems is itself a Spam policy violation."
           ]
         },
         {
           "type": "p",
-          "text": "Two things Pinterest does not publish, however often third-party guides imply them: a list of blocked shortener services, and any 'domain trust score' you can check or raise. The official vocabulary is simpler — safe domain, honest links, direct destinations. If a guide gives you a trust-score number or a guaranteed-safe shortener, that detail is not coming from Pinterest."
+          "text": "Two things Pinterest does not publish, however often third-party guides imply them: a list of blocked shortener services, and any 'domain trust score' you can check or raise. The official vocabulary is simpler \u2014 safe domain, honest links, direct destinations. If a guide gives you a trust-score number or a guaranteed-safe shortener, that detail is not coming from Pinterest."
         }
       ]
     },
@@ -94,46 +94,75 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Before you edit anything, prove what is actually blocked. This is our practical test sequence — Pinterest doesn't publish a diagnostic tool, so your own clicks are the evidence."
+          "text": "Before you edit anything, prove what is actually blocked. This is our practical test sequence \u2014 Pinterest doesn't publish a diagnostic tool, so your own clicks are the evidence."
         },
         {
           "type": "ol",
           "items": [
             "Click your own Pin's link and read the notice. Open the Pin, click through to the destination, and note exactly what Pinterest shows. A blocked-link notice confirms the link (or its domain) is flagged; a page that loads fine means your problem is distribution, not a block.",
-            "Test a second Pin to the same domain. If links to other pages on the same domain are also blocked, you are dealing with a domain-level block, not one bad URL — the fix then includes contacting Pinterest, not just editing.",
-            "Test a link to a different domain. If other destinations work, your account is fine and the block is specific to the flagged link or domain. If nothing saves or clicks, you may be in a rate limit instead — wait and re-test.",
-            "Open the destination page directly. Confirm it loads, shows the content the Pin promises, and does not redirect somewhere unexpected. A blank page, a parked domain or a hacked redirect is a site problem to fix before any appeal — Pinterest says it may replace links that lead to blank pages.",
-            "Check the Reports and violations center. Content restrictions associated with your account appear there (log in, open the menu at the top-right, choose Reports and violations center). If the Pin shows a restriction such as limited distribution or deactivated, that entry is also where an appeal can be filed — see Step 3."
+            "Test a second Pin to the same domain. If links to other pages on the same domain are also blocked, you are dealing with a domain-level block, not one bad URL \u2014 the fix then includes contacting Pinterest, not just editing.",
+            "Test a link to a different domain. If other destinations work, your account is fine and the block is specific to the flagged link or domain. If nothing saves or clicks, you may be in a rate limit instead \u2014 wait and re-test.",
+            "Open the destination page directly. Confirm it loads, shows the content the Pin promises, and does not redirect somewhere unexpected. A blank page, a parked domain or a hacked redirect is a site problem to fix before any appeal \u2014 Pinterest says it may replace links that lead to blank pages.",
+            "Check the Reports and violations center. Content restrictions associated with your account appear there (log in, open the menu at the top-right, choose Reports and violations center). If the Pin shows a restriction such as limited distribution or deactivated, that entry is also where an appeal can be filed \u2014 see Step 3."
           ]
         }
       ]
     },
     {
-      "heading": "Step 2: fix the link — the official fix",
+      "heading": "Step 2: fix the link \u2014 the official fix",
       "blocks": [
         {
           "type": "img",
           "src": "/assets/img/link-fix-steps.svg",
           "alt": "Flow diagram for fixing a blocked link: test the exact link, remove shorteners and redirect chains, edit the pin's destination, check the destination page, contact Pinterest support if the whole domain is blocked.",
-          "caption": "The fix order. Most blocks are the link itself — shorteners and redirect chains — not your account."
+          "caption": "The fix order. Most blocks are the link itself \u2014 shorteners and redirect chains \u2014 not your account."
         },
         {
           "type": "p",
-          "text": "Pinterest's Help Center gives the fix for a blocked Pin link directly: edit it. You can only edit links on Pins you created — not Pins you saved from Pinterest or through the browser button. The steps are: open the Pin, choose Edit (Edit Pin in the app), change the website link in the Website field, and save. What you put in that field matters more than the edit itself:"
+          "text": "Pinterest's Help Center gives the fix for a blocked Pin link directly: edit it. You can only edit links on Pins you created \u2014 not Pins you saved from Pinterest or through the browser button. The steps are: open the Pin, choose Edit (Edit Pin in the app), change the website link in the Website field, and save. What you put in that field matters more than the edit itself:"
         },
         {
           "type": "ol",
           "items": [
-            "Replace the shortened or redirecting URL with the direct destination. Link to the exact page the Pin promises — for an affiliate Pin, the shop's product detail page, not a shortener, not a link-in-bio page, not your homepage. Pinterest's own advice is to link directly to the source because certain redirects and shorteners are not allowed.",
+            "Replace the shortened or redirecting URL with the direct destination. Link to the exact page the Pin promises \u2014 for an affiliate Pin, the shop's product detail page, not a shortener, not a link-in-bio page, not your homepage. Pinterest's own advice is to link directly to the source because certain redirects and shorteners are not allowed.",
             "Remove redirect hops you control. If your site redirects the Pin's URL through a tracking or cloaking layer before the real page, point the Pin at the final page instead. Every hop is a chance for the link to look deceptive to an automated check.",
-            "Fix the landing page. The page should contain original content that matches the Pin — Pinterest's distribution guidance says to check that your Pin's image, text and keywords match the landing page, and to link to a page that provides additional content clearly related to the Pin. If the site was hacked or the page bounces visitors elsewhere, clean that up first; appealing with a still-broken destination wastes the appeal.",
-            "Claim your website if you haven't. Pinterest's business guidance recommends claiming your website (it unlocks analytics for Pins from your site), and claiming ties the domain to your account. Pinterest does not present claiming as an unblock step, so treat it as good hygiene that supports your case, not a guaranteed fix — the [claim guide](/guides/claim-website-pinterest-rich-pins/) covers the four methods.",
-            "Publish one test Pin and click it yourself. Before mass-editing old Pins, create one fresh Pin with the fixed direct link and click through. If it works, edit the rest. If the fresh link is still blocked, the block is at domain level — move to Step 3 instead of editing fifty Pins."
+            "Fix the landing page. The page should contain original content that matches the Pin \u2014 Pinterest's distribution guidance says to check that your Pin's image, text and keywords match the landing page, and to link to a page that provides additional content clearly related to the Pin. If the site was hacked or the page bounces visitors elsewhere, clean that up first; appealing with a still-broken destination wastes the appeal.",
+            "Claim your website if you haven't. Pinterest's business guidance recommends claiming your website (it unlocks analytics for Pins from your site), and claiming ties the domain to your account. Pinterest does not present claiming as an unblock step, so treat it as good hygiene that supports your case, not a guaranteed fix \u2014 the [claim guide](/guides/claim-website-pinterest-rich-pins/) covers the four methods.",
+            "Publish one test Pin and click it yourself. Before mass-editing old Pins, create one fresh Pin with the fixed direct link and click through. If it works, edit the rest. If the fresh link is still blocked, the block is at domain level \u2014 move to Step 3 instead of editing fifty Pins."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Link format that gets flagged",
+            "Replace it with"
+          ],
+          "rows": [
+            [
+              "A shortened URL (bit.ly-style) as the pin destination",
+              "The direct address of the page the pin promises"
+            ],
+            [
+              "A link-in-bio hub as an affiliate pin's destination",
+              "The shop's product detail page, linked directly"
+            ],
+            [
+              "Your homepage, when the pin promises a specific article",
+              "The exact article URL the pin's title names"
+            ],
+            [
+              "A tracking or cloaking redirect in front of the real page",
+              "The final page itself, with no hops you control in between"
+            ]
           ]
         },
         {
           "type": "p",
-          "text": "For affiliate Pins specifically: affiliate links are allowed, with transparency about their commercial nature and behavior — the [affiliate marketing guide](/guides/pinterest-affiliate-marketing-guide/) covers program rules, and the [affiliate disclosure guide](/guides/pinterest-affiliate-disclosure/) covers wording. A blocked affiliate link is usually a link-format problem (shortener, redirect chain), not proof that affiliate links are banned."
+          "text": "The pattern in the right-hand column is Pinterest's own advice \u2014 link directly to the source. Every hop you remove is one less reason for an automated check to read the link as deceptive, and it costs nothing but the edit itself."
+        },
+        {
+          "type": "p",
+          "text": "For affiliate Pins specifically: affiliate links are allowed, with transparency about their commercial nature and behavior \u2014 the [affiliate marketing guide](/guides/pinterest-affiliate-marketing-guide/) covers program rules, and the [affiliate disclosure guide](/guides/pinterest-affiliate-disclosure/) covers wording. A blocked affiliate link is usually a link-format problem (shortener, redirect chain), not proof that affiliate links are banned."
         }
       ]
     },
@@ -142,14 +171,14 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Editing fixes a Pin. It does not lift a domain-level block, and Pinterest's Help articles do not publish a dedicated 'unblock my site' form or a response timeline — the relevant Help pages end at 'Contact us'. So the official route for a blocked domain is the Help Center contact form. Menu wording in the form changes over time, so choose the option about a blocked site or a link blocked as spam if one is shown, and include the facts Pinterest needs to find your case:"
+          "text": "Editing fixes a Pin. It does not lift a domain-level block, and Pinterest's Help articles do not publish a dedicated 'unblock my site' form or a response timeline \u2014 the relevant Help pages end at 'Contact us'. So the official route for a blocked domain is the Help Center contact form. Menu wording in the form changes over time, so choose the option about a blocked site or a link blocked as spam if one is shown, and include the facts Pinterest needs to find your case:"
         },
         {
           "type": "ol",
           "items": [
-            "Fix first, then write. Only claim you removed shorteners, redirects or broken pages if they are actually fixed when Pinterest re-checks — a reviewer (or a re-crawl) sees the live page, not your intentions.",
+            "Fix first, then write. Only claim you removed shorteners, redirects or broken pages if they are actually fixed when Pinterest re-checks \u2014 a reviewer (or a re-crawl) sees the live page, not your intentions.",
             "Include your website URL and a link to one blocked Pin. That pair identifies both the domain and a concrete example of the block.",
-            "State verifiable facts in plain words: you own the site, it is claimed to your account (if true), the content is original, the links now go directly to the pages the Pins promise, and what you changed. Our advice, not Pinterest's template — Pinterest publishes no template or success formula.",
+            "State verifiable facts in plain words: you own the site, it is claimed to your account (if true), the content is original, the links now go directly to the pages the Pins promise, and what you changed. Our advice, not Pinterest's template \u2014 Pinterest publishes no template or success formula.",
             "If the restriction appears in the Reports and violations center, appeal there instead: each decision can be appealed once, within six months of notification, and appeals may not be available in every case. You can follow the appeal's status in the same center.",
             "Send it once and wait. Pinterest publishes no response time for this, and repeated tickets do not speed anything up. Keep the confirmation email and check spam folders for the reply."
           ]
@@ -157,10 +186,10 @@
         {
           "type": "ul",
           "items": [
-            "Do not move the same site to a new domain to dodge the block. The Spam policy prohibits attempting to bypass Pinterest's anti-spam systems and using redirection to link to a site that is not permitted — a fresh domain carrying the same flagged behaviour is evasion, and it converts a fixable block into a policy violation.",
+            "Do not move the same site to a new domain to dodge the block. The Spam policy prohibits attempting to bypass Pinterest's anti-spam systems and using redirection to link to a site that is not permitted \u2014 a fresh domain carrying the same flagged behaviour is evasion, and it converts a fixable block into a policy violation.",
             "Do not cloak links or rotate shorteners to slip past the filter. That is the deceptive-redirection pattern the 'no surprises' rule is written against.",
             "Do not create a new account to pin the same links. If the underlying problem escalates to account level, a replacement account is exactly what the [suspension guide](/guides/pinterest-account-suspended/) warns against.",
-            "Ignore outdated recovery tricks. Older guides suggest forcing a re-crawl with the Rich Pins Validator — that tool was retired (Rich Pins are now automatic from page markup), so it cannot help you. Any 'unblock service' selling a faster route is selling something Pinterest does not offer: only Pinterest can lift its own block."
+            "Ignore outdated recovery tricks. Older guides suggest forcing a re-crawl with the Rich Pins Validator \u2014 that tool was retired (Rich Pins are now automatic from page markup), so it cannot help you. Any 'unblock service' selling a faster route is selling something Pinterest does not offer: only Pinterest can lift its own block."
           ]
         }
       ]
@@ -173,12 +202,12 @@
           "items": [
             "Link directly to the exact page the Pin promises. No shorteners, no redirect chains, no homepage substitutes. This is Pinterest's own advice and the single strongest habit on this list.",
             "Make the destination deserve the click. Original content that adds unique value, matching the Pin's image, text and keywords. Thin pages built only to forward traffic are the pattern the spam rules describe.",
-            "Use affiliate links in moderation, with disclosure. Original Pins, one authentic account, transparent links — the full rules are in the [affiliate marketing guide](/guides/pinterest-affiliate-marketing-guide/) and the [disclosure guide](/guides/pinterest-affiliate-disclosure/).",
+            "Use affiliate links in moderation, with disclosure. Original Pins, one authentic account, transparent links \u2014 the full rules are in the [affiliate marketing guide](/guides/pinterest-affiliate-marketing-guide/) and the [disclosure guide](/guides/pinterest-affiliate-disclosure/).",
             "Keep Pins fresh and distinct. Repeatedly saving the same Pins may be flagged as spam; the [pin strategy guide](/guides/pinterest-pin-strategy/) covers the rhythm, and the [SEO checklist](/guides/pinterest-seo-checklist/) runs the per-Pin audit.",
-            "Maintain a safe domain. Follow the guidelines, avoid spam and suspicious reviews, keep the site loading properly, and fix hacks or broken pages fast — a blank page can get its link replaced, and a redirecting hack can get the domain blocked.",
-            "Claim your website. It ties the domain to your account and unlocks domain-level analytics, so you can see which Pins to your site earn outbound clicks — see the [claim guide](/guides/claim-website-pinterest-rich-pins/).",
+            "Maintain a safe domain. Follow the guidelines, avoid spam and suspicious reviews, keep the site loading properly, and fix hacks or broken pages fast \u2014 a blank page can get its link replaced, and a redirecting hack can get the domain blocked.",
+            "Claim your website. It ties the domain to your account and unlocks domain-level analytics, so you can see which Pins to your site earn outbound clicks \u2014 see the [claim guide](/guides/claim-website-pinterest-rich-pins/).",
             "Vary your actions. Saving lots of Pins from the same website quickly is a named rate-limit trigger; a varied, human rhythm avoids temporary blocks that look like link problems.",
-            "Click your own links after publishing. One click per Pin catches typos, dead pages and unexpected redirects before your audience does — and before an automated system does."
+            "Click your own links after publishing. One click per Pin catches typos, dead pages and unexpected redirects before your audience does \u2014 and before an automated system does."
           ]
         }
       ]
@@ -188,7 +217,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Our links have never been blocked, and this site's record shows why the boring habits work: the website was claimed on 11 November 2026, every Pin links directly to the exact guide it promises (an early mistake — Pins linked to the homepage — was fixed and is documented in the [mistakes guide](/guides/pinterest-mistakes-to-avoid/)), and our WEXON affiliate video Pins use direct product links with the affiliate relationship disclosed in every video. The dated results — 10,637 whole-account impressions across 30 October to 29 November 2026 — are published with screenshots on [Our Pinterest Results](/guides/our-pinterest-results/). So this guide cannot tell you 'how we got unblocked', because that has never happened. What it can do is put Pinterest's own words in one place: what triggers a block, how to prove which problem you have, the edit Pinterest itself prescribes, and the contact route for a domain-level block — with the numbers Pinterest does not publish (blocked-shortener lists, trust scores, unblock timelines) labelled as unpublished rather than invented."
+          "text": "Our links have never been blocked, and the habits behind that are boring on purpose: the website was claimed on 11 November 2026, every Pin links directly to the exact guide it promises (an early mistake \u2014 Pins linked to the homepage \u2014 was fixed and is documented in the [mistakes guide](/guides/pinterest-mistakes-to-avoid/)), and our WEXON affiliate video Pins use direct product links with the affiliate relationship disclosed in every video. The dated results \u2014 10,637 whole-account impressions across 30 October to 29 November 2026 \u2014 are published with screenshots on [Our Pinterest Results](/guides/our-pinterest-results/). So this guide cannot tell you 'how we got unblocked', because that has never happened. What it can do is separate the three problems people lump together \u2014 a flagged destination, a temporary rate limit, and an account suspension \u2014 and match each one to the fix Pinterest actually prescribes, with the numbers it does not publish (blocked-shortener lists, trust scores, unblock timelines) labelled as unpublished rather than invented."
         }
       ]
     }
@@ -196,31 +225,35 @@
   "faqs": [
     {
       "question": "Why does Pinterest say my link may lead to spam?",
-      "answer": "Because its anti-spam systems flagged the destination. Pinterest's Help Center says it blocks links that redirect to other pages, contain misleading, inappropriate or spammy content, or violate its Terms or Community Guidelines — and the guidelines add that links with excessive or deceptive redirection, and shortener services abused for spam, may be blocked. The flag can be wrong; the fix is to remove the trigger and, for a domain-level block, contact Pinterest."
+      "answer": "Because its anti-spam systems flagged the destination. Pinterest's Help Center says it blocks links that redirect to other pages, contain misleading, inappropriate or spammy content, or violate its Terms or Community Guidelines \u2014 and the guidelines add that links with excessive or deceptive redirection, and shortener services abused for spam, may be blocked. The flag can be wrong; the fix is to remove the trigger and, for a domain-level block, contact Pinterest."
     },
     {
       "question": "Will editing the Pin unblock my whole website?",
-      "answer": "Editing fixes that Pin's link — Pinterest's Help Center explicitly offers editing as the remedy for a blocked link on a Pin you created. A domain-level block is different: every link to the domain is flagged, and Pinterest publishes no self-service unblock for that. Fix the causes, then use the Help Center contact route (and the Reports and violations center appeal if a restriction is listed there)."
+      "answer": "Editing fixes that Pin's link \u2014 Pinterest's Help Center explicitly offers editing as the remedy for a blocked link on a Pin you created. A domain-level block is different: every link to the domain is flagged, and Pinterest publishes no self-service unblock for that. Fix the causes, then use the Help Center contact route (and the Reports and violations center appeal if a restriction is listed there)."
     },
     {
       "question": "Are affiliate links blocked on Pinterest?",
-      "answer": "No. Pinterest's Affiliate Guidelines allow affiliate links with transparency about their commercial nature and behavior. What gets blocked is the format around them: some shortener services are not supported, redirect chains look deceptive, and creating affiliate Pins repetitively or in large volumes is treated as spam. Link directly to the product page and disclose — see the [affiliate marketing guide](/guides/pinterest-affiliate-marketing-guide/)."
+      "answer": "No. Pinterest's Affiliate Guidelines allow affiliate links with transparency about their commercial nature and behavior. What gets blocked is the format around them: some shortener services are not supported, redirect chains look deceptive, and creating affiliate Pins repetitively or in large volumes is treated as spam. Link directly to the product page and disclose \u2014 see the [affiliate marketing guide](/guides/pinterest-affiliate-marketing-guide/)."
     },
     {
       "question": "How long does it take to get a link unblocked?",
-      "answer": "Pinterest publishes no timeline for link or domain unblocks. Do not confuse it with a rate limit block, where Pinterest says most limits are removed automatically within 24 hours — that is a temporary account-action limit, not a blocked link. Anyone quoting hours or days for an unblock is guessing."
+      "answer": "Pinterest publishes no timeline for link or domain unblocks. Do not confuse it with a rate limit block, where Pinterest says most limits are removed automatically within 24 hours \u2014 that is a temporary account-action limit, not a blocked link. Anyone quoting hours or days for an unblock is guessing."
     },
     {
       "question": "Can I use a new domain or a different shortener to get around the block?",
       "answer": "No. The Spam policy prohibits attempting to bypass Pinterest's anti-spam systems and using redirection to link to a site that is not permitted on Pinterest. Moving the same behaviour to a fresh domain or hiding it behind another shortener is evasion. Fix the link format and the landing page, then contact Pinterest if the domain stays blocked."
+    },
+    {
+      "question": "I fixed the link but new pins to my site still get blocked. Now what?",
+      "answer": "That pattern points to a domain-level block rather than one bad URL. Stop mass-editing old Pins: publish one fresh test Pin with a direct link to a page that loads correctly and matches the pin, and click it yourself. If the fresh link is still blocked, the edit route has done all it can \u2014 fix any remaining causes on the site (redirects, broken or hacked pages), then use the Help Center contact route in Step 3 with your website URL and a link to one blocked Pin. Do not move the site to a new domain or rotate shorteners to get around it; Pinterest treats bypassing its anti-spam systems as a Spam policy violation."
     }
   ],
   "key_takeaways": [
     "A blocked link is a link problem, not an account problem: your account works, the click doesn't. Diagnose before you fix.",
     "Pinterest names the triggers: redirects, misleading or spammy destinations, excessive or deceptive redirection, and shortener services abused for spam.",
-    "The official fix for a Pin is editing its Website field to a direct link. Link directly to the source — Pinterest's own advice.",
+    "The official fix for a Pin is editing its Website field to a direct link. Link directly to the source \u2014 Pinterest's own advice.",
     "A domain-level block goes through the Help Center contact form (or a Reports and violations center appeal if listed). Pinterest publishes no unblock timeline.",
-    "Never dodge a block with a new domain, cloaked links or a new account — bypassing the anti-spam systems is itself a Spam policy violation."
+    "Never dodge a block with a new domain, cloaked links or a new account \u2014 bypassing the anti-spam systems is itself a Spam policy violation."
   ],
   "sources": [
     {
@@ -250,10 +283,6 @@
     {
       "label": "Pinterest Commercial and Branded Content Guidelines (incl. Affiliate Guidelines)",
       "url": "https://policy.pinterest.com/en/commercial-and-branded-content-guidelines"
-    },
-    {
-      "label": "Pinterest Community Guidelines",
-      "url": "https://policy.pinterest.com/en/community-guidelines-2025"
     }
   ]
 }

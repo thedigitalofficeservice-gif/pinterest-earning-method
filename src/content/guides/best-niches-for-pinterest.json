@@ -82,6 +82,16 @@
         {
           "type": "p",
           "text": "We started with gym products because the category sounded commercial. Pinterest Trends showed negligible search interest for it on this platform. Gadgets and home finds showed the opposite: steady demand for practical, visual, problem-solving products. We moved. The account's product pins (garment steamers, vegetable slicers, spin scrubbers, door locks) now earn the majority of our whole-account pin clicks — the top pin-click earners in our latest 30 days are gadget pins. That is one account's evidence, labelled as such; the method (check Trends, then commit) is the transferable part."
+        },
+        {
+          "type": "p",
+          "text": "Here is the decision written out the way we now teach it, so you can copy the format for your own shortlist. We scored gym products and gadgets against the same five filters described later in this guide. Gym passed on products and on pin ideas — we could have made pins about it — but it failed the first filter outright: Pinterest Trends showed flat, near-zero search interest, and Pinterest's own search bar offered almost no related phrases. Gadgets passed the demand check with steady interest and dozens of specific phrases (kitchen tools, storage, cleaning gadgets), which is what turns into months of distinct pin titles. One failed filter was enough to stop. That is the point of scoring before you create: the cheapest niche mistake is the one you make on paper."
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g3-niche-scorecard.svg",
+          "alt": "Scorecard comparing gym products (failed the real-searches filter in Pinterest Trends) with gadgets and home finds (passed), scored against five niche filters.",
+          "caption": "Our actual niche decision, scored. Gym did not fail because it is a bad topic everywhere — it failed because Pinterest users were not searching for it here. Your shortlist deserves the same test."
         }
       ]
     },
@@ -185,6 +195,15 @@
         {
           "type": "p",
           "text": "Niche chosen, the work is the [growth roadmap](/guides/how-to-grow-on-pinterest/): business account, keyword list, fresh pins on a fixed rhythm, monthly analytics. Re-validate the niche yearly in Trends — demand moves, and the tool that vetoed gym for us can veto your current niche later. If it does, you'll know early and cheaply."
+        },
+        {
+          "type": "p",
+          "text": "Two practical follow-ons beginners miss. First, write your keyword list before you design boards: the phrases you found in Trends and autocomplete become board names, pin titles and image text, in that order — see [keyword research](/guides/pinterest-keyword-research/) and [board strategy](/guides/pinterest-board-strategy/). Second, calendar the seasonal peaks you saw in Trends. Pinterest's own guidance is to create trending and seasonal content ahead of the moment people act, because planning happens weeks before the event; a pin published during the peak is competing with pins that have already had weeks to rank. If your niche has no seasonal shape, ignore this and publish steadily — consistency is the seasonal strategy for evergreen topics."
+        },
+        {
+          "type": "callout",
+          "title": "Re-validate once a year",
+          "text": "Set a yearly date to re-run your niche in Pinterest Trends with the same region selected. Demand moves: topics rise, fade and split into sub-topics. If your core phrases go flat, change sub-topic before abandoning the niche — a new angle inside proven demand is cheaper than starting over."
         }
       ]
     }
@@ -205,6 +224,14 @@
     {
       "question": "How do I know my niche is wrong?",
       "answer": "Flat near-zero Trends interest, almost no autocomplete phrases, and 30+ days of keyworded fresh pins earning near-zero impressions. Change sub-topic before abandoning the whole niche."
+    },
+    {
+      "question": "How many niches should I shortlist before deciding?",
+      "answer": "Three is enough. Score each one in Trends and Pinterest search autocomplete in a single sitting, then commit to the one that passes all five filters. A longer shortlist usually means you are avoiding the decision, not improving it."
+    },
+    {
+      "question": "Is a seasonal niche a bad choice?",
+      "answer": "No — seasonal demand is predictable demand. It only fails if you publish at the peak instead of 6–10 weeks before it. Pair one seasonal sub-topic with evergreen content so the account earns impressions all year."
     }
   ],
   "key_takeaways": [
@@ -230,6 +257,10 @@
     {
       "label": "Pinterest Predicts (official annual trend report)",
       "url": "https://business.pinterest.com/pinterest-predicts/"
+    },
+    {
+      "label": "Pinterest Help Center — Pin performance and distribution",
+      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
     }
   ]
 }

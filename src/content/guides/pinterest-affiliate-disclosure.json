@@ -6,7 +6,7 @@
   "meta_title": "Pinterest Affiliate Disclosure: Rules & Wording",
   "description": "Pinterest affiliate disclosure rules in plain English: when to disclose, wording that works, where it goes on a pin, and what fails.",
   "excerpt": "If a pin can earn you money, the reader has to know before they click. Here are the disclosure rules from the FTC and Pinterest, the wording that passes, and where it belongs on a pin.",
-  "read_mins": 9,
+  "read_mins": 11,
   "sections": [
     {
       "heading": "Quick answer: if money could change hands, say so on the pin",
@@ -112,6 +112,56 @@
       ]
     },
     {
+      "heading": "Worked examples: wording that passes and fails",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Wording / placement",
+            "Verdict",
+            "Why"
+          ],
+          "rows": [
+            [
+              "'Ad — I may earn a commission if you buy through my link.' (top of description)",
+              "Pass",
+              "Clear, unavoidable, before the link"
+            ],
+            [
+              "'#ad' alone, first line",
+              "Usually pass for paid posts",
+              "FTC accepts 'Ad'/'#ad' when prominent; add plain words for affiliate links"
+            ],
+            [
+              "'Thanks to my partner!' buried after 20 hashtags",
+              "Fail",
+              "Ambiguous and easy to miss — not clear and conspicuous"
+            ],
+            [
+              "Disclosure only on your website footer",
+              "Fail for the pin",
+              "Pin viewers may never reach the footer; disclose on the pin too"
+            ],
+            [
+              "Paid partnership label only, no words",
+              "Risky",
+              "Label helps, but write your own disclosure as well"
+            ]
+          ]
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g4-disclosure-placement.svg",
+          "alt": "Diagram showing disclosure on the image or video, at the top of the description, and on the landing page near links",
+          "caption": "Three places, every time: the creative, the description top, and the landing page near the links."
+        },
+        {
+          "type": "p",
+          "text": "Example pin description (copy the structure, not the product): Sentence 1 — keyword: 'Small kitchen storage ideas that actually fit.' Sentence 2 — disclosure: 'Ad: this pin contains affiliate links; I may earn a commission at no extra cost to you.' Then the useful detail. For Amazon links, also follow the Associates Operating Agreement (see Sources) and our [Amazon Associates on Pinterest](/guides/amazon-associates-pinterest/) guide. This page is general information, not legal advice — check the FTC and Pinterest sources for your situation."
+        }
+      ]
+    },
+    {
       "heading": "A pre-publish disclosure checklist",
       "blocks": [
         {
@@ -152,6 +202,10 @@
     {
       "question": "Do these rules apply outside the US?",
       "answer": "This page describes the US FTC position and Pinterest's platform rules. The FTC notes US law can apply to posts from abroad if they foreseeably affect US consumers, and other countries have their own regulators. Pinterest requires EEA creators to use its disclosure functionality. Check the guidance for your country — this page is general information, not legal advice."
+    },
+    {
+      "question": "Do I disclose if I only earn commission sometimes?",
+      "answer": "Yes. If a material connection exists — commission, free product, payment — disclose it on that pin. 'Sometimes' is still a connection a reader would want to know about. When in doubt, disclose: an extra clear line costs nothing."
     }
   ],
   "key_takeaways": [
@@ -185,6 +239,14 @@
     {
       "label": "FTC — .com Disclosures: four key points (summary)",
       "url": "https://www.ftc.gov/business-guidance/blog/2013/03/ftc-reboots-com-disclosures-four-key-points-one-possible-way-bypass-issue-altogether"
+    },
+    {
+      "label": "Pinterest Policy — Commercial and Branded Content Guidelines (Paid Partnership Guidelines)",
+      "url": "https://policy.pinterest.com/en/commercial-and-branded-content-guidelines"
+    },
+    {
+      "label": "Pinterest Help — Paid partnerships for Creators",
+      "url": "https://help.pinterest.com/en-gb/business/article/paid-partnerships-for-creators"
     }
   ]
 }

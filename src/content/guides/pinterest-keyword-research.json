@@ -5,8 +5,8 @@
   "title": "Pinterest Keyword Research: Free Methods That Work",
   "meta_title": "Pinterest Keyword Research: Free Methods",
   "description": "Pinterest keyword research with free tools: autocomplete, guided search, Trends and your own analytics — how to build a keyword list that ranks.",
-  "excerpt": "You don't need paid tools to find Pinterest keywords. Pinterest's own search bar, Trends and your analytics will build a list that ranks — here is the exact free workflow we use.",
-  "read_mins": 8,
+  "excerpt": "You don't need paid tools to find Pinterest keywords. Pinterest's own search bar, Trends and your analytics will build a list that ranks — here is the exact free workflow we use, with a worked example from phrase to pin.",
+  "read_mins": 10,
   "sections": [
     {
       "heading": "Quick answer: let Pinterest tell you the words",
@@ -19,7 +19,12 @@
         },
         {
           "type": "p",
-          "text": "The best Pinterest keywords are the phrases Pinterest itself suggests. Type a topic into Pinterest search and the autocomplete dropdown shows real searches people make; the guided-search chips under the results show related phrases; [Pinterest Trends](/guides/pinterest-trends-niche-research/) shows which topics have demand and when. Combine those three free sources into a simple spreadsheet — one phrase per pin — and you have a keyword list grounded in actual behaviour instead of guesses. This guide is the workflow, step by step."
+          "text": "The best Pinterest keywords are the phrases Pinterest itself suggests. Type a topic into Pinterest search and the autocomplete dropdown shows real searches people make; the guided-search chips under the results show related phrases; [Pinterest Trends](/guides/pinterest-trends-niche-research/) shows which topics have demand and when. Combine those three free sources into a simple spreadsheet — one phrase per pin — and you have a keyword list grounded in actual behaviour instead of guesses. This guide is the workflow, step by step, with a worked example and the monthly review that turns a list into a learning system."
+        },
+        {
+          "type": "callout",
+          "title": "What Pinterest does not give you: search counts",
+          "text": "Pinterest Trends shows relative interest over time (up to two years of history, by region), not a count of searches. Autocomplete shows wording, not volume. Any tool printing an exact Pinterest search volume is estimating by a method Pinterest does not publish — treat the number as decoration and the wording as the value. At beginner scale you do not need volumes; you need exact phrases, demand shapes, and your own results."
         }
       ]
     },
@@ -29,12 +34,16 @@
         {
           "type": "ol",
           "items": [
-            "Open Pinterest search and type your topic's first word or two — for example 'pinterest seo'.",
-            "Read the autocomplete suggestions: each one is a real search phrase. Note the ones matching your content.",
-            "Add a letter ('pinterest seo a…', 'pinterest seo b…') to surface more suggestions per letter.",
-            "Click a suggestion and read the guided-search chips at the top of the results — related phrases Pinterest associates with the topic.",
-            "Record exact phrasing. 'How to grow on Pinterest' and 'grow Pinterest account' are different searches; your titles should use the words as typed."
+            "Open Pinterest search and type your topic's first word or two — for example 'pinterest seo'. Do this logged in as your business account, in the language and region your audience searches in; suggestions are contextual.",
+            "Read the autocomplete suggestions: each one is a real search phrase. Note the ones matching content you can genuinely create. Ignore phrases you cannot answer well — a matched search you disappoint earns no outbound click.",
+            "Add a letter ('pinterest seo a…', 'pinterest seo b…') to surface more suggestions per letter. This alphabet pass is tedious and disproportionately valuable: it finds the long, specific phrases a new account can actually match.",
+            "Click a suggestion and read the guided-search chips at the top of the results — related phrases Pinterest associates with the topic. Chips reveal neighbouring searches (and neighbouring boards) you would not have guessed.",
+            "Record exact phrasing. 'How to grow on Pinterest' and 'grow Pinterest account' are different searches; your titles should use the words as typed. Copy, do not paraphrase, at this stage."
           ]
+        },
+        {
+          "type": "p",
+          "text": "Why this works: Pinterest's discoverability guidance says pins that clearly show what they are about get matched to the right audience, and that descriptive titles with strong keywords in descriptions drive that match. Autocomplete is the closest free view of the queries those keywords must match. You are not brainstorming keywords; you are transcribing demand."
         }
       ]
     },
@@ -43,7 +52,46 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Autocomplete tells you what people type; Trends tells you whether the topic has demand and when it peaks. Search your candidate phrases in [Pinterest Trends](https://trends.pinterest.com/) with your audience's region selected. Prefer steady or rising shapes; note seasonal peaks and publish 6–10 weeks ahead of them. A phrase with great autocomplete suggestions but a flat-near-zero Trends line is a phrase few people search — that combination vetoed our first niche (gym products) before we wasted months on it."
+          "text": "Autocomplete tells you what people type; Trends tells you whether the topic has demand and when it peaks. The Trends tool displays a historic view (up to the last two years) of top search, save and shopping trends by region, including seasonal flags and weekly/monthly/yearly change for keywords. Search your candidate phrases in [Pinterest Trends](https://trends.pinterest.com/) with your audience's region selected. Prefer steady or rising shapes; note seasonal peaks and publish well ahead of them — Pinterest's distribution guidance notes that relevant pins resurface seasonally and advises using Trends to find seasonal changes, and its creator guidance is to plan seasonal content weeks ahead (planning 45–60 days in advance, launching before the moment rather than during it). A phrase with great autocomplete suggestions but a flat-near-zero Trends line is a phrase few people search — that combination vetoed our first niche (gym products) before we wasted months on it."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Demand shape in Trends",
+            "What it looks like",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Steady",
+              "Line holds across the year with normal wobble",
+              "Publish any time; build your evergreen base here"
+            ],
+            [
+              "Rising",
+              "Line climbs over months, not just a week",
+              "Publish now and expand the phrase family while it grows"
+            ],
+            [
+              "Seasonal",
+              "Same rise at the same time each year",
+              "Publish weeks ahead of the rise; expect resurfacing next year"
+            ],
+            [
+              "Spike",
+              "Sharp jump, sharp fall (news or moment-driven)",
+              "Publish only if you can be live immediately; do not build a niche on it"
+            ],
+            [
+              "Flat near zero",
+              "Line hugs the bottom for two years",
+              "Veto. No title fix rescues absent demand — change sub-topic"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Compare like with like: same region, same time window, phrases of similar specificity. A broad phrase will almost always look bigger than a specific one in relative terms, but the specific phrase is the one a new account can match and convert. Trends answers 'is anyone searching, and when?' — your spreadsheet and analytics answer 'can I win this phrase, and did I?'"
         }
       ]
     },
@@ -52,7 +100,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Once pins are live, your Top Pins sorted by pin clicks and outbound clicks show which of your phrases actually matched demand. In our data, a student-specific title outperformed generic earning titles, and specific guide topics earned the outbound clicks. Feed those winners back into the list: expand the phrases that earned clicks into neighbouring phrases (same topic, different angle), and retire phrases that never earned impressions after a fair test. Your analytics are the only keyword tool that knows your account."
+          "text": "Once pins are live, your Top Pins sorted by pin clicks and outbound clicks show which of your phrases actually matched demand. In our data, a student-specific title outperformed generic earning titles, and specific guide topics earned the outbound clicks — specificity beat breadth on a small account, exactly as the demand-shape logic predicts. Feed those winners back into the list: expand the phrases that earned clicks into neighbouring phrases (same topic, different angle), and retire phrases that never earned impressions after a fair test (30+ days, compared at the same age). Your analytics are the only keyword tool that knows your account, your boards and your pages. The pin-by-pin evidence is public in [which pins get clicks](/guides/which-pins-get-clicks/); the monthly totals are on [our results page](/guides/our-pinterest-results/)."
         }
       ]
     },
@@ -61,7 +109,22 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Search your phrase and read the top pins' titles. They reveal the phrasing Pinterest currently rewards for that search — word order, specificity, promise style. Use them to calibrate your own titles, never to copy designs or text. If every top pin for a phrase is a checklist, the search intent is 'give me steps'; match the intent with your own original version."
+          "text": "Search your phrase and read the top pins' titles. They reveal the phrasing Pinterest currently rewards for that search — word order, specificity, promise style — and, just as usefully, the intent behind the search. If every top pin for a phrase is a checklist, the intent is 'give me steps'; if every top pin is a comparison, the intent is 'help me choose'. Match the intent with your own original version; never copy designs, images or text. Pinterest's uniqueness factor rewards original ideas and imagery new to the platform, so a copied pin fails on both ethics and distribution. Use competitors to calibrate wording and format, then out-answer them with your own page."
+        }
+      ]
+    },
+    {
+      "heading": "Worked example: one phrase, end to end",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/g1-keyword-chain.svg",
+          "alt": "Flow diagram from phrase to pin: exact search phrase, title starting with the phrase, board named for the search, supporting description, and a page that delivers the promise.",
+          "caption": "Keep the chain unbroken: phrase, title, board, description and page all saying the same searchable thing."
+        },
+        {
+          "type": "p",
+          "text": "Phrase found by autocomplete: 'pinterest impressions low'. Trends check: steady shape (an evergreen beginner problem, not a seasonal spike) — publish now. Intent read from top pins: diagnosis plus fixes, in steps. Pin title, phrase first: 'Pinterest Impressions Low? 6 Causes & Fixes'. Board: 'Pinterest SEO & Growth' — named for the search family, with a description carrying the same topic words. Pin description: two or three natural sentences naming the causes (testing period, keywordless titles, duplicates, seasonality) so related phrases support the main one without stuffing. Destination: the exact [impressions guide](/guides/pinterest-impressions/), whose headings answer the same causes in the same order. Result column at 30 days: impressions, pin clicks, outbound clicks — recorded, not remembered. Every link in that chain is free, and every link is checkable. That is the whole method; the spreadsheet below is just where it lives."
         }
       ]
     },
@@ -92,9 +155,19 @@
               "Steady"
             ],
             [
+              "Intent",
+              "Steps / comparison / diagnosis / ideas",
+              "Diagnosis + fixes"
+            ],
+            [
               "Pin title",
               "Phrase first, then benefit",
               "Pinterest Impressions Low? 6 Causes & Fixes"
+            ],
+            [
+              "Board",
+              "Board named for the search",
+              "Pinterest SEO & Growth"
             ],
             [
               "Destination",
@@ -102,24 +175,34 @@
               "/guides/pinterest-impressions/"
             ],
             [
-              "Result",
-              "Impressions / clicks after 30 days",
+              "Result (30 days)",
+              "Impressions / pin clicks / outbound clicks",
               "—"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "One row per pin. The Result column is what turns a keyword list into a learning system: after a month, your own data tells you which phrases to expand. Ours is public in spirit on [Our Pinterest Results](/guides/our-pinterest-results/)."
+          "text": "One row per pin. The Result column is what turns a keyword list into a learning system: after a month, your own data tells you which phrases to expand. Ours is public in spirit on [Our Pinterest Results](/guides/our-pinterest-results/). Keep the sheet boring — no scores, no invented volumes, just wording, shape, intent and outcomes. Boring sheets get maintained; clever ones get abandoned."
         }
       ]
     },
     {
-      "heading": "From phrase to pin title",
+      "heading": "From phrase to pin title (and the mistakes that break it)",
       "blocks": [
         {
           "type": "p",
-          "text": "Put the phrase first, then the benefit: 'Pinterest Keyword Research: Free Methods That Work'. Keep the phrase intact — reordering words to sound clever breaks the match. If the phrase is a question ('why are my pins getting no views'), keep the question form; people search in questions constantly. Then apply the rest of the [SEO system](/guides/pinterest-seo-guide/): description with related phrases, board named for the search, readable image text, exact-page link."
+          "text": "Put the phrase first, then the benefit: 'Pinterest Keyword Research: Free Methods That Work'. Keep the phrase intact — reordering words to sound clever breaks the match. If the phrase is a question ('why are my pins getting no views'), keep the question form; people search in questions constantly. Then apply the rest of the [SEO system](/guides/pinterest-seo-guide/): description with related phrases, board named for the search, readable image text, exact-page link. For the full pre-publish check, run the [SEO checklist](/guides/pinterest-seo-checklist/)."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Paraphrasing the phrase into 'better' English. The searcher typed those words; match them first, polish after.",
+            "Targeting one broad phrase with twenty pins. Distinct specific phrases cover distinct searches; duplicates compete with themselves.",
+            "Skipping the Trends veto. A flat line for two years is an answer — believe it before you invest a month.",
+            "Judging a phrase at 7 days. Pins can take weeks to be placed; judge at 30 days, same age, same scope.",
+            "Copying a competitor's title and design. Read for intent and wording patterns; publish your own answer."
+          ]
         }
       ]
     }
@@ -127,44 +210,60 @@
   "faqs": [
     {
       "question": "Do I need paid tools for Pinterest keyword research?",
-      "answer": "No. Pinterest autocomplete, guided search, Trends and your own analytics cover the workflow. Paid tools add convenience and estimates; the phrases themselves come from Pinterest."
+      "answer": "No. Pinterest autocomplete, guided search, Trends and your own analytics cover the workflow. Paid tools add convenience and estimates; the phrases themselves come from Pinterest, and Pinterest does not publish exact search counts for any tool to report. At beginner scale, exact wording plus demand shape plus your own results beat any estimated volume."
     },
     {
       "question": "How many keywords do I need to start?",
-      "answer": "Enough for your first month of pins: 20–30 distinct phrases in one niche is plenty. Quality of match beats list size."
+      "answer": "Enough for your first month of pins: 20–30 distinct phrases in one niche is plenty. Quality of match beats list size. One phrase per pin, each with a page that genuinely answers it, will teach you more than 200 untested phrases."
     },
     {
       "question": "Should I target broad or specific phrases?",
-      "answer": "Specific. 'Pinterest impressions low' is matchable by a new account; 'Pinterest tips' is a crowd. Specific phrases also convert better because intent is clearer."
+      "answer": "Specific. 'Pinterest impressions low' is matchable by a new account; 'Pinterest tips' is a crowd. Specific phrases also convert better because intent is clearer — the searcher has a defined problem and your page either solves it or visibly does not."
     },
     {
       "question": "How often should I refresh my keyword list?",
-      "answer": "Monthly, from your analytics: expand phrases that earned clicks, retire flat ones, and re-check seasonal timing in Trends."
+      "answer": "Monthly, from your analytics: expand phrases that earned pin clicks and outbound clicks into neighbouring phrases, retire flat ones after a fair 30-day test, and re-check seasonal timing in Trends. Record the refresh date in the sheet so old decisions stay interpretable."
+    },
+    {
+      "question": "Autocomplete shows nothing for my topic. What now?",
+      "answer": "Broaden the seed by one word, try the alphabet pass, and check guided-search chips from the nearest related search. If Pinterest still suggests nothing and Trends is flat, that is demand evidence: the topic may not be searched on Pinterest in those words. Try the words your audience uses (problems, not product names), or change sub-topic — as we did from gym products to gadgets."
+    },
+    {
+      "question": "Should the keyword be in the image text too?",
+      "answer": "Yes, where it reads naturally. Pinterest reads context from the pin itself — title, description, image and board — and image text helps both matching and the human at thumbnail size. Keep it short, readable, and identical in meaning to the title. Do not cram the whole title onto the image; one clear phrase beats a paragraph."
+    },
+    {
+      "question": "Can I use the same keyword for several pins?",
+      "answer": "Use neighbouring phrases, not the identical phrase with near-identical pins. Same page, different angles: 'pinterest impressions low', 'why are my pins getting no views', 'pinterest impressions dropped' — each with a fresh design and distinct title. Identical pins compete for one match and read as duplicates; distinct phrases cover distinct searches."
     }
   ],
   "key_takeaways": [
     "Autocomplete + guided search + Trends + your analytics = a complete free keyword workflow.",
-    "Record exact phrasing; one phrase per pin, phrase first in the title.",
-    "Specific phrases beat broad ones for new accounts.",
-    "The Result column turns your list into a learning system — review monthly.",
-    "Trends vetoes dead topics before you invest in them."
+    "Record exact phrasing; one phrase per pin, phrase first in the title, board and page saying the same thing.",
+    "Specific phrases beat broad ones for new accounts; Trends vetoes dead topics before you invest in them.",
+    "Pinterest gives wording and demand shape, not search counts — distrust exact volumes, trust your 30-day results.",
+    "The Result column turns your list into a learning system — review monthly, expand winners, retire flat phrases."
   ],
   "sources": [
     {
-      "label": "Pinterest Trends",
+      "label": "Pinterest Trends (tool)",
       "url": "https://trends.pinterest.com/"
     },
     {
-      "label": "Pinterest Help Center",
-      "url": "https://help.pinterest.com/"
+      "label": "Pinterest Help Center — Browse Pinterest Trends",
+      "url": "https://help.pinterest.com/en/business/article/pinterest-trends"
     },
     {
-      "label": "Pinterest Business",
-      "url": "https://business.pinterest.com/"
+      "label": "Pinterest Create — How to increase your discoverability on Pinterest",
+      "url": "https://create.pinterest.com/en-gb/blog/how-to-increase-discoverability-seo-pinterest"
     },
     {
       "label": "Pinterest Help Center — Pin performance and distribution",
       "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+    },
+    {
+      "label": "Pinterest Help Center — Pinterest Analytics",
+      "url": "https://help.pinterest.com/en/business/article/pinterest-analytics"
     }
   ]
 }

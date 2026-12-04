@@ -14,7 +14,24 @@
         },
         {
           "type": "p",
-          "text": "Last updated: November 2026. Pinterest Earning Method is free to read. To keep it that way, some links on this site are affiliate links. If you click one and make a purchase, we may earn a commission from the retailer or program — at no additional cost to you."
+          "text": "Last updated: December 2026. Pinterest Earning Method is free to read. To keep it that way, some links on this site are affiliate links. If you click one and make a purchase, we may earn a commission from the retailer or program — at no additional cost to you. The price you pay, and the retailer's own terms for your order, delivery and returns, are exactly the same as if you had found the product yourself."
+        }
+      ]
+    },
+    {
+      "heading": "What counts as an affiliate link here",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Links from our guides to retailer or program pages — for example Amazon Associates and the AliExpress Affiliate Program (Portals) — where the destination can attribute a sale to us.",
+            "Pins we publish that link to a product page through an affiliate program. Our WEXON account (@wexontech) publishes AliExpress affiliate video pins in a gadget niche, and the affiliate relationship is disclosed in every video.",
+            "Links inside program guides that point to a program's own signup or terms page, where that program operates a referral or affiliate scheme."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Not every outbound link is an affiliate link. Links to official documentation — Pinterest Help Center, program terms, regulator guidance — are references, not endorsements, and earn us nothing. The [Resources page](/resources/) lists those official sources separately. The full rules for disclosing on pins themselves, including wording, are in the [Pinterest affiliate disclosure guide](/guides/pinterest-affiliate-disclosure/)."
         }
       ]
     },
@@ -29,6 +46,27 @@
             "Where a guide discusses a program we participate in, the guidance is the same guidance we would publish anyway: honest, with the rules and downsides included.",
             "Affiliate links are identified in context on the pages where they appear, in line with FTC guidance and equivalent rules in other markets."
           ]
+        }
+      ]
+    },
+    {
+      "heading": "How disclosure appears, and what a commission does not buy",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Disclosure belongs with the recommendation, not buried at the bottom of a site. On this website, affiliate links are identified in context on the pages where they appear, and this page is the standing explanation linked from the site. On Pinterest, our affiliate pins carry the disclosure on the pin itself, in line with Pinterest's paid-partnership rules and the FTC's endorsement guidance: a commission is a material connection, and readers are entitled to know about it before they click, not after."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "A commission does not buy a recommendation, a better review, or silence about a program's drawbacks.",
+            "A commission does not change the steps, rules or warnings in a guide — programs we link to are explained with their limits included.",
+            "A commission does not give any company editorial control, preview rights or approval over what we publish."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Advertising is separate from affiliate links. This site may display advertising through Google AdSense when it is active; ads are served by Google, are labelled as ads by the ad system, and are covered in our [Privacy Policy](/privacy-policy/) — they are not affiliate recommendations and we do not choose individual advertisers."
         }
       ]
     },

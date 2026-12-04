@@ -4,16 +4,16 @@
   "category": "pinterest-growth",
   "title": "Pinterest Board Strategy for Beginners: Boards That Get Found",
   "meta_title": "Pinterest Board Strategy for Beginners",
-  "description": "Pinterest board strategy for beginners: how many boards to start, naming for search, sections vs boards, and the quarterly tidy — from our real account.",
+  "description": "Pinterest board strategy for beginners: how many boards to start, naming for search, sections vs boards, and the quarterly tidy \u2014 from our real account.",
   "excerpt": "Boards are shelves with search labels. Start with a few focused boards named the way people search, save every new pin to its most relevant board first, and tidy quarterly. Here is the setup behind our own account.",
-  "read_mins": 9,
+  "read_mins": 13,
   "sections": [
     {
       "heading": "Quick answer: a few sharp boards, named for searches",
       "blocks": [
         {
           "type": "p",
-          "text": "Board strategy for a beginner is simple: start with three to five public boards, each named with the words people actually type into Pinterest search, each covering one clear topic. Save every new pin to its single most relevant board first. Add a board only when a topic has enough pins to fill it, and use sections — named groups inside a board — for sub-topics instead of spawning near-duplicate boards. That is the whole system. The rest of this guide is the detail: how many is enough, the naming formula, descriptions, sections versus separate boards, covers, private and group boards, what to do with old or off-topic boards, and the quarterly tidy that keeps it all honest. The keyword system behind board names is taught in the [Pinterest SEO guide](/guides/pinterest-seo-guide/); the publishing rhythm that fills the boards is in [pin strategy](/guides/pinterest-pin-strategy/). This page owns the board architecture decisions themselves."
+          "text": "Board strategy for a beginner is simple: start with three to five public boards, each named with the words people actually type into Pinterest search, each covering one clear topic. Save every new pin to its single most relevant board first. Add a board only when a topic has enough pins to fill it, and use sections \u2014 named groups inside a board \u2014 for sub-topics instead of spawning near-duplicate boards. That is the whole system. The rest of this guide is the detail: how many is enough, the naming formula, descriptions, sections versus separate boards, covers, private and group boards, what to do with old or off-topic boards, and the quarterly tidy that keeps it all honest. The keyword system behind board names is taught in the [Pinterest SEO guide](/guides/pinterest-seo-guide/); the publishing rhythm that fills the boards is in [pin strategy](/guides/pinterest-pin-strategy/). This page owns the board architecture decisions themselves."
         }
       ]
     },
@@ -22,7 +22,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "A board is a themed collection of pins on your profile. Pinterest's own description is plain: boards are where you save, collect and organise your pins so people can browse your profile and explore your ideas. For a growing account, a board does three useful things. First, it gives Pinterest context: a pin saved to a board named for a search sits inside a labelled topic, which supports relevance. Second, it gives visitors a browsable shelf: someone who opens one pin can see the rest of that topic in one place. Third, it organises your own thinking: one board per topic forces one clear promise per pin. What a board does not do is rank pins by itself. A perfectly named board full of weak pins still underperforms; boards support the keyword and freshness work, they don't replace it. Judge boards by the same funnel as everything else — impressions, pin clicks, outbound clicks — in [Analytics](/guides/pinterest-analytics-explained/)."
+          "text": "A board is a themed collection of pins on your profile. Pinterest's own description is plain: boards are where you save, collect and organise your pins so people can browse your profile and explore your ideas. For a growing account, a board does three useful things. First, it gives Pinterest context: a pin saved to a board named for a search sits inside a labelled topic, which supports relevance. Second, it gives visitors a browsable shelf: someone who opens one pin can see the rest of that topic in one place. Third, it organises your own thinking: one board per topic forces one clear promise per pin. What a board does not do is rank pins by itself. A perfectly named board full of weak pins still underperforms; boards support the keyword and freshness work, they don't replace it. Judge boards by the same funnel as everything else \u2014 impressions, pin clicks, outbound clicks \u2014 in [Analytics](/guides/pinterest-analytics-explained/)."
         }
       ]
     },
@@ -33,11 +33,11 @@
           "type": "img",
           "src": "/assets/img/board-structure.svg",
           "alt": "Diagram of a beginner board structure: main topic board, biggest sub-topics, sections inside boards, the first-save rule, quarterly audit, and never 30 vague boards.",
-          "caption": "A beginner board structure. Start with 3–5 search-named boards; add only when a topic has its own searches and pins ready."
+          "caption": "A beginner board structure. Start with 3\u20135 search-named boards; add only when a topic has its own searches and pins ready."
         },
         {
           "type": "p",
-          "text": "Start with three to five. That is enough to cover your niche's main topics without splitting your early pins so thin that every board looks empty. A practical starter set for most beginners: one board for your main topic, one or two for its biggest sub-topics, and one for the beginner/how-to angle of the niche if that is a distinct search. Add a new board when two things are true: the topic matches its own searches, and you already have (or are about to publish) several pins for it. A board created 'for later' earns nothing while it sits empty — our own account has an empty 'digital product' board, and the honest lesson is that it contributes zero until pins exist. Pinterest's developer documentation puts the storage cap at 2,000 boards per account; that is a limit, not a target, and no beginner needs anywhere near it. Fewer, fuller boards beat many thin ones, because each board's pins reinforce one topic instead of scattering it."
+          "text": "Start with three to five. That is enough to cover your niche's main topics without splitting your early pins so thin that every board looks empty. A practical starter set for most beginners: one board for your main topic, one or two for its biggest sub-topics, and one for the beginner/how-to angle of the niche if that is a distinct search. Add a new board when two things are true: the topic matches its own searches, and you already have (or are about to publish) several pins for it. A board created 'for later' earns nothing while it sits empty \u2014 our own account has an empty 'digital product' board, and the honest lesson is that it contributes zero until pins exist. Pinterest's developer documentation puts the storage cap at 2,000 boards per account; that is a limit, not a target, and no beginner needs anywhere near it. Fewer, fuller boards beat many thin ones, because each board's pins reinforce one topic instead of scattering it."
         },
         {
           "type": "table",
@@ -49,11 +49,11 @@
           "rows": [
             [
               "Brand new account",
-              "3–5 public boards",
+              "3\u20135 public boards",
               "One clear topic each, named for searches"
             ],
             [
-              "First 30–90 days",
+              "First 30\u201390 days",
               "Add only when a topic earns pins",
               "New board needs its own searches + several pins ready"
             ],
@@ -76,16 +76,15 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Name each board with a search phrase: the words a stranger would type. 'Pinterest SEO Tips', 'Small Kitchen Gadgets', 'Beginner Home Workouts' — specific, plain, searchable. Avoid cute, personal or brand-only names ('My Faves', 'Stuff I Love', your shop name alone): Pinterest cannot match a pin to a search through a name that contains no searchable words. The formula is: [topic people search] + [specific angle if needed]. One board, one phrase family — if two board names could swap pins without anyone noticing, they are one board. Find the phrases with the free methods in the [keyword research guide](/guides/pinterest-keyword-research/) — autocomplete and Trends show the exact wording people use. Renaming is allowed and easy: Pinterest's Edit board screen lets you change the name and description at any time, so an early mistake is fixable in a minute. Our own product board is simply called 'Gadget' — short, but it matches how people search for the products on it, which is why it works."
-        }
-      ]
-    },
-    {
-      "heading": "Board descriptions: one or two honest sentences",
-      "blocks": [
+          "text": "Name each board with a search phrase: the words a stranger would type. 'Pinterest SEO Tips', 'Small Kitchen Gadgets', 'Beginner Home Workouts' \u2014 specific, plain, searchable. Avoid cute, personal or brand-only names ('My Faves', 'Stuff I Love', your shop name alone): Pinterest cannot match a pin to a search through a name that contains no searchable words. The formula is: [topic people search] + [specific angle if needed]. One board, one phrase family \u2014 if two board names could swap pins without anyone noticing, they are one board. Find the phrases with the free methods in the [keyword research guide](/guides/pinterest-keyword-research/) \u2014 autocomplete and Trends show the exact wording people use. Renaming is allowed and easy: Pinterest's Edit board screen lets you change the name and description at any time, so an early mistake is fixable in a minute. Our own product board is simply called 'Gadget' \u2014 short, but it matches how people search for the products on it, which is why it works."
+        },
+        {
+          "type": "h3",
+          "text": "Board descriptions: one or two honest sentences"
+        },
         {
           "type": "p",
-          "text": "Write a short description for every board: one or two natural sentences naming the topic and who it helps, using the same phrase family as the name plus close relatives. Example shape: 'Pinterest SEO tips for beginners: keyword-first pin titles, board names and fresh-pin routines that get pins found in search.' Descriptions support matching for longer, specific searches and tell a profile visitor in seconds whether the board is for them. Keep them readable — a description is not a keyword dump, and stuffing it reads as spam to humans even where it might fool a matcher. Descriptions are edited in the same Edit board screen as the name, so improving one costs nothing. If a board has no description, that is the first fix in your next tidy."
+          "text": "Write a short description for every board: one or two natural sentences naming the topic and who it helps, using the same phrase family as the name plus close relatives. Example shape: 'Pinterest SEO tips for beginners: keyword-first pin titles, board names and fresh-pin routines that get pins found in search.' Descriptions support matching for longer, specific searches and tell a profile visitor in seconds whether the board is for them. Keep them readable \u2014 a description is not a keyword dump, and stuffing it reads as spam to humans even where it might fool a matcher. Descriptions are edited in the same Edit board screen as the name, so improving one costs nothing. If a board has no description, that is the first fix in your next tidy."
         }
       ]
     },
@@ -94,7 +93,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Save every new pin to its single most relevant board first. That first save is the strongest topical signal you control: it tells Pinterest which topic the pin belongs to before any engagement data exists. A pin about Pinterest SEO belongs on your SEO board, not on a general 'marketing' board and not on whichever board you saved to last. Practical consequences: decide the home board while writing the pin's title (one phrase per pin, per the [SEO guide](/guides/pinterest-seo-guide/)); if no board fits, that is evidence either for a new board (topic has its own searches) or against the pin (off-topic for your account). Saving the same pin to additional boards later is possible, but the first save should always be the best match — and identical re-saves are not a growth strategy, because fresh pins are what earn distribution (see [pin strategy](/guides/pinterest-pin-strategy/))."
+          "text": "Save every new pin to its single most relevant board first. Treat that first save as your clearest topical signal: Pinterest does not publish how much weight it gives any single signal, but the first board is the one piece of context you fully control before any engagement data exists, and it tells Pinterest which topic the pin belongs to. A pin about Pinterest SEO belongs on your SEO board, not on a general 'marketing' board and not on whichever board you saved to last. Practical consequences: decide the home board while writing the pin's title (one phrase per pin, per the [SEO guide](/guides/pinterest-seo-guide/)); if no board fits, that is evidence either for a new board (topic has its own searches) or against the pin (off-topic for your account). Saving the same pin to additional boards later is possible, but the first save should always be the best match \u2014 and identical re-saves are not a growth strategy, because fresh pins are what earn distribution (see [pin strategy](/guides/pinterest-pin-strategy/))."
         }
       ]
     },
@@ -103,7 +102,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Sections are named groups inside one board — sub-shelves on the same shelf. Pinterest's own example: a 'Birthday party' board with 'Decorations' and 'Party games' sections. Use a section when the sub-topic clearly belongs to the board's topic and helps visitors browse, but does not yet have its own distinct searches or enough pins to stand alone. Use a separate board when the sub-topic matches different searches than the parent topic, or when you are publishing to it regularly and it would swamp the parent board. A simple test: if you would write a different board name and description for it — different search phrase, different promise — it wants its own board; if the name would just be the parent topic plus a detail, it is a section. Sections can be merged back together later, and boards can be merged too, so this decision is reversible; start with sections and promote the winners."
+          "text": "Sections are named groups inside one board \u2014 sub-shelves on the same shelf. Pinterest's own example: a 'Birthday party' board with 'Decorations' and 'Party games' sections. Use a section when the sub-topic clearly belongs to the board's topic and helps visitors browse, but does not yet have its own distinct searches or enough pins to stand alone. Use a separate board when the sub-topic matches different searches than the parent topic, or when you are publishing to it regularly and it would swamp the parent board. A simple test: if you would write a different board name and description for it \u2014 different search phrase, different promise \u2014 it wants its own board; if the name would just be the parent topic plus a detail, it is a section. Sections can be merged back together later, and boards can be merged too, so this decision is reversible; start with sections and promote the winners."
         },
         {
           "type": "table",
@@ -142,7 +141,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Pinterest lets you edit how a board looks on your profile: the board cover is the largest image shown when someone views the board from your profile, and a header image sits at the top of the board itself (you need at least one pin saved to the board before you can add a header image). For a beginner, this is polish, not strategy — but cheap polish. Choose a cover pin that represents the board's topic clearly and reads well small; a visitor scanning your profile decides in seconds which shelf to open. Do not spend an afternoon on covers before your boards have pins worth covering: names, descriptions and the first-save habit matter more. Revisit covers in the quarterly tidy, once each board has a proven pin to feature."
+          "text": "Pinterest lets you edit how a board looks on your profile: the board cover is the largest image shown when someone views the board from your profile, and a header image sits at the top of the board itself (you need at least one pin saved to the board before you can add a header image). For a beginner, this is polish, not strategy \u2014 but cheap polish. Choose a cover pin that represents the board's topic clearly and reads well small; a visitor scanning your profile decides in seconds which shelf to open. Do not spend an afternoon on covers before your boards have pins worth covering: names, descriptions and the first-save habit matter more. Revisit covers in the quarterly tidy, once each board has a proven pin to feature."
         }
       ]
     },
@@ -151,7 +150,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Pinterest boards come in three flavours, per its Help pages. Public boards are visible on your profile and in search — your growth boards should be public. Private boards (Pinterest also calls them secret boards) are visible only to you and anyone you invite; the toggle is set when you create the board or later in Edit board, and it is reversible. Private boards are for planning — drafts, personal collections, ideas not ready to publish — and pins saved there are not doing public distribution work, so never park your growth content on one by accident. Group boards are boards with collaborators: you invite people to one of your boards, and as owner you manage the settings and what collaborators can do (add, move and delete pins and sections, comment and react, depending on the access you grant). Group boards can be public or private. For beginners they are optional: they can add reach when a board is active and on-topic, but rules and features change, so check Pinterest's current group-board Help page before joining or starting one, and judge any group board by whether its pins actually earn outbound clicks — not by its member count. Our account currently grows on its own public boards; that is a legitimate starting point."
+          "text": "Pinterest boards come in three flavours, per its Help pages. Public boards are visible on your profile and in search \u2014 your growth boards should be public. Private boards (Pinterest also calls them secret boards) are visible only to you and anyone you invite; the toggle is set when you create the board or later in Edit board, and it is reversible. Private boards are for planning \u2014 drafts, personal collections, ideas not ready to publish \u2014 and pins saved there are not doing public distribution work, so never park your growth content on one by accident. Group boards are boards with collaborators: you invite people to one of your boards, and as owner you manage the settings and what collaborators can do (add, move and delete pins and sections, comment and react, depending on the access you grant). Group boards can be public or private. For beginners they are optional: they can add reach when a board is active and on-topic, but rules and features change, so check Pinterest's current group-board Help page before joining or starting one, and judge any group board by whether its pins actually earn outbound clicks \u2014 not by its member count. Our account currently grows on its own public boards; that is a legitimate starting point."
         }
       ]
     },
@@ -160,7 +159,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Every growing account accumulates boards that no longer fit. Pinterest gives you four tools, and they do very different things — pick by what should happen to the pins. Rename when the board's topic is right but the name doesn't read like a search (Edit board, one minute). Archive when the board is off-topic now but you might want the pins later: archived boards disappear from your public profile, you cannot save new pins to them, and you can unarchive at any time. Merge when two boards cover the same topic: merging moves every pin into the board you keep and deletes the other — note that the merged board's followers do not transfer, and undoing a merge means moving pins back one by one. Delete only when you want the board and its pins gone: deleting a board deletes all the pins on it too, with a seven-day window to restore from Recently deleted (desktop or Android; business accounts restore on desktop). The safe order for a beginner: rename first, archive second, merge duplicates, delete last — and never delete a board whose pins you have not checked, because pins that look dead sometimes earn their first clicks weeks later."
+          "text": "Every growing account accumulates boards that no longer fit. Pinterest gives you four tools, and they do very different things \u2014 pick by what should happen to the pins. Rename when the board's topic is right but the name doesn't read like a search (Edit board, one minute). Archive when the board is off-topic now but you might want the pins later: archived boards disappear from your public profile, you cannot save new pins to them, and you can unarchive at any time. Merge when two boards cover the same topic: merging moves every pin into the board you keep and deletes the other \u2014 note that the merged board's followers do not transfer, and undoing a merge means moving pins back one by one. Delete only when you want the board and its pins gone: deleting a board deletes all the pins on it too, with a seven-day window to restore from Recently deleted (desktop or Android; business accounts restore on desktop). The safe order for a beginner: rename first, archive second, merge duplicates, delete last \u2014 and never delete a board whose pins you have not checked, because pins that look dead sometimes earn their first clicks weeks later."
         }
       ]
     },
@@ -172,16 +171,16 @@
           "items": [
             "List every public board. For each: does the name read like a search? If not, rename it now.",
             "Check every board has a one-or-two-sentence description with the topic's phrase family. Fill the gaps.",
-            "Look for near-duplicates — two boards whose pins could swap. Merge them into the stronger name.",
+            "Look for near-duplicates \u2014 two boards whose pins could swap. Merge them into the stronger name.",
             "Archive boards that are off-topic for your current niche but hold pins you may reuse. Delete only boards whose pins you have inspected and truly don't want.",
             "Promote winning sections: any section with its own searches and a steady pin supply becomes its own board; merge sections that stayed empty.",
             "Refresh covers: feature each board's clearest, best-performing pin.",
-            "Record the board list with the date, so next quarter's audit compares like with like — the same monthly discipline as the [analytics review](/guides/pinterest-analytics-explained/)."
+            "Record the board list with the date, so next quarter's audit compares like with like \u2014 the same monthly discipline as the [analytics review](/guides/pinterest-analytics-explained/)."
           ]
         },
         {
           "type": "p",
-          "text": "Fifteen minutes a quarter is enough. Boards drift quietly — a renamed topic here, an abandoned board there — and the audit is what stops drift becoming clutter. The full pre-publish version of these checks sits inside the [Pinterest SEO checklist](/guides/pinterest-seo-checklist/)."
+          "text": "Fifteen minutes a quarter is enough. Boards drift quietly \u2014 a renamed topic here, an abandoned board there \u2014 and the audit is what stops drift becoming clutter. The full pre-publish version of these checks sits inside the [Pinterest SEO checklist](/guides/pinterest-seo-checklist/)."
         }
       ]
     },
@@ -189,8 +188,33 @@
       "heading": "Our boards, honestly",
       "blocks": [
         {
+          "type": "table",
+          "headers": [
+            "Board on @wexontech",
+            "What it holds",
+            "The lesson in it"
+          ],
+          "rows": [
+            [
+              "Tool and website",
+              "The pins that point to this website",
+              "One board, one destination family, named for the topic people search"
+            ],
+            [
+              "Gadget",
+              "Product pins in a gadget niche",
+              "One plain word, because that is the search"
+            ],
+            [
+              "digital product",
+              "Nothing \u2014 the board is empty",
+              "An empty board earns nothing; creating the shelf before having anything to put on it is the most common beginner board mistake"
+            ]
+          ]
+        },
+        {
           "type": "p",
-          "text": "Our @wexontech account runs a small set of boards, and the structure is the lesson. 'Tool and website' holds the pins that point to this website — one board, one destination family, named for the topic people search. 'Gadget' holds product pins in a gadget niche; the name is one plain word because that is the search. 'digital product' exists and is empty — it earns nothing, and we say so because an empty board is the most common beginner board mistake: creating the shelf before having anything to put on it. Account-wide, those boards together produced 10,637 impressions in the 30 days from 30 October to 29 November 2026 (whole account, all boards — the dated record is on [Our Pinterest Results](/guides/our-pinterest-results/)). We do not publish a board-by-board split, so we won't invent one here; the honest claim is narrower: a few focused, search-named boards were enough to grow from near zero, and no board magic was involved — keywords, fresh pins and time did the work, with boards keeping the topics clean."
+          "text": "Account-wide, those boards together produced 10,637 impressions in the 30 days from 30 October to 29 November 2026 (whole account, all boards \u2014 the dated record is on [Our Pinterest Results](/guides/our-pinterest-results/)). We do not publish a board-by-board split, so we won't invent one here; the honest claim is narrower: a few focused, search-named boards were enough to grow from near zero, and no board magic was involved \u2014 keywords, fresh pins and time did the work, with boards keeping the topics clean."
         }
       ]
     }
@@ -198,7 +222,7 @@
   "faqs": [
     {
       "question": "How many boards should a beginner have on Pinterest?",
-      "answer": "Three to five focused public boards is the right start — one clear topic each. Add a board only when a topic has its own searches and several pins ready. Pinterest's storage cap is 2,000 boards per account, but that is a limit, not a goal."
+      "answer": "Three to five focused public boards is the right start \u2014 one clear topic each. Add a board only when a topic has its own searches and several pins ready. Pinterest's storage cap is 2,000 boards per account, but that is a limit, not a goal."
     },
     {
       "question": "Can I rename a Pinterest board later?",
@@ -206,7 +230,7 @@
     },
     {
       "question": "Should I delete old boards that get no traffic?",
-      "answer": "Usually not first. Rename if the topic fits, archive if it is off-topic but the pins might be reused, merge near-duplicates. Delete only when you want the pins gone too — deleting a board deletes its pins, with seven days to restore."
+      "answer": "Usually not first. Rename if the topic fits, archive if it is off-topic but the pins might be reused, merge near-duplicates. Delete only when you want the pins gone too \u2014 deleting a board deletes its pins, with seven days to restore."
     },
     {
       "question": "Do group boards help beginners grow?",
@@ -214,14 +238,18 @@
     },
     {
       "question": "Do board names affect Pinterest search?",
-      "answer": "Board names and descriptions are part of the text Pinterest can match against searches, so naming boards for searches supports relevance — it is not a guarantee of ranking. Titles, freshness and engagement still decide most of the outcome."
+      "answer": "Board names and descriptions are part of the text Pinterest can match against searches, so naming boards for searches supports relevance \u2014 it is not a guarantee of ranking. Titles, freshness and engagement still decide most of the outcome."
+    },
+    {
+      "question": "Do archived boards count toward the 2,000-board limit?",
+      "answer": "Yes. Pinterest's developer documentation caps an account at 2,000 boards of any type \u2014 public, private and secret, including group boards you didn't create \u2014 and Pinterest's limits help page states that archiving boards does not reduce the number of boards in your account; only deleting frees a slot. No beginner is anywhere near the cap, but it is one more reason to delete truly dead boards in the quarterly audit instead of archiving everything forever."
     }
   ],
   "key_takeaways": [
-    "Start with 3–5 public boards, one clear topic each, named with search phrases.",
-    "Save every new pin to its most relevant board first — that first save is your strongest topical signal.",
+    "Start with 3\u20135 public boards, one clear topic each, named with search phrases.",
+    "Save every new pin to its most relevant board first \u2014 that first save is your strongest topical signal.",
     "Sections for sub-topics; separate boards only when a topic has its own searches and pins.",
-    "Old boards: rename, archive, merge — delete last, because deleting a board deletes its pins (7-day restore).",
+    "Old boards: rename, archive, merge \u2014 delete last, because deleting a board deletes its pins (7-day restore).",
     "Audit boards quarterly for 15 minutes: names, descriptions, duplicates, covers."
   ],
   "sources": [
@@ -252,6 +280,10 @@
     {
       "label": "Pinterest Business",
       "url": "https://business.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Developers: Create boards and Pins (volume limits: up to 2,000 boards)",
+      "url": "https://developer.pinterest.com/docs/work-with-organic-content-and-users/create-boards-and-pins/"
     }
   ]
 }

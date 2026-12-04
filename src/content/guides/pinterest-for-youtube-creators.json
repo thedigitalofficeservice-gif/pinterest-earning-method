@@ -5,20 +5,25 @@
   "title": "Pinterest for YouTube Creators: Cross-Traffic With Real Numbers",
   "meta_title": "How to Promote YouTube Videos on Pinterest (Real Data)",
   "description": "How to promote YouTube videos on Pinterest: pinning videos, cross-posting Shorts, and our cross-platform numbers — including the day a Short got us indexed.",
-  "excerpt": "We run the same videos on Pinterest and YouTube Shorts. Here is what cross-traffic actually looks like at beginner scale — small numbers, one surprising Google result, and the workflow that produced both.",
-  "read_mins": 8,
+  "excerpt": "We run the same videos on Pinterest and YouTube Shorts. Here is what cross-traffic actually looks like at beginner scale — small numbers, one surprising Google result, the link rules that shape the workflow, and the titles that differ by platform.",
+  "read_mins": 10,
   "sections": [
     {
       "heading": "Quick answer: pin searchable videos, expect slow compounding",
       "blocks": [
         {
           "type": "p",
-          "text": "Pinterest can send viewers to YouTube videos and YouTube can send readers to your website — but at beginner scale both flows are a trickle, not a flood. We publish the same 30-second videos as Pinterest video pins and YouTube Shorts. In our first days, Shorts earned single-digit views (Day 1: 8, 4 and 5 views across three Shorts) while the same videos' pins earned comparable impressions — and then something unexpected happened: on 27 November 2026, Google crawled and indexed this site's [SEO guide](/guides/pinterest-seo-guide/) after following a link from one of our Shorts. Cross-traffic at this scale is less about volume and more about discovery paths."
+          "text": "Pinterest can send viewers to YouTube videos and YouTube can send readers to your website — but at beginner scale both flows are a trickle, not a flood. We publish the same short vertical videos as Pinterest video pins and YouTube Shorts. In our first days, Shorts earned single-digit views (Day 1: 8, 4 and 5 views across three Shorts) while the same videos' pins earned comparable impressions — and then something unexpected happened: on 27 November 2026, Google crawled and indexed this site's [SEO guide](/guides/pinterest-seo-guide/) after following a link from one of our Shorts. Cross-traffic at this scale is less about volume and more about discovery paths: each platform gives search engines and new audiences another route to find you."
+        },
+        {
+          "type": "callout",
+          "title": "The link rule that shapes everything below",
+          "text": "URLs in YouTube Shorts descriptions and Shorts comments are non-clickable — YouTube states this is to reduce spam and scams. Clickable external links in long-form descriptions and comments require advanced features access on the channel (phone verification alone gives intermediate features; advanced needs channel history or ID/video verification where offered). Plan Shorts as discovery and retention tests, not as direct link drivers. Pinterest pins, by contrast, carry a destination link on every pin — which is why the pin, not the Short, is our traffic link."
         }
       ]
     },
     {
-      "heading": "Our real cross-platform numbers",
+      "heading": "Our real cross-platform numbers (small sample, labelled)",
       "blocks": [
         {
           "type": "table",
@@ -69,7 +74,61 @@
         },
         {
           "type": "p",
-          "text": "Small numbers, labelled as such. YouTube's own audience data for the channel showed 57.1% of Shorts viewers stayed to watch vs 42.9% swiping away — below the level that typically earns wider distribution, which is why the Shorts stayed in single digits. The lesson matches Pinterest's: the first seconds decide. Our hooks got stronger from ad #33 onward for exactly this reason."
+          "text": "Small numbers, labelled as such — six videos over two days cannot prove a platform strategy. YouTube's own audience data for the channel showed 57.1% of Shorts viewers stayed to watch vs 42.9% swiping away. Read that as a hook diagnostic, not a grade: a large share of viewers decided within the first seconds, which is why the Shorts stayed in single digits and why our hooks got stronger from ad #33 onward. The lesson matches Pinterest's exactly: the first seconds decide whether distribution widens. Pinterest's distribution guidance makes the same point from the other side — as people search, save and engage, Pinterest uses that engagement to decide what to show next. Weak early engagement, weak widening, on both platforms."
+        },
+        {
+          "type": "p",
+          "text": "What the table cannot show is outbound behaviour: neither a Short view nor a pin impression is a website visit. On Pinterest, the visit is the outbound click (our claimed-site rate to 25 Nov 2026 was 0.41% of impressions — see [our results](/guides/our-pinterest-results/)). On YouTube, a Short cannot link out clickably at all. Anyone reporting 'cross-traffic' in views alone is reporting attention, not traffic. This guide reports both, separately."
+        }
+      ]
+    },
+    {
+      "heading": "One video, two titles: a worked example",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/g1-youtube-two-titles.svg",
+          "alt": "Diagram of one video with two titles: a keyword-first Pinterest title linking to the exact guide page, and a short curious YouTube Short title judged on stayed-to-watch rate.",
+          "caption": "The same file, titled for two different searches. Copying one title to the other platform wastes both."
+        },
+        {
+          "type": "p",
+          "text": "Worked example — one 30-second video teaching why pins get no views. On Pinterest it becomes a video pin titled with the search phrase first ('Pinterest Impressions Low? Causes & Fixes'), described with the steps the video teaches, saved to a board named for that search, and linked to the exact [zero-views guide](/guides/why-pins-get-no-views/). It is judged on outbound clicks over 30 days. On YouTube the same file becomes a Short with a short, curiosity-based title ('Your Pin Has 5 Views?'), on-screen text carrying the hook for muted viewers, and no reliance on a description link — because Shorts description links do not click. It is judged on stayed-to-watch and average view duration. Same teaching, two jobs: Pinterest's job is searchable discovery that ends in a click; YouTube's job is fast feedback on whether the hook holds."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Decision",
+            "Pinterest video pin",
+            "YouTube Short"
+          ],
+          "rows": [
+            [
+              "Title",
+              "Search phrase first, then benefit",
+              "Short, specific, curiosity-based"
+            ],
+            [
+              "Link",
+              "Destination link to the exact guide page",
+              "No clickable link in description/comments; use channel profile links and related-video routing where available"
+            ],
+            [
+              "Success metric",
+              "Outbound clicks (and saves) over 30 days",
+              "Stayed-to-watch rate and view duration in days"
+            ],
+            [
+              "Lifespan",
+              "Months: pins resurface in search and seasonally",
+              "Days to weeks: feed testing is fast, tail is thin at small scale"
+            ],
+            [
+              "What to steal from the other",
+              "Topics that held retention on YouTube",
+              "Phrases that earned outbound clicks on Pinterest"
+            ]
+          ]
         }
       ]
     },
@@ -80,17 +139,21 @@
           "type": "img",
           "src": "/assets/img/crosspost-steps.svg",
           "alt": "Flow diagram of cross-posting: make one honest video, publish as a Pinterest video pin with a keyword-first title, publish as a Short with a shorter title, compare outbound clicks monthly.",
-          "caption": "One video, two platforms, two different titles. We judge both on outbound clicks, not views."
+          "caption": "One video, two platforms, two different titles. We judge both on outbound behaviour and retention — not views alone."
         },
         {
           "type": "ol",
           "items": [
-            "Make one vertical video (9:16) that stands alone: hook in 3 seconds, value by 10, one idea, on-screen text for muted viewing.",
-            "Publish as a Pinterest video pin with a keyword-first title and a link to the exact guide page it teaches.",
-            "Publish the same file as a YouTube Short with the guide link in the description (note: clickable description links and comment pinning may require YouTube's phone verification — a one-off step on your own device).",
-            "Pin your best-performing Shorts' topics back on Pinterest with fresh designs — let each platform's data choose the next topic.",
-            "Track both dashboards monthly. Judge topics on combined outbound behaviour, not one platform's vanity metric."
+            "Make one vertical video (9:16) that stands alone: hook in 3 seconds, value by 10, one idea, on-screen text for muted viewing. Pinterest recommends vertical formats for its mobile audience (2:3 for images; vertical video for pins), and Shorts are vertical by definition — one master file serves both if you keep text inside safe areas.",
+            "Publish as a Pinterest video pin with a keyword-first title (from [keyword research](/guides/pinterest-keyword-research/), not from the YouTube title) and a link to the exact guide page it teaches. Save it first to the single most relevant board.",
+            "Publish the same file as a YouTube Short with its own short title. Put the guide address in the description as plain text for anyone who types it, but do not count on it: Shorts links are non-clickable. Add your site to your channel profile links instead, and — once advanced features are enabled — route Shorts viewers via related-video links to long-form videos whose descriptions can carry clickable links.",
+            "Pin your best-performing Shorts' topics back on Pinterest with fresh designs — let each platform's data choose the next topic. A topic that held viewers on YouTube deserves a searchable pin; a phrase that earned outbound clicks on Pinterest deserves a Short.",
+            "Track both dashboards monthly, at the same pin/video age. Judge topics on combined behaviour — Pinterest outbound clicks plus YouTube retention — not on one platform's vanity metric."
           ]
+        },
+        {
+          "type": "p",
+          "text": "Verification, precisely: YouTube phone verification (a code sent by text or voice call) unlocks intermediate features such as longer uploads and custom thumbnails. Clickable external links need advanced features, which require phone verification plus sufficient channel history, or ID/video verification where offered. Check your status in YouTube Studio under Settings → Channel → Feature eligibility. Until advanced features are on, long-form description links also stay plain text — so sequence your effort: publish and learn first, verify when the channel is ready, and never promise a viewer a clickable link you have not tested yourself."
         }
       ]
     },
@@ -100,10 +163,14 @@
         {
           "type": "ul",
           "items": [
-            "Pinterest: search-driven discovery with a long tail — pins keep matching searches for months.",
-            "YouTube Shorts: fast feedback on hooks and topics — retention data arrives in days.",
-            "Your website: the destination both feed, where guides, ads and products live. Ours earned its first Google-indexed guide via a Short's link — proof that off-site links create discovery everywhere."
+            "Pinterest: search-driven discovery with a long tail — pins keep matching searches for months and can resurface seasonally. Pinterest states there is no set engagement window; engagement can arrive hours, days, months or years after publishing.",
+            "YouTube Shorts: fast feedback on hooks and topics — retention data arrives in days, telling you whether the first 3 seconds work before you invest in a full pin set.",
+            "Your website: the destination both feed, where guides, ads and products live. Ours earned its first Google-indexed guide via a Short's link — proof that off-site links create discovery everywhere, even when the link itself is not clickable in the Shorts player."
           ]
+        },
+        {
+          "type": "p",
+          "text": "That division of labour prevents the most common cross-posting error: expecting the Short to do the pin's job (send clicks) or the pin to do the Short's job (test hooks fast). Each platform is measured on its own job, and topics graduate between them based on evidence."
         }
       ]
     },
@@ -113,15 +180,16 @@
         {
           "type": "ul",
           "items": [
-            "Pinning every video identically: each pin needs its own keyword title for Pinterest search, not the YouTube title copied over.",
-            "Announcing instead of teaching: 'new video out' pins earn nothing; pins that teach the video's point earn clicks.",
-            "Expecting either platform to rescue the other at zero scale. Both need the same 90 days of consistent, searchable content.",
-            "Ignoring retention: if viewers swipe in 2 seconds on Shorts, the same hook fails on Pinterest. Fix the first 3 seconds once, benefit twice."
+            "Pinning every video identically: each pin needs its own keyword title for Pinterest search, not the YouTube title copied over. Two searches, two titles — see the worked example above.",
+            "Announcing instead of teaching: 'new video out' pins earn nothing; pins that teach the video's point earn clicks. The pin must be useful even to someone who never watches.",
+            "Expecting either platform to rescue the other at zero scale. Both need the same sustained run of consistent, searchable content; our Day 1–2 numbers are what zero scale honestly looks like.",
+            "Ignoring retention: if viewers swipe in 2 seconds on Shorts, the same hook fails on Pinterest. Fix the first 3 seconds once, benefit twice.",
+            "Counting on Shorts description links. They are non-clickable by YouTube's stated policy. Build the path Short → channel profile or related long-form video → clickable link, and test it as a viewer."
           ]
         },
         {
           "type": "p",
-          "text": "Two companion reads before you pin your next video: [video pins vs image pins](/guides/video-pins-vs-image-pins/) compares the formats on our own account data, and [Pinterest analytics explained](/guides/pinterest-analytics-explained/) defines the metrics — impressions, pin clicks and outbound clicks — that tell you whether a pin is actually sending viewers to your channel."
+          "text": "Two companion reads before you pin your next video: [video pins vs image pins](/guides/video-pins-vs-image-pins/) compares the formats on our own account data, and [Pinterest analytics explained](/guides/pinterest-analytics-explained/) defines the metrics — impressions, pin clicks and outbound clicks — that tell you whether a pin is actually sending viewers anywhere. For the publishing rhythm that keeps both platforms fed, see [pin strategy](/guides/pinterest-pin-strategy/)."
         }
       ]
     }
@@ -129,44 +197,60 @@
   "faqs": [
     {
       "question": "Does pinning YouTube videos on Pinterest actually send views?",
-      "answer": "At beginner scale, a trickle — our Shorts earned single-digit views in their first days. The compounding value is discovery paths: one Short's link led Google to index our SEO guide."
+      "answer": "At beginner scale, a trickle — our Shorts earned single-digit views in their first days, and pins earned comparable impressions. The compounding value is discovery paths: one Short's link led Google to index our SEO guide. Measure success in Pinterest outbound clicks and YouTube retention, not in views alone."
     },
     {
       "question": "Should I post the same video to both platforms?",
-      "answer": "Yes — one vertical file, two keyworded titles (each platform's search differs), each linking to the same guide page. That's our daily routine."
+      "answer": "Yes — one vertical file, two titles (each platform's search and feed differ), one destination page. The Pinterest pin carries the clickable destination link; the Short carries the hook test. Never copy the YouTube title onto the pin or vice versa."
     },
     {
       "question": "Why aren't my Shorts getting pushed?",
-      "answer": "Retention: our channel showed 57.1% stayed vs 42.9% swiped — below typical push thresholds. Strengthen the first 3 seconds; the same fix improves Pinterest video pins."
+      "answer": "Usually retention: our channel showed 57.1% stayed vs 42.9% swiped away, and a large share of viewers decided in the first seconds. Strengthen the first 3 seconds — specific promise, on-screen text, no slow branding intro. The same fix improves Pinterest video pins."
     },
     {
       "question": "Do I need phone verification on YouTube?",
-      "answer": "For clickable external links in descriptions and some features, yes — a one-off verification on your own device. Until then, links are plain text; the workflow still functions."
+      "answer": "Phone verification unlocks intermediate features (longer uploads, custom thumbnails, live streaming). Clickable external links need advanced features: phone verification plus channel history, or ID/video verification where offered. And URLs in Shorts descriptions/comments are non-clickable regardless — use channel profile links and related-video routing instead."
+    },
+    {
+      "question": "Can a Short send viewers to my website?",
+      "answer": "Not by a clickable description link — YouTube makes Shorts description and comment URLs non-clickable to reduce spam and scams. The working paths are: channel profile links, a related-video link to a long-form video whose description holds clickable links (advanced features required), and plain-text addresses for viewers who type them. Test every path as a viewer before relying on it."
+    },
+    {
+      "question": "Which platform should I start with?",
+      "answer": "Start where your content is searchable. If you teach searchable topics, publish the Pinterest pin first (it can earn outbound clicks for months) and use the Short as a fast hook test. If you have no website yet, Shorts still teach you retention — but build the destination page early, because neither platform's attention is worth much without somewhere useful to send it. See [make money without a blog](/guides/make-money-on-pinterest-without-a-blog/) for the no-site trade-offs."
+    },
+    {
+      "question": "How long before cross-traffic means anything?",
+      "answer": "Judge pins at 30 days and topics over months. Pinterest distribution has no set engagement window, so a quiet first week is normal; YouTube retention, by contrast, is readable in days. Use YouTube for fast hook decisions and Pinterest for slow traffic decisions — and compare each video only against others of the same age."
     }
   ],
   "key_takeaways": [
     "Cross-traffic at beginner scale is a trickle — its real value is discovery paths.",
-    "Our Day 1–2 Shorts: 3–8 views each; retention 57.1% stayed — hooks decide everything.",
-    "One vertical video, two keyworded titles, one destination page.",
-    "A Short's link got our SEO guide indexed by Google (27 Nov 2026).",
-    "Let each platform's data choose the next topic; fix the first 3 seconds once, benefit twice."
+    "Our Day 1–2 Shorts: 3–8 views each; 57.1% stayed to watch — hooks decide everything.",
+    "Shorts description links are non-clickable; clickable links need advanced features. The Pinterest pin carries the traffic link.",
+    "One vertical video, two titles, one destination page. Judge Pinterest on outbound clicks, YouTube on retention.",
+    "A Short's link got our SEO guide indexed by Google (27 Nov 2026) — off-site links create discovery everywhere."
   ],
   "sources": [
     {
-      "label": "Pinterest Business",
-      "url": "https://business.pinterest.com/"
+      "label": "YouTube Help — Sharing links with your audiences (clickable vs non-clickable)",
+      "url": "https://support.google.com/youtube/answer/13748639?hl=en-EN"
     },
     {
-      "label": "YouTube Help",
-      "url": "https://support.google.com/youtube/"
-    },
-    {
-      "label": "Pinterest Help Center",
-      "url": "https://help.pinterest.com/"
+      "label": "YouTube Help — Verify your YouTube account (phone verification)",
+      "url": "https://support.google.com/youtube/answer/171664"
     },
     {
       "label": "Pinterest Help Center — Pin performance and distribution",
       "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+    },
+    {
+      "label": "Pinterest Create — How to create Pin and board content (formats)",
+      "url": "https://create.pinterest.com/en-ph/product-features/how-to-create-pins/"
+    },
+    {
+      "label": "Pinterest Help Center — Pinterest Analytics",
+      "url": "https://help.pinterest.com/en/business/article/pinterest-analytics"
     }
   ]
 }

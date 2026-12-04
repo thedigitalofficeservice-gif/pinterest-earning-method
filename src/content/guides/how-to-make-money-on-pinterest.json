@@ -29,6 +29,10 @@
         {
           "type": "p",
           "text": "Recommend products with affiliate links; earn a commission when someone buys through your link. Pinterest allows affiliate links, but each program sets its own rules — Amazon Associates, AliExpress Portals and networks like Awin all differ on Pinterest traffic, disclosure and cookie windows. Start with the [affiliate marketing guide](/guides/pinterest-affiliate-marketing-guide/), then the program-specific guides for [Amazon](/guides/amazon-associates-pinterest/) and [AliExpress](/guides/aliexpress-affiliate-pinterest/). Requirements: a niche with buyer intent, program approval, disclosure on every pin, and enough outbound clicks for commissions to exist at all."
+        },
+        {
+          "type": "p",
+          "text": "Disclosure is not optional decoration. Pinterest's affiliate guidelines require transparency about the commercial nature of your content and your links, original content that adds unique value, and affiliate links used in moderation — not created repetitively or in large volumes. In the US, the FTC's Endorsement Guides require affiliate relationships to be disclosed clearly and conspicuously, close to the recommendation. Our standing practice is a plain disclosure line on every pin and in the linked article; the [disclosure guide](/guides/pinterest-affiliate-disclosure/) shows the wording and placement we use."
         }
       ]
     },
@@ -56,6 +60,10 @@
         {
           "type": "p",
           "text": "Businesses pay for done-for-you Pinterest: keyword research, pin design, scheduling, reporting. Requirements: demonstrable skill — which is why growing your own account first is the portfolio — and the ability to find clients. This route needs the least traffic of all (one client can be worth more than a thousand clicks), but it sells your time, not passive income. Be honest with yourself about which of those you want."
+        },
+        {
+          "type": "p",
+          "text": "What a beginner can realistically sell first is narrow and concrete: a keyword list for one niche, a batch of pin designs from a template system, or a monthly analytics summary that says what to pin more of. Price the deliverable, not your hours, and never promise traffic or income numbers — you cannot control Pinterest's distribution, and promising outcomes you do not control is how service sellers become the hype this site warns against. Your own account is the portfolio: our public results (142 → 2,183 impressions in a month on pins to this website) are small, but they are documented, dated and reproducible — which is more proof than an undated screenshot."
         }
       ]
     },
@@ -65,12 +73,22 @@
         {
           "type": "p",
           "text": "Pins can send viewers to YouTube videos or buyers to a shop. We cross-post our video pins as YouTube Shorts and pin our content back — our [YouTube creators guide](/guides/pinterest-for-youtube-creators/) shares the real numbers, including the day Google followed a Short's link and indexed this site's SEO guide. Requirements: content on the destination platform worth the click, and pins matched to searches, not just announcements."
+        },
+        {
+          "type": "p",
+          "text": "The discipline is the same as every other route: the pin must match a search, not just announce an upload. 'New video is live' is not a search phrase; the topic of the video, phrased the way a viewer would search for it, is. Cross-traffic also runs both ways — a video description can link to the guide, and the guide's pins can link back — but each destination must deliver what the pin promised, or the outbound click you earned becomes a bounce you deserved."
         }
       ]
     },
     {
       "heading": "How to choose your route",
       "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/g3-route-picker.svg",
+          "alt": "Decision diagram: starting from outbound clicks, choose ads plus affiliate links if you have a website, your own product if you have one, services if you have a skill, or affiliate marketing if you have nothing yet.",
+          "caption": "The choice is about what you already have, not which route sounds richest. Every branch starts at the same place: traffic."
+        },
         {
           "type": "table",
           "headers": [
@@ -109,6 +127,10 @@
         {
           "type": "p",
           "text": "Pick ONE route, give it a consistent 90 days, and judge it on outbound clicks and your program dashboard — not on day-one income. Add a second route only when the first runs steadily. And if you have no blog and don't want one, the [no-blog routes guide](/guides/make-money-on-pinterest-without-a-blog/) covers the destinations that work without a website — including the Amazon exception that catches beginners out."
+        },
+        {
+          "type": "p",
+          "text": "A note on setup that applies to every route: use a Pinterest business account. Pinterest's creator help states that a business account is what gives access to tools such as Pinterest Analytics — and without Analytics you cannot judge any route, because you cannot see impressions, pin clicks or outbound clicks per pin. Setup is free and takes minutes; the [business account setup guide](/guides/pinterest-business-account-setup/) walks through it, including claiming your website so domain-level numbers are attributed to you."
         }
       ]
     },
@@ -187,6 +209,10 @@
     {
       "question": "Is affiliate marketing allowed on Pinterest?",
       "answer": "Yes, with disclosure, and each program's own terms govern. Check the program's rules before pinning — see the [affiliate guide](/guides/pinterest-affiliate-marketing-guide/)."
+    },
+    {
+      "question": "Do I need a Pinterest business account to earn?",
+      "answer": "You need it to measure, which comes first. Pinterest states that business accounts get access to tools such as Pinterest Analytics. Without per-pin impressions and outbound clicks you are guessing. The account is free; set it up before your first pin, not after."
     }
   ],
   "key_takeaways": [
@@ -220,6 +246,14 @@
     {
       "label": "Amazon Associates Operating Agreement",
       "url": "https://affiliate-program.amazon.com/help/operating/agreement/"
+    },
+    {
+      "label": "Pinterest Help Center — Become a Pinterest creator (business account and Analytics)",
+      "url": "https://help.pinterest.com/en-gb/resources/creators"
+    },
+    {
+      "label": "TechCrunch — Pinterest shuts down its Creator Rewards program (30 Nov 2022)",
+      "url": "https://techcrunch.com/2022/11/30/pinterest-shuts-down-its-creator-rewards-program/?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAAE_nyOrcVW2QsNvJhuCVy32OA-vlaDBYU7sCx2ubHboD3KBbMBPj3rzjWfon5Gdh8ih0o5igiX-gQpel0wSlIyPwSCh0DosLwfFkhfGWRWkPnk8SMMH7BgHWcbqa58C06x6C20y4qpYWLCpKo5v9rUeg_INZjhB17orkEbCrqgpH"
     }
   ]
 }

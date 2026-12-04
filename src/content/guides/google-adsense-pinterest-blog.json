@@ -6,7 +6,7 @@
   "meta_title": "AdSense Low Value Content: Why Rejected, How to Fix",
   "description": "AdSense 'low value content' rejection: what it means, why our site was rejected on 30 Nov, and the exact fixes before requesting review again.",
   "excerpt": "We applied for AdSense ourselves, waited three weeks in 'Getting ready', and were rejected for 'Low-value content'. Here is the real process, what the rejection means, and what we're fixing.",
-  "read_mins": 9,
+  "read_mins": 8,
   "sections": [
     {
       "heading": "Quick answer: AdSense reviews for value, not for traffic tricks",
@@ -41,6 +41,36 @@
             "The decision arrives in the Sites list: approved ('Ready'), or 'Needs attention' with a reason. Ours: 'Low-value content', with guidance that the site must provide authentic high-quality information, show ongoing curation, and generate genuine user interest.",
             "Fix, then request review again. We have NOT re-requested yet — reapplying into the same content state risks the same answer. The fixes are the rest of this guide."
           ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Date (2026)",
+            "Event",
+            "Status shown in AdSense"
+          ],
+          "rows": [
+            [
+              "9 November",
+              "Applied; AdSense code and ads.txt deployed",
+              "Getting ready"
+            ],
+            [
+              "9–30 November",
+              "Review period; ads.txt showed Authorised",
+              "Getting ready"
+            ],
+            [
+              "30 November",
+              "Decision arrived",
+              "Needs attention — Low-value content"
+            ],
+            [
+              "2 December",
+              "Site rebuilt with first-hand data, images and fixes; review requested again",
+              "Getting ready (under review)"
+            ]
+          ]
         }
       ]
     },
@@ -74,6 +104,61 @@
         {
           "type": "p",
           "text": "Pinterest sends readers; AdSense monetises pageviews on your site. The chain is the [traffic chain](/guides/start-a-blog-pinterest-traffic/): impressions → pin clicks → outbound clicks → visits → ad impressions. Two cautions. First, ad earnings scale with visits, and early Pinterest traffic is small — our first month produced 9 outbound clicks, which would earn approximately nothing; AdSense is a later-stage route, not a starting one. Second, never click your own ads or ask others to — invalid traffic ends accounts. Build genuine visits first; the ads are the last step, not the first."
+        }
+      ]
+    },
+    {
+      "heading": "Mapping Google's published questions to our audit",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/g2-adsense-readiness.svg",
+          "alt": "Diagram of Google AdSense readiness questions from AdSense Help: what's special about your pages, clear navigation, unique and interesting content, eligible publisher aged 18 or over with own content, and correct technical setup including ads.txt.",
+          "caption": "Google publishes questions, not thresholds. Our fix list was built by answering each of these against our own site, honestly."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Google's published check (AdSense Help)",
+            "What we found in our own audit",
+            "Fix applied before re-requesting review"
+          ],
+          "rows": [
+            [
+              "What's special about your pages? Unique, original, relevant content",
+              "Accurate but generic text; little first-hand proof",
+              "Our own dated Pinterest Analytics data and screenshots on guides; results page updated monthly"
+            ],
+            [
+              "Clear, easy-to-use navigation",
+              "Site structure existed; update dates were frozen",
+              "Correct update dates on pages and in the sitemap; internal linking between guides"
+            ],
+            [
+              "Unique and interesting content; contribute your own knowledge, reviews or experience",
+              "Zero images across all pages at application time",
+              "Images and diagrams on pages; worked examples from our own account"
+            ],
+            [
+              "Eligibility: own content, policy-compliant, 18 or over",
+              "Met — Policy Centre showed no current issues",
+              "No change needed; verified rather than assumed"
+            ],
+            [
+              "Technical setup: code placed, ads.txt at domain root",
+              "ads.txt verified byte-identical and showed Authorised",
+              "Kept exactly as deployed; no remove-and-re-add, which restarts review"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "What Google does not publish",
+          "text": "Google's eligibility page lists no minimum traffic figure, no minimum number of articles and no domain-age rule. Any guide that gives you an exact threshold is describing community folklore, not Google policy. The published bar is content that is high-quality, original and attracts an audience — a judgement, which is why first-hand proof matters more than page count."
+        },
+        {
+          "type": "p",
+          "text": "Read the rejection in that light: 'Low-value content' is Google's judgement that the site, as reviewed, did not yet demonstrate enough original value. It is not a policy strike — our Policy Centre showed no issues — and it does not name a single page to fix. The honest response is a site-wide audit against the published questions above, which is what this site's rebuild did. Traffic still matters after approval: see the [traffic chain](/guides/start-a-blog-pinterest-traffic/) and our [Pinterest results](/guides/our-pinterest-results/) for the numbers we actually have."
         }
       ]
     },
@@ -118,6 +203,14 @@
     {
       "question": "Should I reapply immediately after rejection?",
       "answer": "Only after real fixes. Reapplying into the same content state risks the same answer. We are fixing first, then re-requesting review."
+    },
+    {
+      "question": "Is there a minimum traffic or article count for AdSense?",
+      "answer": "Google's eligibility requirements page publishes none: it asks for your own high-quality, original content that attracts an audience, policy compliance, and age 18 or over. Treat any exact number in a third-party guide as folklore. More genuinely useful pages help a human judgement of value; a magic count does not exist in Google's text."
+    },
+    {
+      "question": "Does Pinterest traffic count as genuine audience for AdSense?",
+      "answer": "Pinterest visits are real readers arriving from search-like discovery, and they demonstrate that content attracts an audience. They do not substitute for original content: Google reviews the site's pages, not your Pinterest account. Use Pinterest to prove interest; use first-hand, original pages to prove value."
     }
   ],
   "key_takeaways": [
@@ -155,6 +248,10 @@
     {
       "label": "Google Search Central — How Google Search Works",
       "url": "https://developers.google.com/search/docs/fundamentals/how-search-works"
+    },
+    {
+      "label": "Google AdSense Help — Site review and 'Getting ready' status",
+      "url": "https://support.google.com/adsense/"
     }
   ]
 }

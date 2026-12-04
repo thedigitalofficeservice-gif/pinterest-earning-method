@@ -22,6 +22,30 @@
       ]
     },
     {
+      "heading": "Who this section is for",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This section is for readers who already have — or are building — something that can receive traffic: a blog, a product, a YouTube channel, or an affiliate account. If you have no traffic yet, read [growth](/pinterest-growth/) first; every route here is a way to convert outbound clicks into income, and none of them creates the clicks. If you are looking for income screenshots or a guaranteed figure, this section will disappoint you on purpose: it teaches processes and official rules, because those are the parts that are actually true."
+        }
+      ]
+    },
+    {
+      "heading": "Read in this order",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "[How to make money on Pinterest](/guides/how-to-make-money-on-pinterest/) — the honest overview: what Pinterest does and does not pay for.",
+            "[Affiliate marketing on Pinterest](/guides/pinterest-affiliate-marketing-guide/) — the route that needs no product of your own, with its rules.",
+            "Then ONE program guide for the route you chose: [Amazon Associates](/guides/amazon-associates-pinterest/), [AliExpress Portals](/guides/aliexpress-affiliate-pinterest/), [Google AdSense](/guides/google-adsense-pinterest-blog/) or [selling digital products](/guides/sell-digital-products-pinterest/).",
+            "[Pinterest affiliate disclosure](/guides/pinterest-affiliate-disclosure/) — required reading before your first affiliate pin, whatever route you chose.",
+            "No website yet? [Making money without a blog](/guides/make-money-on-pinterest-without-a-blog/) maps the routes that work without one — and where direct links are a program risk. Creators: [Pinterest for YouTube creators](/guides/pinterest-for-youtube-creators/)."
+          ]
+        }
+      ]
+    },
+    {
       "heading": "What these guides are — and are not",
       "blocks": [
         {
@@ -48,6 +72,15 @@
           ]
         }
       ]
+    },
+    {
+      "heading": "Where this site itself stands",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Our own account is still at the traffic-building stage: in the 30 days to 25 November 2026, pins to this website earned 2,183 impressions and 9 outbound clicks, and we publish no income figures because we have none to publish. We do run one route ourselves — AliExpress affiliate video pins on our WEXON account (@wexontech), in a gadget niche, with the affiliate relationship disclosed in every video — and we applied for AdSense on this website and were rejected for 'Low-value content' on 30 November 2026, a process the [AdSense guide](/guides/google-adsense-pinterest-blog/) documents honestly, including what we changed afterwards. That is the standard for this section: first-hand process, official rules, no invented results."
+        }
+      ]
     }
   ],
   "faqs": [
@@ -66,6 +99,14 @@
     {
       "question": "Why are there no income figures on this site?",
       "answer": "Because we have none to publish honestly. Our account is at the growth stage; when there is real data, it will appear on [Our Pinterest Results](/guides/our-pinterest-results/) with screenshots, like everything else here."
+    },
+    {
+      "question": "Can I pin affiliate links directly, without a website?",
+      "answer": "Sometimes — it depends on the program's terms, not on Pinterest alone. Some programs restrict direct affiliate links on social platforms or require declared traffic sources you own. Always check the program's own terms page before pinning a direct link; the no-blog routes guide maps which destinations work without a website."
+    },
+    {
+      "question": "How do I know if an earning route is working?",
+      "answer": "Judge it in the program's own dashboard, not in Pinterest Analytics. Pinterest tells you how many outbound clicks you sent; only the program tells you whether those clicks became orders or revenue. Impressions alone prove nothing about income."
     }
   ],
   "keep_learning": [

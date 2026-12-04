@@ -6,7 +6,7 @@
   "meta_title": "How to Grow on Pinterest: Beginner's Roadmap",
   "description": "How to grow a Pinterest account from zero: the roadmap we followed, our real 30-day numbers, and the order that matters — impressions first, clicks second.",
   "excerpt": "Growing on Pinterest means growing three numbers in order: impressions, pin clicks, outbound clicks. Here is the roadmap we actually followed, with our real 30-day numbers — small, honest, and checkable.",
-  "read_mins": 10,
+  "read_mins": 12,
   "sections": [
     {
       "heading": "Quick answer: what growth on Pinterest actually is",
@@ -152,6 +152,60 @@
       ]
     },
     {
+      "heading": "Worked example: our first 30 days, honestly",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Our account is the worked example, including the weak parts. Pins to this website: 142 impressions from 15 pins (12 Nov 2026), rising to 2,183 impressions, 74 pin clicks and 9 outbound clicks from 36 pins (25 Nov 2026). Whole-account impressions were 10,637 for 30 Oct–29 Nov 2026. Growth was real but small, and outbound clicks — the only number that is website traffic — stayed in single digits. A beginner roadmap that hides that last number is marketing, not teaching. Full detail: [our Pinterest results](/guides/our-pinterest-results/)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Stage",
+            "What to do",
+            "What to measure",
+            "Stop / change if"
+          ],
+          "rows": [
+            [
+              "Setup (days 1–7)",
+              "Business account, claim site, 3–5 focused boards",
+              "Site claimed, boards live",
+              "Boards overlap — merge topics"
+            ],
+            [
+              "Fresh pins (days 8–30)",
+              "1–3 fresh pins/day, distinct angles",
+              "Impressions trend",
+              "No distribution after 30 fresh pins — fix keywords"
+            ],
+            [
+              "Learn (days 31–60)",
+              "Remake winners, fix weak titles",
+              "Pin clicks, saves",
+              "Impressions up, clicks flat — fix creative"
+            ],
+            [
+              "Compound (days 61–90)",
+              "Seasonal lead-ins, board depth",
+              "Outbound clicks",
+              "Clicks flat — fix landing pages"
+            ]
+          ]
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g4-growth-roadmap.svg",
+          "alt": "Roadmap diagram: days 1-30 setup and fresh pins, days 31-60 learn from clicks, days 61-90 compound",
+          "caption": "The order matters: distribution first, curiosity second, visits last. Skipping to visits before distribution exists does not work."
+        },
+        {
+          "type": "p",
+          "text": "No step guarantees traffic. Pinterest does not publish a growth formula, and neither do we. What you can control is fresh, searchable pins and honest monthly measurement with [Pinterest Analytics](/guides/pinterest-analytics-explained/)."
+        }
+      ]
+    },
+    {
       "heading": "Your first 90 days",
       "blocks": [
         {
@@ -181,6 +235,10 @@
     {
       "question": "Do I need followers to grow on Pinterest as a beginner?",
       "answer": "No. Pinterest is search-driven: a pin can rank for its keywords with zero followers. Our account reached 10k monthly views with 1 follower. Followers help distribution; they are not a requirement to be found."
+    },
+    {
+      "question": "I have impressions but no outbound clicks — what first?",
+      "answer": "Fix the pin-to-page match before publishing more. Open your top pin, read its promise, then open the landing page: the headline and first screen must deliver that exact promise. Then publish one fresh pin with a clearer title. Measure outbound clicks for 14 days before changing anything else."
     }
   ],
   "key_takeaways": [

@@ -22,6 +22,36 @@
       ]
     },
     {
+      "heading": "Who this section is for",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This section is for the decisions that come before content: which niche, which account setup, and whether you need a website at all. Read it first if you are starting from zero, and read it again if you have been pinning for weeks with nothing moving — that pattern usually means a strategy decision was skipped, not that you need to pin more. Everything here is free to implement; the cost of getting it wrong is months of pins aimed at searches that do not exist."
+        }
+      ]
+    },
+    {
+      "heading": "Read in this order",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "[Pinterest Trends niche research](/guides/pinterest-trends-niche-research/) — check demand before you commit to a niche.",
+            "[Best niches for Pinterest](/guides/best-niches-for-pinterest/) — what the data supports, and how to judge a niche for yourself.",
+            "[Business account setup](/guides/pinterest-business-account-setup/) — the free account that unlocks Analytics and claiming.",
+            "[Claim your website and Rich Pins](/guides/claim-website-pinterest-rich-pins/) — the claiming step walked through, method by method.",
+            "[Start a blog for Pinterest traffic](/guides/start-a-blog-pinterest-traffic/) — the traffic chain from pin to website visit, and when a website is worth building."
+          ]
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g6-reading-order.svg",
+          "alt": "Diagram showing how to read a topic section: start with the quick-answer guide, then the core system guides, then apply checklists while publishing, then measure in Analytics monthly",
+          "caption": "Read in order once, then use the checklists as a two-minute audit before every publish."
+        }
+      ]
+    },
+    {
       "heading": "Decisions before content",
       "blocks": [
         {
@@ -44,6 +74,15 @@
           ]
         }
       ]
+    },
+    {
+      "heading": "The decision we got wrong first — and fixed with data",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Our own account began in gym products. Pinterest Trends showed almost no presence for that direction, while gadgets showed clear, sustained demand — so we moved, before investing months in the wrong niche. The full story, with the Trends evidence, is in the [Trends guide](/guides/pinterest-trends-niche-research/). The account then grew from 142 impressions (12 November 2026) to 2,183 impressions with its first 9 outbound clicks (25 November 2026), and 10,637 whole-account impressions across 30 October to 29 November 2026. We state that as context, not proof that the niche switch alone caused the growth — but it is exactly the sequence this section teaches: demand first, setup second, content third."
+        }
+      ]
     }
   ],
   "faqs": [
@@ -62,6 +101,14 @@
     {
       "question": "When does Pinterest growth turn into income?",
       "answer": "Only after traffic exists, and only through routes like affiliate links, ads on your own site, products or services. Pinterest itself does not pay per view. The [honest earning page](/guides/how-to-make-money-on-pinterest/) lays this out without hype."
+    },
+    {
+      "question": "Do I need a website before I start on Pinterest?",
+      "answer": "No. You need a business account and a validated niche. A website becomes valuable when you want claimed-domain analytics, a page you control for affiliate disclosure and context, or an AdSense option later. Our own model is pins linking to guides on this site, but the no-website routes are legitimate starting points."
+    },
+    {
+      "question": "How do I know my niche has enough demand?",
+      "answer": "Search it in Pinterest Trends and in Pinterest's own search bar. Look for sustained, repeating search interest and pins already earning engagement in that topic — then check you can publish fresh pins in it for 90 days. If people are not searching for it on Pinterest, no amount of pinning fixes that."
     }
   ],
   "keep_learning": [

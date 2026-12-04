@@ -6,7 +6,7 @@
   "meta_title": "Video Pins vs Image Pins: Our Real Numbers",
   "description": "Video pins vs image pins on Pinterest: our real numbers — outbound rates, average play times 0:02 to 0:27, and why our sample can't declare a winner.",
   "excerpt": "We ran both formats on one beginner account. Video pins earned distribution faster; outbound rates were nearly identical. Here are the numbers — and why we won't declare a winner from them.",
-  "read_mins": 8,
+  "read_mins": 9,
   "sections": [
     {
       "heading": "Quick answer: too close to call on our data",
@@ -38,6 +38,65 @@
         {
           "type": "p",
           "text": "Pinterest gives video pins five metrics — video views, average play time, total play time, played to 95%, and 10-second plays — and no retention graph. In our 25 November audit of 30-second video ads, average play times ranged from 0:02 and 0:05 at the worst to 0:24, 0:26 and 0:27 at the best. Ten-second plays typically ran at 50–80% of views: roughly half of viewers leave inside 10 seconds. Played-to-95% was mostly 0–2 per video (one video reached 5). The practical lesson is brutal and simple: the first seconds decide everything. A video pin whose point arrives at second 20 is a video pin almost nobody finishes. Our routine now puts the hook in the first 3 seconds and real value inside 10 — and the best-retention pins are the ones that do."
+        }
+      ]
+    },
+    {
+      "heading": "The metrics Pinterest actually gives you, and the specs behind them",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Before comparing formats, be clear about what you are measuring. Pinterest Analytics reports impressions, pin clicks, saves and outbound clicks for every pin, and adds video-specific numbers for video pins. Pinterest's own Pin specs set the physical limits both formats live inside: titles up to 100 characters, descriptions up to 800 characters (descriptions are used for relevance and do not appear in the home or search feed), on-pin text boxes up to 250 characters, and video lengths from 4 seconds to 5 minutes. Pinterest recommends a 2:3 aspect ratio for images and videos, and 9:16 (1080 × 1920) for full-screen video. A format test that ignores these limits — a title that truncates, text inside the unsafe bottom zone — measures your production errors, not the format."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Metric",
+            "What it tells you",
+            "Format note"
+          ],
+          "rows": [
+            [
+              "Impressions",
+              "How often Pinterest showed the pin",
+              "Distribution health for both formats"
+            ],
+            [
+              "Pin clicks",
+              "How often people opened the pin",
+              "Image/title quality for both formats"
+            ],
+            [
+              "Saves",
+              "How often people kept the pin for later",
+              "Reference-style content is naturally static"
+            ],
+            [
+              "Outbound clicks",
+              "How often people left Pinterest for your page",
+              "The traffic number both formats exist to earn"
+            ],
+            [
+              "Video views / average play time",
+              "How far viewers got into a video pin",
+              "Video only — the retention signal that decides video quality"
+            ],
+            [
+              "Played to 95% / 10-second plays",
+              "Completion and early drop-off on video pins",
+              "Video only — few viewers reach the end; plan accordingly"
+            ]
+          ]
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g3-retention-cliff.svg",
+          "alt": "Schematic of a 30-second video pin: hook in 0–3 seconds, real value by 10 seconds, payoff at the end; based on our audit range of 0:02 to 0:27 average play time.",
+          "caption": "Why retention, not views, is the video metric to watch. Our best 30-second ads averaged 0:24–0:27; our worst, 0:02. Same format, opposite outcomes — the difference was the opening seconds."
+        },
+        {
+          "type": "p",
+          "text": "How to run a fair test on your own account: publish the same number of image and video pins on the same topics, with distinct keyword-first titles, over the same weeks; wait a full month (pins rank slowly, and Pinterest states there is no set engagement window — a pin can gain engagement months later); then compare outbound clicks per 100 impressions per format, not raw totals. Our own whole-account figures for 30 October–29 November 2026 — 10,637 impressions with a 3.39% engagement rate and 0.41% outbound click rate — are the baseline we judge both formats against. If your samples are smaller than a few hundred impressions per format, you have an observation, not a verdict. For the impression side of this, see [Pinterest impressions explained](/guides/pinterest-impressions/)."
         }
       ]
     },
@@ -175,6 +234,10 @@
     {
       "question": "Are Idea Pins still available on Pinterest?",
       "answer": "No. Pinterest merged Idea Pins into the standard Pin format in May 2023. Today every organic Pin — image or video — can carry a link and use the editing tools that were once Idea-Pin-only. The name survives only as Idea ads, a paid format. If older advice says to create an Idea Pin, create a regular Pin instead and choose image or video."
+    },
+    {
+      "question": "Should I put captions or text on video pins?",
+      "answer": "Yes. Most Pinterest viewing happens on mobile, often muted, and Pinterest's own guidance is to add context with text so more people discover and understand the pin. Put the hook in on-screen text inside the safe zone, and keep the spoken or visual point in the first 3 seconds."
     }
   ],
   "key_takeaways": [
@@ -204,6 +267,10 @@
     {
       "label": "Pinterest Create — All the details about the new Pin update (2023 format merger)",
       "url": "https://create.pinterest.com/blog/new-pin-format-update/"
+    },
+    {
+      "label": "Pinterest Help Center — Add alternative text to your Pins",
+      "url": "https://help.pinterest.com/en-gb/node/2461"
     }
   ]
 }

@@ -5,15 +5,15 @@
   "title": "Which Pins Get Clicks: What Our 36 Pins Actually Did",
   "meta_title": "Which Pins Get Clicks: Our 36-Pin Data",
   "description": "Which pins get clicks on Pinterest? Real data from our 36 pins: why impressions bring no clicks, and the top pin that sent zero visits.",
-  "excerpt": "We tracked all 36 pins pointing to this website. The most-impressed pin sent zero visitors; seven pins sent one each. Here is the full honest breakdown — and the lessons in it.",
-  "read_mins": 8,
+  "excerpt": "We tracked all 36 pins pointing to this website. The most-impressed pin sent zero visitors; seven pins sent one each. Here is the full honest breakdown \u2014 and the lessons in it.",
+  "read_mins": 12,
   "sections": [
     {
       "heading": "Quick answer: impressions and clicks are different pins",
       "blocks": [
         {
           "type": "p",
-          "text": "Across the 36 pins pointing to this website (last 30 days, measured 25 November 2026), the pin with the most impressions — 'Want to understand how Pinterest affiliate marketing works?' with 366 impressions and 8 pin clicks — earned zero outbound clicks. Meanwhile seven different pins earned exactly one outbound click each, and no pin earned more than one. Twenty-nine of 36 pins earned no outbound clicks at all. That is the single most useful lesson in our data: the pins Pinterest shows most are not automatically the pins that send traffic, and early outbound clicks arrive one at a time, spread across many pins."
+          "text": "Across the 36 pins pointing to this website (last 30 days, measured 25 November 2026), the pin with the most impressions \u2014 'Want to understand how Pinterest affiliate marketing works?' with 366 impressions and 8 pin clicks \u2014 earned zero outbound clicks. Meanwhile seven different pins earned exactly one outbound click each, and no pin earned more than one. Twenty-nine of 36 pins earned no outbound clicks at all. That is the single most useful lesson in our data: the pins Pinterest shows most are not automatically the pins that send traffic, and early outbound clicks arrive one at a time, spread across many pins."
         }
       ]
     },
@@ -63,7 +63,7 @@
         },
         {
           "type": "p",
-          "text": "Displayed totals and per-pin sums differ because Pinterest groups pins with the same image and link, and the data is estimated in real time. We publish both and label them — the per-pin rows below are the detail behind the headline."
+          "text": "Displayed totals and per-pin sums differ because Pinterest groups pins with the same image and link, and the data is estimated in real time. We publish both and label them \u2014 the per-pin rows below are the detail behind the headline."
         }
       ]
     },
@@ -71,8 +71,58 @@
       "heading": "The seven pins that sent a visitor",
       "blocks": [
         {
+          "type": "table",
+          "headers": [
+            "Pin (per-pin rows, 30 days to 25 Nov 2026)",
+            "Impressions",
+            "Outbound clicks"
+          ],
+          "rows": [
+            [
+              "'How to Earn Money with Pinterest \u2014 6 Legitimate Methods' (duplicate-title pin A)",
+              "140",
+              "1"
+            ],
+            [
+              "'Are You a Student? Want to Earn Online? Start Here' (presenter video pin)",
+              "92",
+              "1"
+            ],
+            [
+              "'How to Earn Money with Pinterest \u2014 6 Legitimate Methods' (duplicate-title pin B)",
+              "69",
+              "1"
+            ],
+            [
+              "'How to Earn Money with Pinterest \u2014 6 Legitimate Methods' (duplicate-title pin C)",
+              "65",
+              "1"
+            ],
+            [
+              "'How to Earn Money with Pinterest \u2014 6 Legitimate Methods' (duplicate-title pin D)",
+              "53",
+              "1"
+            ],
+            [
+              "Video ad #10: Pinterest for YouTube Creators",
+              "46",
+              "1"
+            ],
+            [
+              "Video ad #14: Google AdSense",
+              "34",
+              "1"
+            ],
+            [
+              "For contrast: 'Want to understand how Pinterest affiliate marketing works?'",
+              "366",
+              "0"
+            ]
+          ]
+        },
+        {
           "type": "p",
-          "text": "Per-pin rows show seven pins with exactly one outbound click each: four of the twelve duplicate-title 'How to Earn Money with Pinterest — 6 Legitimate Methods' pins (140, 69, 65 and 53 impressions), the 'Are You a Student? Want to Earn Online? Start Here' presenter video pin (92 impressions), video ad #10 on Pinterest for YouTube Creators (46 impressions), and video ad #14 on Google AdSense (34 impressions). Notice what is not on this list: the 366-impression pin. And notice the spread: small-impression pins sent visitors while big-impression pins did not. At this scale, one click is one person — the pattern to learn from is the spread itself, not any single pin's 'success'."
+          "text": "Notice what is not on the click-earner list: the 366-impression pin at the bottom. And notice the spread: small-impression pins sent visitors while the biggest pin did not. At this scale, one click is one person \u2014 the pattern to learn from is the spread itself, not any single pin's 'success'."
         }
       ]
     },
@@ -81,7 +131,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Early on, we published twelve pins with the same title. On 12 November 2026 they had zero clicks of any kind. By 25 November, four of them had earned one outbound click each — with no edits made in between. Two honest lessons. First, time matters: pins get placed slowly, and 'zero clicks' in week one is not a final verdict. Second, duplicate titles waste matching potential: twelve identical titles compete for the same search instead of covering twelve different ones. We planned title fixes and never applied them, so no edit can be credited for those clicks — only time and the fresh pins published around them. Current practice: one distinct keyword-first title per pin, per the [SEO guide](/guides/pinterest-seo-guide/)."
+          "text": "Early on, we published twelve pins with the same title. On 12 November 2026 they had zero clicks of any kind. By 25 November, four of them had earned one outbound click each \u2014 with no edits made in between. Two honest lessons. First, time matters: pins get placed slowly, and 'zero clicks' in week one is not a final verdict. Second, duplicate titles waste matching potential: twelve identical titles compete for the same search instead of covering twelve different ones. We planned title fixes and never applied them, so no edit can be credited for those clicks \u2014 only time and the fresh pins published around them. Current practice: one distinct keyword-first title per pin, per the [SEO guide](/guides/pinterest-seo-guide/)."
         }
       ]
     },
@@ -90,7 +140,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Among our video pins, the student-focused presenter video — 'Are You a Student? Want to Earn Online? Start Here' — ranked first by views in the 25 November audit: 15 video views, 10 ten-second plays, and 1 outbound click. A specific audience in the title ('students') outperformed generic earning titles on the same account. Small sample, one pin — but it is why our routine now includes student-focused angles regularly, and why 'who is this for?' belongs in every title decision."
+          "text": "Among our video pins, the student-focused presenter video \u2014 'Are You a Student? Want to Earn Online? Start Here' \u2014 ranked first by views in the 25 November audit: 15 video views, 10 ten-second plays, and 1 outbound click. A specific audience in the title ('students') outperformed generic earning titles on the same account. Small sample, one pin \u2014 but it is why our routine now includes student-focused angles regularly, and why 'who is this for?' belongs in every title decision."
         }
       ]
     },
@@ -101,9 +151,9 @@
           "type": "ul",
           "items": [
             "29 of 36 pins earned impressions but zero outbound clicks. Early on, most pins are distribution experiments, not traffic sources.",
-            "Saves were 0 across all 36. Content that gets opened but never kept is missing the 'save for later' value — checklists, steps and reference material save better than announcements.",
+            "Saves were 0 across all 36. Content that gets opened but never kept is missing the 'save for later' value \u2014 checklists, steps and reference material save better than announcements.",
             "No pin earned more than 1 outbound click. At beginner scale, traffic is a long tail of single clicks, not a viral pin. Plan for the tail: many distinct pins, each matched to a specific search.",
-            "Impressions without clicks usually mean the title/image promise and the landing page disagree — or the pin answers the question fully enough that nobody needs the click. Both are fixable: align the promise, and leave the full answer on the page."
+            "Impressions without clicks usually mean the title/image promise and the landing page disagree \u2014 or the pin answers the question fully enough that nobody needs the click. Both are fixable: align the promise, and leave the full answer on the page."
           ]
         }
       ]
@@ -113,25 +163,61 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Split this problem in two, because the fixes are different. Impressions without pin clicks means people saw your pin and scrolled past: the image, the on-image text or the title didn't earn the open. Pin clicks without outbound clicks means people opened your pin and still didn't visit: the promise that earned the open wasn't kept by the destination. Our 36 pins to this website (last 30 days, measured 25 November 2026) ran 2,183 impressions → 74 pin clicks → 9 outbound clicks — 3.39% opened, 0.41% visited. Both leaks were present at once, which is normal at beginner scale."
+          "text": "Split this problem in two, because the fixes are different. Impressions without pin clicks means people saw your pin and scrolled past: the image, the on-image text or the title didn't earn the open. Pin clicks without outbound clicks means people opened your pin and still didn't visit: the promise that earned the open wasn't kept by the destination. Our 36 pins to this website (last 30 days, measured 25 November 2026) ran 2,183 impressions \u2192 74 pin clicks \u2192 9 outbound clicks \u2014 3.39% opened, 0.41% visited. Both leaks were present at once, which is normal at beginner scale."
         },
         {
           "type": "p",
-          "text": "The clearest case is still our most-impressed pin: 366 impressions and 8 pin clicks, zero outbound clicks. Pinterest distributed it; people opened it; nobody left for the website. Set against the seven pins that each sent exactly one visitor — most with far fewer impressions — the lesson is that distribution and intent are different things. A pin can be shown to many people who were never going to click through, especially when the topic is broad or the title promises more than the page delivers."
+          "text": "Our most-impressed pin is the clearest case of the second leak: Pinterest distributed it, people opened it, nobody left for the website (the full numbers are in the table above). The diagram below turns that into a diagnosis you can run on your own pins: find the first step where your numbers stop, and fix that step before touching anything else."
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g5-pin-diagnosis.svg",
+          "alt": "Three-step diagnosis diagram: impressions with no pin clicks means the image or title did not earn the open; pin clicks with no outbound clicks means the destination broke the promise; outbound clicks mean note the title and topic and make more pins like the click-earners.",
+          "caption": "Diagnose the step before fixing. Our 36 pins ran 2,183 impressions to 74 pin clicks to 9 outbound clicks \u2014 both leaks were present at once."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Pattern in your numbers",
+            "What it usually means",
+            "First fix to try"
+          ],
+          "rows": [
+            [
+              "Impressions, zero pin clicks",
+              "The image, on-image text or title did not earn the open",
+              "Shorten the on-image text until it reads at feed size; lead the title with the searched phrase"
+            ],
+            [
+              "Pin clicks, zero outbound clicks",
+              "The pin earned the open but the destination broke the promise",
+              "Link to the exact page promised; make the page title match the pin title"
+            ],
+            [
+              "Outbound clicks on a few pins only",
+              "Normal beginner pattern: a long tail of single clicks",
+              "Make the next pins more like the click-earners \u2014 same audience specificity, distinct keyword titles"
+            ],
+            [
+              "Zero saves across all pins",
+              "Content gets opened but never kept for later",
+              "Add save-worthy formats: checklists, steps and reference material"
+            ]
+          ]
         },
         {
           "type": "ul",
           "items": [
-            "Title and promise mismatch: the title says one thing, the image shows another, the page delivers a third. Align all three — the [SEO guide](/guides/pinterest-seo-guide/) covers keyword-first titles that still describe the page honestly.",
+            "Title and promise mismatch: the title says one thing, the image shows another, the page delivers a third. Align all three \u2014 the [SEO guide](/guides/pinterest-seo-guide/) covers keyword-first titles that still describe the page honestly.",
             "Weak first frame: on video pins the first seconds decide the open; on image pins, text that is unreadable at feed size reads as decoration. If it can't be understood in a glance, it won't be opened.",
             "The pin answers everything: if the pin itself gives the full answer, there is nothing left to click for. Teach the point, keep the steps on the page.",
             "Destination mismatch: pins linked to a homepage (our early mistake) or to a page whose title doesn't match the pin's promise earn opens without visits. Link to the exact page promised, every time.",
-            "Wrong test audience: broad topics get shown to broad audiences, most of whom were never interested. Specific titles — our student-focused pin was our #1 video by views — match narrower, higher-intent searches."
+            "Wrong test audience: broad topics get shown to broad audiences, most of whom were never interested. Specific titles \u2014 our student-focused pin was our #1 video by views \u2014 match narrower, higher-intent searches."
           ]
         },
         {
           "type": "p",
-          "text": "Diagnose before you fix: sort Top Pins by outbound clicks, then by impressions (the workflow is in the next section). High impressions with zero outbound clicks points at promise or destination; low impressions overall points back to distribution — start with [Pinterest impressions](/guides/pinterest-impressions/). And keep the metric definitions straight: impressions, pin clicks and outbound clicks measure different decisions, as [Pinterest Analytics explained](/guides/pinterest-analytics-explained/) sets out. None of this guarantees clicks — at our scale, 29 of 36 pins earned impressions and no visits at all. What it does is tell you which step to fix instead of changing everything at once."
+          "text": "Diagnose before you fix: sort Top Pins by outbound clicks, then by impressions (the workflow is in the next section). High impressions with zero outbound clicks points at promise or destination; low impressions overall points back to distribution \u2014 start with [Pinterest impressions](/guides/pinterest-impressions/). And keep the metric definitions straight: impressions, pin clicks and outbound clicks measure different decisions, as [Pinterest Analytics explained](/guides/pinterest-analytics-explained/) sets out. None of this guarantees clicks \u2014 at our scale, 29 of 36 pins earned impressions and no visits at all. What it does is tell you which step to fix instead of changing everything at once."
         }
       ]
     },
@@ -140,25 +226,25 @@
       "blocks": [
         {
           "type": "p",
-          "text": "A pin title has two jobs: match a search, then earn the open. Pinterest's Pin specs cap titles at 100 characters, and its ad specs note that depending on the device, the first 40 characters may be all that shows in people's feeds — so the search phrase and the promise belong at the front, not buried after a hook. Our formula is the one the [SEO guide](/guides/pinterest-seo-guide/) teaches for matching, pointed at clicks: [words people search] + [specific promise or audience]. 'Pinterest SEO: 5 Title Fixes That Get Pins Found' works as a shape because the phrase comes first and the benefit is concrete. Vague titles ('My Pinterest Journey', 'Tips You Need') match nothing and promise nothing — at beginner scale, with no follower base to carry them, they earn neither."
+          "text": "A pin title has two jobs: match a search, then earn the open. Pinterest's Pin specs cap titles at 100 characters, and its ad specs note that depending on the device, the first 40 characters may be all that shows in people's feeds \u2014 so the search phrase and the promise belong at the front, not buried after a hook. Our formula is the one the [SEO guide](/guides/pinterest-seo-guide/) teaches for matching, pointed at clicks: [words people search] + [specific promise or audience]. 'Pinterest SEO: 5 Title Fixes That Get Pins Found' works as a shape because the phrase comes first and the benefit is concrete. Vague titles ('My Pinterest Journey', 'Tips You Need') match nothing and promise nothing \u2014 at beginner scale, with no follower base to carry them, they earn neither."
         },
         {
           "type": "p",
-          "text": "Our own data shows both failure modes. Twelve pins published with one identical title — 'How to Earn Money with Pinterest — 6 Legitimate Methods' — had zero clicks of any kind on 12 November 2026: identical titles compete for the same search instead of covering twelve different ones (four later earned one outbound click each with no edits, which credits time, not the title). At the other end, our most-impressed pin's question title earned 366 impressions and 8 pin clicks but zero outbound clicks: it earned opens the destination didn't convert. The title that did both jobs was the specific one — 'Are You a Student? Want to Earn Online? Start Here' named its audience and ranked #1 among our video pins by views, with an outbound click to show for it. One pin each is not proof of a formula; it is evidence that specificity — a named audience, a named outcome — is what our click-earners share and our zeros lack."
+          "text": "Our own data shows both failure modes, and both are already detailed above: twelve identical titles competing for one search (four later earned a click each with no edits, which credits time, not the title), and a question title that earned opens the destination didn't convert. The title that did both jobs was the specific one \u2014 'Are You a Student? Want to Earn Online? Start Here' named its audience and ranked #1 among our video pins by views, with an outbound click to show for it. One pin each is not proof of a formula; it is evidence that specificity \u2014 a named audience, a named outcome \u2014 is what our click-earners share and our zeros lack."
         },
         {
           "type": "ul",
           "items": [
-            "Title vs on-image text vs description — three different jobs. The title is what shows in feeds and search results: phrase first, promise second. On-image text is read at feed size in a glance: shorter than the title, never a copy of it. The description does not appear in the home or search feed at all — Pinterest uses it to judge relevance — so write it for matching (the phrase family, who it's for), not as a second headline.",
-            "Numbers and formats only when they're true. '6 methods' earns its place only if the page lists six. A number the page doesn't deliver buys the open and loses the outbound click — the exact pattern above.",
+            "Title vs on-image text vs description \u2014 three different jobs. The title is what shows in feeds and search results: phrase first, promise second. On-image text is read at feed size in a glance: shorter than the title, never a copy of it. The description does not appear in the home or search feed at all \u2014 Pinterest uses it to judge relevance \u2014 so write it for matching (the phrase family, who it's for), not as a second headline.",
+            "Numbers and formats only when they're true. '6 methods' earns its place only if the page lists six. A number the page doesn't deliver buys the open and loses the outbound click \u2014 the exact pattern above.",
             "One distinct title per pin, always. If two pins could swap titles unnoticed, one of them is matched to the wrong search.",
-            "Promise only what the page delivers, in the page's own words where possible. The click chain — title → pin → page — breaks at whichever link disagrees.",
+            "Promise only what the page delivers, in the page's own words where possible. The click chain \u2014 title \u2192 pin \u2192 page \u2014 breaks at whichever link disagrees.",
             "Frequency is not a title fix. Publishing more pins with weak titles multiplies the problem; the sustainable rhythm is in [pin strategy](/guides/pinterest-pin-strategy/), and it assumes each pin's title was written to be found and opened."
           ]
         },
         {
           "type": "p",
-          "text": "None of this guarantees clicks — 29 of our 36 pins earned impressions and no visits, titles included. What a keyword-first, specific, honest title does is remove the most common reason a shown pin is never opened, and the most common reason an opened pin is never visited. That is the part you control."
+          "text": "None of this guarantees clicks \u2014 29 of our 36 pins earned impressions and no visits, titles included. What a keyword-first, specific, honest title does is remove the most common reason a shown pin is never opened, and the most common reason an opened pin is never visited. That is the part you control."
         }
       ]
     },
@@ -169,10 +255,10 @@
           "type": "ol",
           "items": [
             "Sort Top Pins by outbound clicks monthly. Note the titles and topics of the pins that sent visitors.",
-            "Sort by impressions. Find high-impression, zero-outbound pins — those are your promise/landing mismatches.",
+            "Sort by impressions. Find high-impression, zero-outbound pins \u2014 those are your promise/landing mismatches.",
             "Check saves. Zero saves across the board means your content format needs to change, not just your titles.",
             "Make the next month's pins more like the click-earners: same audience specificity, distinct keyword titles.",
-            "Keep a simple log. Ours is public on [Our Pinterest Results](/guides/our-pinterest-results/), updated monthly."
+            "Keep a simple log. Ours is public on [Our Pinterest Results](/guides/our-pinterest-results/), updated monthly. More measurement guides live in the [Pinterest analytics hub](/pinterest-analytics/)."
           ]
         }
       ]
@@ -182,7 +268,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "We publish one short video per guide on our YouTube channel. This is the one for this guide."
+          "text": "This Short walks through the 366-impression pin that sent zero visitors \u2014 the case study behind this guide."
         },
         {
           "type": "video",
@@ -196,15 +282,15 @@
   "faqs": [
     {
       "question": "Why does my top pin by impressions get no website visits?",
-      "answer": "Impressions measure distribution, not intent. A pin can be shown widely to people who were never going to click through — or its title may promise something the landing page doesn't deliver. Our 366-impression pin earned 8 pin clicks and zero outbound clicks: people opened it, then didn't visit. That pattern points at the promise or the destination (including homepage links), not at distribution. If your pin gets impressions but no pin clicks at all, the problem is earlier — image, on-image text or title."
+      "answer": "Impressions measure distribution, not intent. A pin can be shown widely to people who were never going to click through \u2014 or its title may promise something the landing page doesn't deliver. Our 366-impression pin earned 8 pin clicks and zero outbound clicks: people opened it, then didn't visit. That pattern points at the promise or the destination (including homepage links), not at distribution. If your pin gets impressions but no pin clicks at all, the problem is earlier \u2014 image, on-image text or title."
     },
     {
       "question": "Do impressions without clicks hurt my account?",
-      "answer": "There is no evidence they do — they are distribution experiments, and most early pins end there: 29 of our first 36 pins earned impressions with zero outbound clicks, and the account kept growing. What impressions without clicks do is diagnostic: they show which step of the funnel to fix. Don't delete the pins; fix the promise, the destination and the next titles instead."
+      "answer": "There is no evidence they do \u2014 they are distribution experiments, and most early pins end there: 29 of our first 36 pins earned impressions with zero outbound clicks, and the account kept growing. What impressions without clicks do is diagnostic: they show which step of the funnel to fix. Don't delete the pins; fix the promise, the destination and the next titles instead."
     },
     {
       "question": "How many outbound clicks should one pin get?",
-      "answer": "At beginner scale, one is a real result — none of our 36 pins exceeded one in their first month. Traffic compounds across many pins over months, not from a single pin."
+      "answer": "At beginner scale, one is a real result \u2014 none of our 36 pins exceeded one in their first month. Traffic compounds across many pins over months, not from a single pin."
     },
     {
       "question": "Should I delete pins with zero clicks?",
@@ -216,24 +302,24 @@
     },
     {
       "question": "How long should a Pinterest pin title be?",
-      "answer": "Pinterest's Pin specs cap titles at 100 characters, but Pinterest does not publish an ideal length — anyone quoting one is guessing. Our practice: put the search phrase and the specific promise at the front (Pinterest's ad specs note the first 40 characters may be all that shows in feeds, depending on the device), keep it honest to the page, and give every pin its own title. Length matters less than order: phrase first, promise second."
+      "answer": "Pinterest's Pin specs cap titles at 100 characters, but Pinterest does not publish an ideal length \u2014 anyone quoting one is guessing. Our practice: put the search phrase and the specific promise at the front (Pinterest's ad specs note the first 40 characters may be all that shows in feeds, depending on the device), keep it honest to the page, and give every pin its own title. Length matters less than order: phrase first, promise second."
     }
   ],
   "key_takeaways": [
-    "Top pin by impressions (366) → 0 outbound clicks. Impressions ≠ traffic.",
+    "Top pin by impressions (366) \u2192 0 outbound clicks. Impressions \u2260 traffic.",
     "7 pins earned 1 outbound click each; none earned more. Early traffic is a long tail of single clicks.",
     "29 of 36 pins: impressions but zero outbound clicks. Most early pins are experiments.",
-    "Duplicate titles wasted matching potential — and still earned clicks with time alone.",
+    "Duplicate titles wasted matching potential \u2014 and still earned clicks with time alone.",
     "Impressions without pin clicks = image/title problem; pin clicks without outbound clicks = promise/destination problem. Diagnose the step before fixing.",
     "The student-specific pin was our #1 video by views: name the audience in the title."
   ],
   "sources": [
     {
-      "label": "Pinterest Help Center — Analytics",
+      "label": "Pinterest Help Center \u2014 Analytics",
       "url": "https://help.pinterest.com/en/business/article/pinterest-analytics"
     },
     {
-      "label": "Pinterest Help Center — Review Pin specs (title 100 characters max; description up to 800, not shown in feeds)",
+      "label": "Pinterest Help Center \u2014 Review Pin specs (title 100 characters max; description up to 800, not shown in feeds)",
       "url": "https://help.pinterest.com/en/article/review-pin-specs"
     },
     {
@@ -241,7 +327,7 @@
       "url": "https://www.pinterest.com/wexontech/"
     },
     {
-      "label": "Pinterest Help Center — Pin performance and distribution",
+      "label": "Pinterest Help Center \u2014 Pin performance and distribution",
       "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
     }
   ]

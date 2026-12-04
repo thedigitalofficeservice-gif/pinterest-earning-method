@@ -6,7 +6,7 @@
   "meta_title": "Pinterest SEO Checklist: Pre-Publish & Weekly Audit",
   "description": "Tick-box Pinterest SEO checklist: audit setup, keywords, pins, boards and reviews before you publish — every step linked to the guide that teaches it.",
   "excerpt": "A tick-box audit for Pinterest SEO: setup, keywords, pins, boards and reviews — each check linked to the guide that teaches it. Run it before every publish.",
-  "read_mins": 8,
+  "read_mins": 11,
   "sections": [
     {
       "heading": "Quick answer: a two-minute audit, not another guide",
@@ -388,6 +388,67 @@
       ]
     },
     {
+      "heading": "Worked example: auditing one real pin in 15 minutes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Take your highest-impression pin from [Pinterest Analytics](/guides/pinterest-analytics-explained/). Run the checks in order and fix only the first failure: (1) Title contains the exact search phrase a beginner would type? (2) Description first sentence repeats that phrase naturally? (3) Board name matches the topic, not 'My Pins'? (4) Link goes to the specific guide, not the homepage? (5) Landing page headline matches the pin promise? Example outcome: title passed, description failed (hashtags first), board passed, link passed, headline failed. Fix = rewrite description sentence 1, publish one fresh pin with the corrected text, re-measure in 14 days. One fix, one measurement — that is the whole method."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Check",
+            "Pass looks like",
+            "Fail looks like",
+            "Fix time"
+          ],
+          "rows": [
+            [
+              "Title keyword",
+              "Search phrase in first words",
+              "Cute pun, no phrase",
+              "2 min"
+            ],
+            [
+              "Description",
+              "Phrase + benefit in sentence 1",
+              "Hashtags first",
+              "2 min"
+            ],
+            [
+              "Board",
+              "Topic-named, keyword-rich",
+              "'Favourites' / 'Ideas'",
+              "3 min"
+            ],
+            [
+              "Link",
+              "Specific guide URL",
+              "Homepage",
+              "1 min"
+            ],
+            [
+              "Landing page",
+              "Headline = pin promise",
+              "Generic welcome text",
+              "10 min"
+            ]
+          ]
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g4-seo-audit-loop.svg",
+          "alt": "Diagram of the weekly SEO audit loop: check analytics, fix one thing, publish fresh, re-measure",
+          "caption": "Check, fix one thing, publish fresh, re-measure. Repeat weekly. No checklist guarantees rankings."
+        },
+        {
+          "type": "callout",
+          "title": "What this checklist cannot do",
+          "text": "Ticking every box does not guarantee rankings, impressions or income. Pinterest does not publish ranking weights, and search demand varies by niche and season. The checklist removes self-inflicted errors so your results reflect real demand. Judge it by your outbound clicks over 30 days, not by hope."
+        }
+      ]
+    },
+    {
       "heading": "Your first run (15 minutes)",
       "blocks": [
         {
@@ -438,6 +499,10 @@
     {
       "question": "Will ticking every box guarantee rankings or traffic?",
       "answer": "No. The checklist removes fixable misses; it cannot create demand for a topic, speed up Pinterest's testing of a new account, or make people engage. Our account still needed most of a month of daily keyworded pins to move from 142 to 2,183 impressions. Judge on 30-day trends, and treat the checklist as hygiene, not a promise."
+    },
+    {
+      "question": "How many pins should I audit each week?",
+      "answer": "Audit your top 5 by impressions plus any pin with impressions but zero outbound clicks. That is usually 6–10 pins and fits the 15-minute loop. Auditing every old pin wastes time on pins Pinterest has already stopped distributing — publish fresh versions instead."
     }
   ],
   "key_takeaways": [

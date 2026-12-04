@@ -6,7 +6,7 @@
   "meta_title": "Pinterest Analytics Explained: Every Metric",
   "description": "Pinterest Analytics explained in plain language: impressions, pin clicks, outbound clicks, saves and video metrics — with our real screenshots and rates.",
   "excerpt": "Pinterest Analytics has four numbers that matter and a funnel that connects them. Here is what each metric means, what Pinterest hides, and what our real rates look like.",
-  "read_mins": 9,
+  "read_mins": 11,
   "sections": [
     {
       "heading": "Quick answer: four metrics, one funnel",
@@ -108,6 +108,66 @@
       ]
     },
     {
+      "heading": "Worked example: reading our own funnel (25 Nov 2026)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use our published numbers to practise. On 25 Nov 2026, with 36 pins to this website, Pinterest Analytics showed 2,183 impressions, 74 pin clicks and 9 outbound clicks in the last 30 days. Engagement rate was 3.39% and outbound click rate was 0.41%. Read top-down: distribution existed (2,183 shows), curiosity was modest (74 opens), and visits were the narrow step (9). The fix is therefore not 'more impressions at any cost' — it is clearer pin promises and landing pages that match the pin. Compare with 12 Nov: 142 impressions from 15 pins. More fresh pins raised distribution, but the outbound step stayed the bottleneck. See the full record in [our Pinterest results](/guides/our-pinterest-results/)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Metric",
+            "Pinterest definition (summary)",
+            "What low means",
+            "First fix to try"
+          ],
+          "rows": [
+            [
+              "Impressions",
+              "Times pins were on screen",
+              "Pinterest is not distributing",
+              "Fresh pins + clearer keywords — see [Pinterest impressions](/guides/pinterest-impressions/) "
+            ],
+            [
+              "Pin clicks",
+              "Clicks opening the pin in close-up",
+              "Image/title not earning curiosity",
+              "New image + specific title"
+            ],
+            [
+              "Outbound clicks",
+              "Actions leading off Pinterest to your link",
+              "Pin promise and page do not match",
+              "Match landing page headline to pin"
+            ],
+            [
+              "Saves",
+              "Times saved to a board",
+              "Not useful enough to keep",
+              "Checklists, steps, reference value"
+            ],
+            [
+              "Engagement rate",
+              "Engagements divided by impressions",
+              "Seen but ignored",
+              "Fix creative before volume"
+            ]
+          ]
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g4-analytics-diagnosis.svg",
+          "alt": "Diagram: read the Pinterest funnel top-down — impressions, pin clicks, outbound clicks — to find the first weak step",
+          "caption": "Find the first weak step, fix only that, then re-measure. Our rates: 3.39% engagement, 0.41% outbound clicks (25 Nov 2026)."
+        },
+        {
+          "type": "p",
+          "text": "Definitions above summarise Pinterest Help Center — Review Pinterest Analytics (see Sources). Pinterest counts outbound clicks from the date the link was added, which is why adding a link late understates earlier interest. For the distribution side, read [the Pinterest algorithm](/guides/pinterest-algorithm/) and [which pins get clicks](/guides/which-pins-get-clicks/)."
+        }
+      ]
+    },
+    {
       "heading": "Free calculator: your engagement rate and outbound click rate",
       "blocks": [
         {
@@ -175,6 +235,14 @@
     {
       "question": "Can I see which searches found my pins?",
       "answer": "Not directly in Analytics. Use Pinterest Trends and search autocomplete to understand demand, and your pin titles to match it — see [keyword research](/guides/pinterest-keyword-research/)."
+    },
+    {
+      "question": "What is the difference between pin clicks and outbound clicks?",
+      "answer": "Pin clicks open your pin inside Pinterest. Outbound clicks leave Pinterest for your link. Only outbound clicks are website visits. Pinterest defines both separately in Review Pinterest Analytics — never report pin clicks as traffic."
+    },
+    {
+      "question": "Why do my analytics totals not match Google Analytics sessions?",
+      "answer": "They measure different events. Pinterest counts the outbound click; your analytics counts a loaded page, after redirects, consent and ad-blockers. Small gaps are normal. Compare trends month to month, not exact equality. If you have no analytics installed yet, use outbound clicks as your traffic proxy and say so."
     }
   ],
   "key_takeaways": [
@@ -204,6 +272,10 @@
     {
       "label": "Pinterest Help Center — Review Audience Insights",
       "url": "https://help.pinterest.com/en/business/article/audience-insights"
+    },
+    {
+      "label": "Pinterest Help Center — Review Pinterest Analytics (metric definitions)",
+      "url": "https://help.pinterest.com/en-gb/business/article/pinterest-analytics"
     }
   ]
 }

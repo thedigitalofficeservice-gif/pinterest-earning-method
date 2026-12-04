@@ -22,6 +22,35 @@
       ]
     },
     {
+      "heading": "Who this section is for",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This section is for anyone whose pins are not being found. If you publish regularly and impressions stay near zero, the problem is almost never effort — it is that Pinterest cannot match your pins to searches. SEO is the fix, and it is the one skill a beginner fully controls on day one: you cannot control the algorithm's testing period, but you can control the exact words in your titles, descriptions, board names and image text."
+        }
+      ]
+    },
+    {
+      "heading": "Read in this order",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "[Pinterest SEO guide](/guides/pinterest-seo-guide/) — the full system: where keywords go and why each surface matters.",
+            "[Pinterest keyword research](/guides/pinterest-keyword-research/) — the free methods (autocomplete, Trends, related searches) to build your own keyword list.",
+            "[Pinterest SEO checklist](/guides/pinterest-seo-checklist/) — the two-minute audit to run before every publish, once the system is learned.",
+            "Then apply it inside a steady [pin strategy](/guides/pinterest-pin-strategy/) and check the results monthly in [Analytics](/guides/pinterest-analytics-explained/)."
+          ]
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g6-reading-order.svg",
+          "alt": "Diagram showing how to read a topic section: start with the quick-answer guide, then the core system guides, then apply checklists while publishing, then measure in Analytics monthly",
+          "caption": "Read in order once, then use the checklists as a two-minute audit before every publish."
+        }
+      ]
+    },
+    {
       "heading": "Why keywords come before everything else",
       "blocks": [
         {
@@ -73,6 +102,15 @@
           ]
         }
       ]
+    },
+    {
+      "heading": "What keywords changed on our own account",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Our account's first month is the honest version of the SEO story: 142 impressions across 15 pins to this website on 12 November 2026, rising to 2,183 impressions, 74 pin clicks and 9 outbound clicks across 36 pins by 25 November 2026. Keyword-first titles were one of several things that changed in that window — pin count, topics and time changed too — so we do not claim keywords alone caused the rise. What we can say is the mechanism: a pin titled with the exact phrase people search for can be matched to that search, and a pin without searchable words cannot. That is why the routine on this site writes the keyword first, then the hook."
+        }
+      ]
     }
   ],
   "faqs": [
@@ -91,6 +129,14 @@
     {
       "question": "What is a fresh pin?",
       "answer": "A pin Pinterest has not seen before: a new image, or the same link presented with a genuinely new design and title. Fresh pins are what Pinterest's distribution favours; near-identical repeats are not."
+    },
+    {
+      "question": "Where do I find keywords without paid tools?",
+      "answer": "Pinterest itself: the search bar's autocomplete suggestions, the related-search terms shown under results, and Pinterest Trends for demand and seasonality. These are Pinterest's own signals, they are free, and they are the methods our keyword research guide uses."
+    },
+    {
+      "question": "Should I rewrite old pins' titles with better keywords?",
+      "answer": "You can edit a pin's title and description, and fixing a pin with no searchable words is worthwhile. But fresh pins — a genuinely new design and title for the same link — are what Pinterest's distribution favours. Edit the worst offenders, then put your energy into fresh, keyworded pins."
     }
   ],
   "keep_learning": [

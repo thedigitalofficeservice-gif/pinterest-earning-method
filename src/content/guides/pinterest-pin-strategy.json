@@ -6,7 +6,7 @@
   "meta_title": "Pinterest Pin Strategy: How Many Pins & How Often",
   "description": "Pinterest pin strategy for beginners: how many pins per day, why fresh pins beat repeats, batching, and our 3-a-day routine.",
   "excerpt": "How many pins a day? The honest answer: as many fresh pins as you can sustain. Here is the routine behind our numbers, why fresh beats repeated, and how to batch a week of pins.",
-  "read_mins": 8,
+  "read_mins": 10,
   "sections": [
     {
       "heading": "Quick answer: consistency beats volume",
@@ -183,6 +183,61 @@
       ]
     },
     {
+      "heading": "Worked example: one week, three pins a day",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A sustainable beginner week is 21 fresh pins, not 21 repeats. Example for one guide: Monday — problem pin ('Why pins get no views'), Wednesday — checklist pin (same guide, new image and title), Friday — mistake pin (same guide, new angle). Each pin links to the same guide but enters a different search. That is the fresh-pin rule in practice. Plan the angles with [Pinterest keyword research](/guides/pinterest-keyword-research/) and time seasonal angles with [Pinterest Trends](/guides/pinterest-trends-niche-research/)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Day",
+            "Pin angle",
+            "What changes",
+            "What stays the same"
+          ],
+          "rows": [
+            [
+              "Mon",
+              "Problem",
+              "New image, problem title",
+              "Guide URL"
+            ],
+            [
+              "Wed",
+              "Checklist",
+              "New layout, list title",
+              "Guide URL"
+            ],
+            [
+              "Fri",
+              "Mistake",
+              "New hook, warning title",
+              "Guide URL"
+            ],
+            [
+              "Next week",
+              "Result / example",
+              "New proof image",
+              "Guide URL"
+            ]
+          ]
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g4-fresh-vs-repeat.svg",
+          "alt": "Diagram comparing a fresh pin, the same link with a new pin, and re-saving the same pin",
+          "caption": "Fresh creative earns fresh distribution. Re-saving the same pin adds no new signal."
+        },
+        {
+          "type": "callout",
+          "title": "Seasonal lead time — what is actually sourced",
+          "text": "Pinterest's creator guidance advises planning seasonal content 45–60 days in advance and launching 4–6 weeks before big moments. We keep a 45–90 day working window for major holidays to allow production time, but the sourced Pinterest range is 45–60 days for planning. Always check your keyword in Pinterest Trends — last year's climb date beats any generic rule."
+        }
+      ]
+    },
+    {
       "heading": "Boards: fewer, sharper",
       "blocks": [
         {
@@ -225,6 +280,10 @@
     {
       "question": "Should I delete old pins that never got clicks?",
       "answer": "Generally no — pins get placed slowly and some of ours earned first clicks weeks later untouched. Fix future pins; leave the library intact."
+    },
+    {
+      "question": "How many fresh pins per guide is too many?",
+      "answer": "There is no published Pinterest cap per guide. The limit is quality and distinctness: each pin needs a genuinely new image and title angle. If you cannot name the new angle in one phrase, do not publish it — write a new section in the guide instead, then pin that."
     }
   ],
   "key_takeaways": [

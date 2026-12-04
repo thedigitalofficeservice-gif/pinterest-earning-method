@@ -19,6 +19,45 @@
       ]
     },
     {
+      "heading": "The account behind the numbers",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The evidence on this site comes from one real beginner Pinterest account: WEXON, [@wexontech](https://www.pinterest.com/wexontech/). This website was claimed on that account on 11 November 2026, and every pin we publish links to the exact guide it promises — an early mistake, pins linked to the homepage instead, was fixed and is documented in our [mistakes guide](/guides/pinterest-mistakes-to-avoid/). The same account also publishes AliExpress affiliate video pins in a gadget niche, with the affiliate relationship disclosed in every video; that route is explained in the [AliExpress guide](/guides/aliexpress-affiliate-pinterest/) and the [affiliate disclosure guide](/guides/pinterest-affiliate-disclosure/)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Scope (last 30 days at each date)",
+            "12 Nov 2026",
+            "25 Nov 2026"
+          ],
+          "rows": [
+            [
+              "Pins pointing to this website",
+              "15 pins — 142 impressions",
+              "36 pins — 2,183 impressions, 74 pin clicks, 9 outbound clicks"
+            ],
+            [
+              "Whole account, all boards",
+              "—",
+              "10,637 impressions (30 Oct – 29 Nov 2026)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Two scopes, kept separate on purpose: pins to this website are the traffic this site can verify, while the whole-account figure includes every board. The engagement rate on pins to this website was 3.39% and the outbound click rate 0.41% in the 30 days to 25 November 2026. The full dated record, with screenshots, is on [Our Pinterest Results](/guides/our-pinterest-results/) — small numbers, honestly labelled, because that is what a first month actually looks like."
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g6-about-evidence-loop.svg",
+          "alt": "Diagram of the five-step method behind every guide: read primary sources, publish fresh pins, measure in Analytics, publish the numbers, update the guides",
+          "caption": "The loop behind every guide here: primary sources first, our own analytics second, published numbers third."
+        }
+      ]
+    },
+    {
       "heading": "Who is responsible for this site",
       "blocks": [
         {
@@ -69,6 +108,24 @@
       ]
     },
     {
+      "heading": "What this site does not do",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "It does not sell courses, coaching or paid placements — the site is free to read and recommendations are editorial.",
+            "It does not publish income screenshots or earnings claims, because the account behind it is still at the traffic-building stage.",
+            "It does not copy other blogs' numbers. If a figure is not from our own account or an official source we cite, it does not appear.",
+            "It does not review individual readers' accounts — the [Contact page](/contact/) explains what we can and cannot help with."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "We also publish one short video per guide on our YouTube channel, so every written guide has a spoken version of the same steps. The video says what the guide says; where a platform rule changes, the written guide is updated first and its 'Last reviewed' date changes with it."
+        }
+      ]
+    },
+    {
       "heading": "How content is reviewed and updated",
       "blocks": [
         {
@@ -97,6 +154,10 @@
         {
           "type": "p",
           "text": "Beginners who want one clear starting point, and growing creators, bloggers and small businesses who want Pinterest to become a serious traffic channel. Our content is written for an international, English-speaking audience, with examples relevant to the US, UK, Canada, Australia and worldwide."
+        },
+        {
+          "type": "p",
+          "text": "If you are starting from zero, begin with the [Start Here roadmap](/start-here/) — it puts the guides in order for your first 90 days. If you already publish, go straight to the topic you are stuck on: [growth](/pinterest-growth/), [SEO and keywords](/pinterest-seo/), [analytics](/pinterest-analytics/), [strategy and setup](/pinterest-strategy/) or [earning routes](/pinterest-earning/). Every section opens with a quick answer and a reading order, so you can start at the exact step you need."
         }
       ]
     }

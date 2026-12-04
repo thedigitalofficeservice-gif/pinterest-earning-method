@@ -5,15 +5,67 @@
   "title": "AliExpress Affiliate (Portals) on Pinterest: Signup and Workflow",
   "meta_title": "AliExpress Affiliate on Pinterest: Portals Guide",
   "description": "AliExpress affiliate marketing on Pinterest: the Portals signup process, the ~30-day cookie, and a gadget-pin workflow for visual searches.",
-  "excerpt": "AliExpress Portals suits Pinterest's visual, gadget-friendly searches — and its longer cookie forgives slow decisions. Here is the signup process and the workflow, honestly.",
-  "read_mins": 8,
+  "excerpt": "AliExpress Portals suits Pinterest's visual, gadget-friendly searches. Here is the signup process, the product checks that keep pins honest, and what Portals does — and does not — publish about cookies and commissions.",
+  "read_mins": 13,
   "sections": [
     {
-      "heading": "Quick answer: a good fit for visual, low-price niches",
+      "heading": "Quick answer: a good fit for visual, low-price niches — with eyes open",
       "blocks": [
         {
           "type": "p",
-          "text": "AliExpress's affiliate program (Portals) fits Pinterest niches built on visual, low-price, problem-solving products — kitchen tools, home gadgets, organisers, lights. Its cookie runs around 30 days (check the current figure in Portals), which suits Pinterest's save-now-buy-later behaviour far better than a 24-hour cookie. Our own product pins are gadget pins for exactly this reason: the searches exist, the products photograph well, and the cookie window forgives slow decisions. This guide covers signup, link workflow and the honesty rules that matter with marketplace products."
+          "text": "AliExpress's affiliate program (Portals) fits Pinterest niches built on visual, low-price, problem-solving products — kitchen tools, home gadgets, organisers, lights. The fit is about the products, not about a magic cookie: Portals' public pages state the catalogue size (120M+ affiliate products) and headline commission (up to 9% basic, up to 90% for Hot Products), but they do not publish a cookie length outside the login. This guide therefore does not plan around any cookie number quoted in blogs. Read the current cookie and category rates inside your own Portals account, and judge the program on your own dashboard: clicks, completed orders, and earnings per hundred outbound clicks."
+        },
+        {
+          "type": "callout",
+          "title": "Read this before you rely on any cookie figure",
+          "text": "You will see confident cookie numbers for AliExpress in third-party guides. They disagree with each other, and Portals itself does not state a length on its public pages. Treat every outside number as unverified. The only figure that matters is the one shown in your Portals account and program terms at the time you promote."
+        },
+        {
+          "type": "p",
+          "text": "Our own product pins are gadget pins for a simple reason: the searches exist on Pinterest, the products photograph well, and a single image can explain the benefit. That does not make every gadget pin profitable. Marketplace listings change, shipping can take weeks, and quality varies by seller — so the workflow below puts product checks and honest pages ahead of pin volume. If you are new to affiliate rules in general, read the [affiliate overview](/guides/pinterest-affiliate-marketing-guide/) and the [disclosure guide](/guides/pinterest-affiliate-disclosure/) first; they cover the Pinterest and regulator rules this guide assumes."
+        }
+      ]
+    },
+    {
+      "heading": "What Portals is, in its own terms",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Portals is AliExpress's direct affiliate program. In its own description, publishers choose products, generate tracking links, promote them, and earn commission on orders shoppers place after clicking. Anyone with an online presence and some traffic can apply; there is no Pinterest follower minimum imposed by Portals. The public page lists the channels it expects — influencers, content and blog sites, coupon and deal sites, price-comparison and cashback sites, chat groups, and networks — which tells you Pinterest pins driving traffic to your own pages sit squarely inside the intended use. What the public page does not give you is a category rate table or a cookie length; both live behind the login and in the program terms, and both can change."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Question",
+            "What Portals publishes publicly",
+            "What you must check inside your account"
+          ],
+          "rows": [
+            [
+              "Catalogue",
+              "120M+ affiliate products (as of 2026, per Portals)",
+              "Whether your specific product is commissionable"
+            ],
+            [
+              "Headline commission",
+              "Up to 9% basic; up to 90% for Hot Products",
+              "The rate for your product's category today"
+            ],
+            [
+              "Cookie / attribution window",
+              "Not stated on public pages",
+              "The current window in your terms and reports"
+            ],
+            [
+              "Payout",
+              "Commission on orders you bring (per Portals)",
+              "Thresholds, validation and payment method for your country"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "That split — public headlines, private specifics — is the single most important thing to understand about this program. A guide that prints a precise cookie or a precise category rate without showing you where to verify it is guessing. This guide prints neither, on purpose."
         }
       ]
     },
@@ -23,12 +75,16 @@
         {
           "type": "ol",
           "items": [
-            "Go to [AliExpress Portals](https://portals.aliexpress.com/) and register for the affiliate program with the account details requested.",
-            "Complete your profile and payment information as prompted; follow the current instructions in Portals for your country.",
-            "Read the program terms inside Portals — cookie duration, commission structure by category, and any traffic-source rules. Terms change; Portals is the authority.",
-            "Generate your first tracked links with the Portals link tools and test one end-to-end (click it yourself, confirm it lands correctly).",
-            "Check the reports view so you know where clicks and orders will appear before you need them."
+            "Go to [AliExpress Portals](https://portals.aliexpress.com/) and register for the affiliate program with the account details requested. If you already have an AliExpress account, sign in with it; otherwise create one first, as Portals directs.",
+            "Complete your profile and payment information as prompted, following the current instructions in Portals for your country. Do not use details you cannot keep consistent — payout identity mismatches are a common beginner stall.",
+            "Read the program terms inside Portals before you promote anything: attribution window, commission by category, order validation, and any traffic-source rules. Terms change; Portals is the authority, not any guide (including this one).",
+            "Generate your first tracked links with the Portals link tools and test one end-to-end: click it yourself, confirm it lands on the correct product, and confirm the click appears where reports say it should.",
+            "Open the reports view and learn where clicks, orders and commission appear before you need them. If you cannot find a test click in reports, stop and fix that before pinning at volume."
           ]
+        },
+        {
+          "type": "p",
+          "text": "Keep a simple record from day one: date joined, where you read the current terms, and where reports live. When rates or windows change later — and marketplace programs do change them — that record is how you notice, instead of discovering months later that a pin was built on an old assumption."
         }
       ]
     },
@@ -44,11 +100,36 @@
         {
           "type": "ol",
           "items": [
-            "Pick products that solve a visible problem and photograph clearly — the pin has to explain itself at thumbnail size.",
-            "Create a page on your own site for the product or roundup (honest description, who it's for, shipping-time reality), with your Portals link and clear affiliate disclosure. Direct pin links are possible where terms allow, but your own page gives you control and measurement.",
-            "Make fresh pins per product angle: the problem, the before/after, the use case — distinct keyword titles each time.",
-            "Link pins to your page. Track outbound clicks in Pinterest Analytics, orders in Portals.",
-            "Retire products whose pages change, prices jump or quality complaints appear. Marketplace listings churn; your pins shouldn't outlive their accuracy."
+            "Pick products that solve a visible problem and photograph clearly — the pin has to explain itself at thumbnail size. Validate demand first with [keyword research](/guides/pinterest-keyword-research/): if nobody searches for the problem on Pinterest, the pin has no audience.",
+            "Create a page on your own site for the product or roundup (honest description, who it is for, shipping-time reality), with your Portals link and clear affiliate disclosure. Direct pin links are possible where terms allow, but your own page gives you control, measurement, and a place to correct the record when a listing changes.",
+            "Make fresh pins per product angle: the problem, the before/after, the use case — distinct keyword titles each time. Follow the [pin strategy](/guides/pinterest-pin-strategy/) rule: a new design plus a distinct title is a new ranking candidate; a re-saved copy is not.",
+            "Link pins to your page. Track outbound clicks in Pinterest Analytics and orders in Portals, on the same monthly rhythm. The two dashboards answer different questions — Pinterest tells you whether the pin sent anyone; Portals tells you whether anyone bought.",
+            "Retire products whose pages change, prices jump or quality complaints appear. Marketplace listings churn; your pins should not outlive their accuracy. Retiring means updating or removing the page and stopping new pins, not quietly leaving a misleading pin to keep earning clicks."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Before you pin: the 5 product checks",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/g1-aliexpress-checklist.svg",
+          "alt": "Checklist diagram: before pinning an AliExpress product, check it solves a visible problem, can be explained honestly, the listing is complete, shipping reality is stated, and disclosure is in place.",
+          "caption": "Run all five checks before a product earns a pin. A product that fails one check is not a pin yet — it is a note to revisit."
+        },
+        {
+          "type": "p",
+          "text": "Most AliExpress-on-Pinterest failures are product-selection failures, not pin-design failures. A pin cannot rescue a product whose benefit needs a paragraph to explain, whose listing photos are unclear, or whose delivery time will anger the buyer. Worked example: a foldable kitchen organiser that visibly creates counter space passes check 1 (the before/after is obvious), check 2 (one page can state dimensions, materials as listed, and limits), and check 3 if the listing shows clear photos and reviews. A generic electronic gadget with stock photos, no dimensions, and a title stuffed with unrelated keywords fails checks 2 and 3 — however good the pin design, skip it until the listing improves or choose a better-documented equivalent."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Visible problem: can a stranger understand the benefit from the image alone, at phone size?",
+            "Honest page: can you describe what it is, who it suits, and what it does not do — without copying seller hype?",
+            "Complete listing: clear photos, a real description, and review history you can read. Thin listings make thin pins.",
+            "Shipping stated: delivery can take weeks. Say so on your page, before the buy button.",
+            "Disclosure ready: plain-language disclosure on the pin and the page, placed where the reader sees it before clicking. See the [disclosure guide](/guides/pinterest-affiliate-disclosure/) for wording and placement."
           ]
         }
       ]
@@ -59,20 +140,28 @@
         {
           "type": "ul",
           "items": [
-            "Shipping times: AliExpress delivery can take weeks. Say so on your page; a surprised buyer is a refund and a lost commission.",
-            "Prices change constantly. Don't print prices on pins; let the product page show the current figure.",
-            "Quality varies by seller. Pin products with clear photos, detailed descriptions and review history — and describe them as what they are, not as premium brands.",
-            "Disclose affiliate links on pins and pages, every time, per Pinterest policy and regulator guidance."
+            "Shipping times: AliExpress delivery can take weeks. Say so on your page; a surprised buyer is a refund and a lost commission — and a reader who never trusts your next pin.",
+            "Prices change constantly. Do not print prices on pins; let the product page show the current figure. A stale price on a pin is a broken promise Pinterest cannot update for you.",
+            "Quality varies by seller. Pin products with clear photos, detailed descriptions and review history — and describe them as what they are, not as premium brands. If you have not used the product, do not write as if you have.",
+            "Disclose affiliate links on pins and pages, every time, in plain words a reader understands before the click. Pinterest's affiliate guidelines require transparency about the commercial nature of content and how links behave; regulator guidance requires disclosure to be clear and hard to miss. 'Affiliate link' alone, buried at the bottom, meets neither standard well."
           ]
+        },
+        {
+          "type": "p",
+          "text": "Pinterest's own affiliate guidelines add three constraints beginners miss: operate one authentic account, make affiliate content original and genuinely useful, and use affiliate links in moderation — creating affiliate pins repetitively or in large volumes is named as behaviour to avoid. That is a direct argument for the page-first workflow above: fewer, better-documented products with fresh pins, rather than hundreds of thin product pins. Our [affiliate disclosure page](/affiliate-disclosure/) shows how this site handles its own disclosures."
         }
       ]
     },
     {
-      "heading": "Cookie and commission reality",
+      "heading": "Cookie and commission reality — without invented numbers",
       "blocks": [
         {
           "type": "p",
-          "text": "Portals' cookie is around 30 days (confirm the current figure in your account), so a saved pin can still earn weeks later — a genuine advantage on Pinterest, where saves are 'buy later' behaviour. Commission rates vary by product category and change over time; Portals shows current rates per category, and this guide deliberately prints none — a rate quoted here would be stale within months. Judge the program on your own dashboard: clicks, orders, and effective earnings per hundred outbound clicks."
+          "text": "Here is what can be said honestly. Portals' public pages promise commission on orders you bring, with headline rates up to 9% basic and up to 90% for Hot Products. They do not publish a cookie length or a full category table. Third-party guides fill that gap with numbers that contradict each other — which is itself evidence that the figure changes, varies by route (direct Portals versus networks), or both. The safe operating rule is therefore: assume a short, changeable attribution window until your own account proves otherwise; design pins and pages to earn the click and the order promptly; and never build a content plan that only works if a long window holds."
+        },
+        {
+          "type": "p",
+          "text": "Judge the program the way you would judge any affiliate program: on your own dashboard, over months. Track outbound clicks from Pinterest, orders and validated commission in Portals, and the ratio between them. A product with many outbound clicks and no orders is telling you something — price, shipping, trust, or listing quality — that no commission headline can fix. A product with steady orders at a modest rate is worth more than a headline rate you never actually earn. Our [results page](/guides/our-pinterest-results/) shows the Pinterest side of that measurement for this site's own account; your Portals dashboard is the other half."
         }
       ]
     },
@@ -80,8 +169,61 @@
       "heading": "Amazon vs AliExpress for Pinterest",
       "blocks": [
         {
+          "type": "table",
+          "headers": [
+            "",
+            "Amazon Associates",
+            "AliExpress Portals"
+          ],
+          "rows": [
+            [
+              "Best for on Pinterest",
+              "Trust-and-speed products; buyers who want fast delivery",
+              "Visual, low-price finds where the product is the content"
+            ],
+            [
+              "Attribution window",
+              "24-hour cart window (items carted in window can still convert later)",
+              "Not published publicly — read it in your Portals terms"
+            ],
+            [
+              "Catalogue risk",
+              "Stable listings; strict program rules",
+              "Listing churn; quality varies by seller — vet every product"
+            ],
+            [
+              "Safe route",
+              "Via your own website ([Amazon guide](/guides/amazon-associates-pinterest/))",
+              "Via your own page with disclosure; Portals link tools only"
+            ],
+            [
+              "Beginner trap",
+              "Assuming any click counts — the window is short",
+              "Assuming a blog-quoted cookie or rate still holds"
+            ]
+          ]
+        },
+        {
           "type": "p",
-          "text": "Amazon: trusted catalogue, fast shipping, ~24-hour cookie, strict traffic-source rules — best via your own website ([Amazon guide](/guides/amazon-associates-pinterest/)). AliExpress: visual low-price finds, ~30-day cookie, slower shipping, listing churn — best for gadget/home niches where the product is the content. Many Pinterest affiliates run both: Amazon for trust-and-speed products, AliExpress for visual finds. The [affiliate overview](/guides/pinterest-affiliate-marketing-guide/) compares the wider field."
+          "text": "Many Pinterest affiliates run both: Amazon for trust-and-speed products, AliExpress for visual finds. That only works if each program's rules are followed separately — disclosure, link handling, and traffic sources differ. The [affiliate overview](/guides/pinterest-affiliate-marketing-guide/) compares the wider field, and the [without-a-blog guide](/guides/make-money-on-pinterest-without-a-blog/) explains when direct links are and are not the right choice. Start with one program, one niche, and the five checks above; add the second program only when the first is measurable."
+        }
+      ]
+    },
+    {
+      "heading": "Monthly maintenance: the unglamorous step that protects you",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Re-open every live product page: does the listing still exist, match your description, and show the same product? Fix or retire anything that drifted.",
+            "Compare Pinterest outbound clicks with Portals orders per product. Investigate high-click, zero-order products first — they are where trust is being spent without return.",
+            "Re-read the current Portals terms and rates for your categories. Note the date you checked; if a rate or window changed, update your pages' assumptions, not just your hopes.",
+            "Check every pin link still lands correctly. Broken or redirected destinations waste the clicks your pins earned and undermine the quality signal Pinterest uses in distribution."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Fifteen minutes a month is enough at beginner scale. Skipping it is how a tidy gadget board quietly becomes a board of dead listings and stale claims — the exact pattern that reads as low-value content to both readers and reviewers."
         }
       ]
     }
@@ -89,44 +231,64 @@
   "faqs": [
     {
       "question": "How long is the AliExpress affiliate cookie?",
-      "answer": "Around 30 days — confirm the current figure in Portals, as terms change. It's substantially longer than Amazon's ~24 hours, which suits save-now-buy-later Pinterest behaviour."
+      "answer": "Portals does not publish a cookie length on its public pages, and third-party guides disagree — so do not plan around any outside number. Read the current attribution window inside your Portals account and program terms, and assume it can change. This guide previously repeated a commonly quoted figure; it has been removed as unverifiable."
     },
     {
       "question": "Can I pin AliExpress affiliate links directly?",
-      "answer": "Pinterest allows affiliate links with disclosure; Portals' own terms govern its links. We recommend pins → your own page → Portals links for control and measurement. Check current Portals terms before pinning."
+      "answer": "Pinterest allows affiliate links with disclosure, and Portals' own terms govern its links. We recommend pins → your own page → Portals links for control, honest context (shipping, limits), and measurement. Check current Portals terms before pinning, use Portals' link tools, and never hide the link behind a shortener."
     },
     {
       "question": "What products work best from AliExpress on Pinterest?",
-      "answer": "Visual problem-solvers: kitchen tools, organisers, lighting, small gadgets — products whose value is obvious in one image. Our top pin-click earners are exactly this category."
+      "answer": "Visual problem-solvers whose value is obvious in one image: kitchen tools, organisers, lighting, small gadgets. Run the five checks in this guide first — visible problem, honest page, complete listing, shipping stated, disclosure ready. A product that fails a check should not be pinned yet."
     },
     {
       "question": "Are AliExpress commissions reliable?",
-      "answer": "Commissions depend on completed, non-refunded orders and current category rates in Portals. Judge on your own dashboard over months, not on advertised maximums."
+      "answer": "Commissions depend on completed, validated orders and the current category rates in your Portals account. Portals' public headline is up to 9% basic (up to 90% for Hot Products), but your earned rate is whatever your dashboard shows over months. Judge on validated commission per hundred outbound clicks, not on advertised maximums."
+    },
+    {
+      "question": "Do I need a website to use Portals on Pinterest?",
+      "answer": "Portals accepts publishers with an online presence and traffic; Pinterest does not require a website for an affiliate link. A website is still strongly recommended: it gives you a place for honest descriptions, shipping warnings, disclosure, and corrections when listings change — and it is the destination Pinterest distribution rewards when pin and page match."
+    },
+    {
+      "question": "What disclosure wording should I use?",
+      "answer": "Plain words, before the click, on both pin and page — for example, that you earn a commission if the reader buys through your links, at no extra cost to them. Pinterest requires transparency about commercial content and link behaviour; regulator guidance requires disclosure to be clear and hard to miss. See our [disclosure guide](/guides/pinterest-affiliate-disclosure/) for placement examples."
+    },
+    {
+      "question": "Why do my AliExpress pins get clicks but no orders?",
+      "answer": "Work the chain in order: does the pin promise match the page, does the page state shipping time and limits honestly, does the listing still match your description, and is the price still sensible? High clicks with zero orders usually mean the pin did its job and something after the click — shipping surprise, price jump, thin listing — undid it."
     }
   ],
   "key_takeaways": [
-    "Portals fits visual, low-price niches; ~30-day cookie suits Pinterest's save-later behaviour.",
-    "Signup via portals.aliexpress.com; read current terms there — rates and cookies change.",
-    "Workflow: product page on your site (with disclosure) → fresh pins → track both dashboards.",
-    "Honesty rules: shipping times, changing prices, variable quality — say so on the page.",
-    "Run Amazon and AliExpress side by side if your niche supports both."
+    "Portals fits visual, low-price niches — judge it on your dashboard, not on blog-quoted cookies or rates.",
+    "Portals publishes headlines (up to 9% basic, up to 90% Hot Products) but no public cookie length; verify inside your account.",
+    "Workflow: vetted product page on your site (with disclosure) → fresh pins → track Pinterest and Portals monthly.",
+    "Five checks before pinning: visible problem, honest page, complete listing, shipping stated, disclosure ready.",
+    "Pinterest affiliate rules: one authentic account, original useful content, links in moderation — quality over volume."
   ],
   "sources": [
     {
-      "label": "AliExpress Portals",
+      "label": "AliExpress Portals — official program page",
       "url": "https://portals.aliexpress.com/"
     },
     {
-      "label": "FTC Endorsement Guides",
+      "label": "Pinterest Commercial and Branded Content Guidelines (affiliate rules)",
+      "url": "https://policy.pinterest.com/en/commercial-and-branded-content-guidelines"
+    },
+    {
+      "label": "FTC — Disclosures 101 for Social Media Influencers",
       "url": "https://www.ftc.gov/influencers"
     },
     {
-      "label": "Pinterest Help Center",
-      "url": "https://help.pinterest.com/"
+      "label": "FTC Endorsement Guides — What People Are Asking",
+      "url": "https://www.ftc.gov/tips-advice/business-center/guidance/ftcs-endorsement-guides-what-people-are-asking"
     },
     {
-      "label": "Pinterest Commercial and Branded Content Guidelines",
-      "url": "https://policy.pinterest.com/en/commercial-and-branded-content-guidelines"
+      "label": "Pinterest Help Center — Pin performance and distribution",
+      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+    },
+    {
+      "label": "Amazon Associates",
+      "url": "https://affiliate-program.amazon.com/"
     }
   ]
 }

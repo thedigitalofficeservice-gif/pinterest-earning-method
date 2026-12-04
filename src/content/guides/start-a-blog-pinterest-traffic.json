@@ -6,7 +6,7 @@
   "meta_title": "How to Get Traffic From Pinterest to Your Site",
   "description": "How to get traffic from Pinterest to your website: the 4-step chain from discovery to visit, exact-page linking, and our real conversion rates at every step.",
   "excerpt": "Pinterest traffic is a chain of four steps, and most beginners lose people at the last one. Here is the chain, our real rates at each step, and how to strengthen the weakest link.",
-  "read_mins": 9,
+  "read_mins": 7,
   "sections": [
     {
       "heading": "Quick answer: traffic is a chain, fix the weakest link",
@@ -69,6 +69,61 @@
       ]
     },
     {
+      "heading": "Worked example: reading our own chain like a diagnostic",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/g2-traffic-diagnosis.svg",
+          "alt": "Diagnostic flow diagram: impressions near zero means a discovery problem; low pin clicks mean packaging; low outbound clicks mean destination; visits with no next step mean landing page. Baseline 2,183 impressions, 74 pin clicks, 9 outbound clicks in 30 days to 25 November 2026.",
+          "caption": "Diagnose by symptom. Each weak step has a different fix — applying the wrong fix wastes a month."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Symptom in Analytics",
+            "Weak step",
+            "First fix to try",
+            "Guide that goes deeper"
+          ],
+          "rows": [
+            [
+              "Impressions near zero after weeks of pinning",
+              "Discovery",
+              "Check keyword match in titles, descriptions and board names; confirm the niche has searches",
+              "Impressions guide and SEO guide (linked below)"
+            ],
+            [
+              "Impressions growing, pin clicks flat",
+              "Open",
+              "Redesign the pin face: one clear promise, readable text, vertical 2:3",
+              "Pin strategy guide"
+            ],
+            [
+              "Pin clicks healthy, outbound clicks near zero",
+              "Outbound",
+              "Link to the exact promised page, not the homepage; align page title with pin title",
+              "Which pins get clicks"
+            ],
+            [
+              "Outbound clicks arriving, visits end immediately",
+              "Visit",
+              "Deliver the promised answer in the first screen; add one obvious next step",
+              "Start Here path on this site"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Our own numbers, read this way: 2,183 impressions → 74 pin clicks (3.39%) → 9 outbound clicks (0.41% of impressions) across 36 pins in the 30 days to 25 November 2026. Discovery was working — impressions had grown from 142 across 15 pins on 12 November 2026 — so the weakest link was the outbound step, and that is where our fixes went: exact-page links instead of homepage links, and page titles matched to pin promises. That is the whole method: measure all three rates, fix the lowest one, re-measure next month. The [analytics explained guide](/guides/pinterest-analytics-explained/) shows where each number lives, [why pins get no views](/guides/why-pins-get-no-views/) covers the discovery end, and [which pins get clicks](/guides/which-pins-get-clicks/) covers the packaging end."
+        },
+        {
+          "type": "callout",
+          "title": "One month, one fix",
+          "text": "Changing titles, images and destinations all at once makes the next month's numbers unreadable. Pick the weakest step, change one thing across a set of fresh pins, and compare rates — not raw totals, which grow with pin count anyway."
+        }
+      ]
+    },
+    {
       "heading": "The traffic checklist",
       "blocks": [
         {
@@ -122,7 +177,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "We publish one short video per guide on our YouTube channel. This is the one for this guide."
+          "text": "If you prefer to hear the chain explained, this is the video for this guide — the diagnostic table above is the written tool."
         },
         {
           "type": "video",
@@ -149,6 +204,14 @@
     {
       "question": "How many pins does one page need?",
       "answer": "Several fresh designs over time, each with its own keyword angle — not dozens at once. Spread them across weeks so each gets its own test audience."
+    },
+    {
+      "question": "What pin-click and outbound rates should a beginner expect?",
+      "answer": "There is no published Pinterest benchmark to aim at, and this guide will not invent one. Use your own trend: our first month ran at a 3.39% pin-click rate and 0.41% outbound rate. If your rates rise month to month while impressions grow, the chain is strengthening; compare yourself to your baseline, not to screenshots in other guides."
+    },
+    {
+      "question": "Should every pin link to a different page?",
+      "answer": "Every pin should link to the page that keeps its specific promise. Several pins with different keyword angles can link to the same strong page over time. What breaks the chain is linking many different promises to one generic homepage."
     }
   ],
   "key_takeaways": [

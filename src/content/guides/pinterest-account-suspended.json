@@ -6,14 +6,14 @@
   "meta_title": "Pinterest Account Suspended: What to Do",
   "description": "Pinterest account suspended or deactivated? Diagnose what happened, use the official appeal routes, and fix the root cause.",
   "excerpt": "A suspension shows up at login, not in your analytics. Here is how to tell suspension from a login block, the appeal routes Pinterest actually names, and the spam rules behind most of it.",
-  "read_mins": 9,
+  "read_mins": 15,
   "sections": [
     {
-      "heading": "Quick answer: read the notice, then appeal once — properly",
+      "heading": "Quick answer: read the notice, then appeal once \u2014 properly",
       "blocks": [
         {
           "type": "p",
-          "text": "If your Pinterest account is suspended, you will know at login: Pinterest's Help Center says a deactivated account shows a deactivation notice when you try to log in, and its login help says a suspended account shows an error message. Pinterest uses both words — the Help article is titled 'Account deactivation', the login article says 'We've suspended your account' — for the same situation: you cannot get in, and your pins and boards are no longer available. The fix runs through Pinterest's own appeal routes only: the one-click appeal link in the enforcement notice email, the Help Center, or in-product. Pinterest publishes no appeal timeline — its Help page says only that once you send a request, it will take a look and get back to you — so any page promising your account back in a set number of hours is guessing. One honest note before the detail: our own account has never been suspended, so this guide is built from Pinterest's published rules, not from recovery experience. Where Pinterest does not publish a number, we say so. Prevention — the mistakes that stall accounts without any policy action — is covered in [12 Pinterest mistakes beginners make](/guides/pinterest-mistakes-to-avoid/); this page covers suspension and the appeal itself."
+          "text": "If your Pinterest account is suspended, you will know at login: Pinterest's Help Center says a deactivated account shows a deactivation notice when you try to log in, and its login help says a suspended account shows an error message. Pinterest uses both words \u2014 the Help article is titled 'Account deactivation', the login article says 'We've suspended your account' \u2014 for the same situation: you cannot get in, and your pins and boards are no longer available. The fix runs through Pinterest's own appeal routes only: the one-click appeal link in the enforcement notice email, the Help Center, or in-product. Pinterest publishes no appeal timeline \u2014 its Help page says only that once you send a request, it will take a look and get back to you \u2014 so any page promising your account back in a set number of hours is guessing. One honest note before the detail: our own account has never been suspended, so this guide is built from Pinterest's published rules, not from recovery experience. Where Pinterest does not publish a number, we say so. Prevention \u2014 the mistakes that stall accounts without any policy action \u2014 is covered in [12 Pinterest mistakes beginners make](/guides/pinterest-mistakes-to-avoid/); this page covers suspension and the appeal itself."
         }
       ]
     },
@@ -55,7 +55,7 @@
             [
               "Logged out everywhere, password reset by Pinterest, email about strange activity",
               "Account protection: Pinterest reset your password after noticing strange activity",
-              "Reset your password and log back in — this is security, not a suspension"
+              "Reset your password and log back in \u2014 this is security, not a suspension"
             ],
             [
               "Pins or boards missing, account looks empty or different",
@@ -64,14 +64,14 @@
             ],
             [
               "Impressions low, but login and pins are fine",
-              "Not a suspension — ordinary low distribution",
+              "Not a suspension \u2014 ordinary low distribution",
               "See [why pins get no views](/guides/why-pins-get-no-views/) and the shadowban section of the [mistakes guide](/guides/pinterest-mistakes-to-avoid/)"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "The dividing line is simple: a suspension is an account state you meet at the login screen. Low impressions, slow distribution and missing search placement are content problems — frustrating, but fixable with the boring work in the [growth roadmap](/guides/how-to-grow-on-pinterest/), and not something an appeal will change."
+          "text": "The dividing line is simple: a suspension is an account state you meet at the login screen. Low impressions, slow distribution and missing search placement are content problems \u2014 frustrating, but fixable with the boring work in the [growth roadmap](/guides/how-to-grow-on-pinterest/), and not something an appeal will change."
         }
       ]
     },
@@ -80,24 +80,24 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Pinterest's Account deactivation article names four areas: Pinner Safety (for example hateful speech, pornography, graphic imagery and misinformation), account security (including impersonation and third-party logins), spam, and intellectual property. Deactivation can follow a single violation or repeat violations, and Pinterest says it finds them through both automated processes and human review. The Terms of Service put it in legal words: Pinterest may terminate or suspend your right to access or use Pinterest for any violation of the Terms, will provide written notice where appropriate, and you may appeal a decision you think was made in error. For anyone growing an account for traffic or income, the relevant area is almost always spam — so here is what Pinterest's Community Guidelines actually list under Spam."
+          "text": "Pinterest's Account deactivation article names four areas: Pinner Safety (for example hateful speech, pornography, graphic imagery and misinformation), account security (including impersonation and third-party logins), spam, and intellectual property. Deactivation can follow a single violation or repeat violations, and Pinterest says it finds them through both automated processes and human review. The Terms of Service put it in legal words: Pinterest may terminate or suspend your right to access or use Pinterest for any violation of the Terms, will provide written notice where appropriate, and you may appeal a decision you think was made in error. For anyone growing an account for traffic or income, the relevant area is almost always spam \u2014 so here is what Pinterest's Community Guidelines actually list under Spam."
         },
         {
           "type": "ul",
           "items": [
-            "Automation Pinterest has not explicitly approved, including unauthorized services that automatically perform actions on your behalf. Approved partner tools are listed on Pinterest's Partners website.",
-            "Accounts that aren't authentic, accounts created en masse, or new accounts created for the purpose of violating the guidelines.",
-            "Content that is repetitive, deceptive, or irrelevant in an attempt to make money — and, in general, making money from Pinners or their traffic in ways that are misleading, detract from the experience, or don't add value.",
-            "Links to websites that are unsafe, deceptive, untrustworthy, unoriginal, or that facilitate or encourage spam. Websites should have original content that adds unique value.",
-            "Repeated, unsolicited messages, especially commercial or deceptive ones; repetitive or irrelevant comments.",
-            "Operating multiple accounts or coordinating with other people to manipulate the platform.",
-            "Unscrupulous tactics to improperly influence distribution, clicks or other metrics: buying or selling engagement, 'stuffing' irrelevant keywords, generating inauthentic traffic, or redirecting existing Pins to new destinations.",
-            "Evading the anti-spam systems — for example using redirection to link to a site not permitted on Pinterest. Links should follow a 'no surprises' principle: Pinners should be able to anticipate where a link takes them. Links with excessive or deceptive redirection, and shortener services abused for spam, may be blocked."
+            "Automation Pinterest has not explicitly approved \u2014 unauthorized services that act on your behalf. Approved partners are listed on Pinterest's Partners website.",
+            "Inauthentic accounts, accounts created en masse, or new accounts created to violate the guidelines.",
+            "Content that is repetitive, deceptive or irrelevant in an attempt to make money \u2014 and making money from Pinners or their traffic in misleading ways that don't add value.",
+            "Links to unsafe, deceptive, untrustworthy or unoriginal websites, or sites that facilitate spam. Websites should have original content that adds unique value.",
+            "Repeated unsolicited messages (especially commercial or deceptive ones) and repetitive or irrelevant comments.",
+            "Multiple accounts, or coordinating with others, to manipulate the platform.",
+            "Tactics that improperly influence distribution, clicks or metrics: buying or selling engagement, stuffing irrelevant keywords, generating inauthentic traffic, or redirecting existing Pins to new destinations.",
+            "Evading the anti-spam systems, such as using redirection to reach a site not permitted on Pinterest. Links follow a 'no surprises' principle: excessive or deceptive redirection, and shortener services abused for spam, may be blocked."
           ]
         },
         {
           "type": "p",
-          "text": "Affiliate pinning has its own layer in the same guidelines: follow the paid partnership rules (clear disclosure of the commercial nature of your content), operate generally one authentic account, keep affiliate content original and adding unique value, be transparent about your links, and do not create affiliate Pins repetitively or in large volumes. Pinterest states plainly that it may remove, limit or block the distribution of content or accounts that violate the Affiliate Guidelines. The full disclosure mechanics are in the [affiliate disclosure guide](/guides/pinterest-affiliate-disclosure/). Two numbers Pinterest does not publish: how many violations trigger a deactivation, and a 'safe' number of pins per day. The rules are written about behaviour — repetitive, deceptive, automated, manipulative — not about counts. A page that gives you a strike count or a magic daily pin limit is inventing it."
+          "text": "Affiliate pinning has its own layer in the same guidelines: follow the paid partnership rules (clear disclosure of the commercial nature of your content), operate generally one authentic account, keep affiliate content original and adding unique value, be transparent about your links, and do not create affiliate Pins repetitively or in large volumes. Pinterest states plainly that it may remove, limit or block the distribution of content or accounts that violate the Affiliate Guidelines. The full disclosure mechanics are in the [affiliate disclosure guide](/guides/pinterest-affiliate-disclosure/). Two numbers Pinterest does not publish: how many violations trigger a deactivation, and a 'safe' number of pins per day. The rules are written about behaviour \u2014 repetitive, deceptive, automated, manipulative \u2014 not about counts. A page that gives you a strike count or a magic daily pin limit is inventing it."
         }
       ]
     },
@@ -108,24 +108,42 @@
           "type": "img",
           "src": "/assets/img/appeal-steps.svg",
           "alt": "Flow diagram of the Pinterest suspension appeal path: read the notice, check the Reports and violations centre, appeal within 6 months once per decision, do not create a replacement account, wait for the decision.",
-          "caption": "The official appeal path. One appeal per decision, within 6 months — and no published response timeline, whatever anyone promises you."
+          "caption": "The official appeal path. One appeal per decision, within 6 months \u2014 and no published response timeline, whatever anyone promises you."
         },
         {
           "type": "p",
-          "text": "Pinterest's Enforcement page names three appeal routes: in-product, via the Help Center, or by clicking the one-click appeal link in an enforcement notice email Pinterest sent you. The Account deactivation article says the same thing more briefly: if you think Pinterest shouldn't have deactivated your account, get in touch — once you send a request, Pinterest will take a look at it and get back to you. Pinterest reviews appeal requests and updates its decision if it determines it made a mistake, or in some cases to give people another chance to abide by the rules. Copyright and intellectual property appeals run separately under Pinterest's Copyright policy (including DMCA counter-notices where applicable), so an IP deactivation does not go through the general route."
+          "text": "Pinterest's Enforcement page names three appeal routes: in-product, via the Help Center, or by clicking the one-click appeal link in an enforcement notice email Pinterest sent you. The Account deactivation article says the same thing more briefly: if you think Pinterest shouldn't have deactivated your account, get in touch \u2014 once you send a request, Pinterest will take a look at it and get back to you. Pinterest reviews appeal requests and updates its decision if it determines it made a mistake, or in some cases to give people another chance to abide by the rules. Copyright and intellectual property appeals run separately under Pinterest's Copyright policy (including DMCA counter-notices where applicable), so an IP deactivation does not go through the general route."
         },
         {
           "type": "ol",
           "items": [
             "Read the enforcement notice first. Keep the email: its one-click appeal link is the most direct route Pinterest names, and the notice tells you which account, pin or board the action concerns.",
             "If there is no email link, appeal via the Help Center from the login error, or in-product. For content restrictions on an account you can still log into, use the Reports and violations center: log in, open the menu at the top-right, choose Reports and violations center, open the violation, select 'Appeal decision', include information about your appeal and attach supporting documents if you have them, then submit. You can follow the appeal's status in the same center.",
-            "Write facts, not feelings. Our advice — not Pinterest's instruction — is to say what happened in plain words, name the rule you believe was applied wrongly if you believe it was, and state what you have changed. Pinterest's own pages do not publish a template or a success formula, so treat any 'exact words that work' sold elsewhere with suspicion.",
-            "Send it once and wait. The Reports and violations center gives you six months from notification to appeal a decision, each decision can only be appealed once, and appeals may not be available in every case. Pinterest may also limit appeals — including suspending the processing of appeals from people who frequently submit unfounded or abusive appeals — and may use automation to expand a decision made on one Pin to similar Pins. Repeated appeals do not speed anything up; they can close the route."
+            "Write facts, not feelings. Our advice \u2014 not Pinterest's instruction \u2014 is to say what happened in plain words, name the rule you believe was applied wrongly if you believe it was, and state what you have changed. Pinterest's own pages do not publish a template or a success formula, so treat any 'exact words that work' sold elsewhere with suspicion.",
+            "Send it once and wait. The Reports and violations center gives you six months from notification to appeal a decision, each decision can only be appealed once, and appeals may not be available in every case. Pinterest may also limit appeals \u2014 including suspending the processing of appeals from people who frequently submit unfounded or abusive appeals \u2014 and may use automation to expand a decision made on one Pin to similar Pins. Repeated appeals do not speed anything up; they can close the route."
           ]
         },
         {
           "type": "p",
-          "text": "On timing, be honest with yourself: Pinterest publishes no appeal response time. The Help page promises only that it will look and get back to you. If your appeal succeeds, the content or account shows as reinstated in the Reports and violations center. If it fails, Pinterest's decision stands — the Terms note you may have rights under local law, and that Pinterest cannot provide legal advice. That is the whole official picture; anything more specific than this is not coming from Pinterest."
+          "text": "On timing, be honest with yourself: Pinterest publishes no appeal response time. The Help page promises only that it will look and get back to you. If your appeal succeeds, the content or account shows as reinstated in the Reports and violations center. If it fails, Pinterest's decision stands \u2014 the Terms note you may have rights under local law, and that Pinterest cannot provide legal advice. That is the whole official picture; anything more specific than this is not coming from Pinterest."
+        }
+      ]
+    },
+    {
+      "heading": "What a factual appeal looks like (a skeleton, not a script)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest publishes no appeal template and no wording that guarantees reinstatement, so treat the skeleton below as our advice for organising facts \u2014 not as Pinterest's instructions, and not as a formula. Its job is to make one complete appeal easy to write, because each decision can only be appealed once."
+        },
+        {
+          "type": "callout",
+          "title": "Appeal skeleton \u2014 fill in facts only",
+          "text": "Account: [your username and the email on the account]. Notice: [date of the enforcement notice and what it says was actioned]. What I published: [plain description of the pins or behaviour involved]. What I have changed: [specific fixes already made \u2014 automation removed, pins deleted, links replaced \u2014 only list what is actually done]. Request: [please review whether the decision was applied correctly]. Attach supporting documents only if they prove a fact above."
+        },
+        {
+          "type": "p",
+          "text": "Two disciplines matter more than phrasing. First, fix before you write: a reviewer sees the account as it is when they look, not as you describe it. Second, keep it to verifiable statements \u2014 claims you cannot support ('I never used automation' when a scheduler was connected) damage the one appeal you get. If the deactivation was for intellectual property, use the Copyright policy route instead of this general one, as noted above."
         }
       ]
     },
@@ -135,9 +153,9 @@
         {
           "type": "ul",
           "items": [
-            "Do not create a new account to get around the suspension. The Terms of Service state that if Pinterest has previously disabled your account for violating the Terms, its policies or for legal reasons, you will not create a new Pinterest account without Pinterest's express written permission, provided at its sole discretion. Pinterest's own plain-English summary is blunter: unless it has agreed otherwise, if your account has been suspended you can't return to Pinterest. A replacement account is also exactly the pattern the spam rules describe — new accounts created to violate the guidelines, and multiple accounts used to manipulate the platform.",
+            "Do not create a new account to get around the suspension. The Terms of Service state that if Pinterest has previously disabled your account for violating the Terms, its policies or for legal reasons, you will not create a new Pinterest account without Pinterest's express written permission, provided at its sole discretion. Pinterest's own plain-English summary is blunter: unless it has agreed otherwise, if your account has been suspended you can't return to Pinterest. A replacement account is also exactly the pattern the spam rules describe \u2014 new accounts created to violate the guidelines, and multiple accounts used to manipulate the platform.",
             "Do not spam appeals or reports. Pinterest may limit how many times a decision can be appealed and may suspend processing appeals from people who frequently submit unfounded or abusive appeals.",
-            "Do not pay an 'unban service'. Pinterest names only its own routes — in-product, Help Center, or the email link — and only Pinterest can reinstate an account. Nobody else has a back door to sell you.",
+            "Do not pay an 'unban service'. Pinterest names only its own routes \u2014 in-product, Help Center, or the email link \u2014 and only Pinterest can reinstate an account. Nobody else has a back door to sell you.",
             "Do not keep doing the thing that triggered it from another account, a friend's account, or a scheduler. That converts a possibly mistaken action into a genuine pattern, and patterns are what the spam rules are written about.",
             "Do not delete the enforcement email or change the account email mid-appeal. The email link is an appeal route, and the account email is where Pinterest writes back."
           ]
@@ -149,7 +167,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "A reinstated account with the same behaviour is a second suspension waiting for its date. Before you publish again, audit against the spam list above: kill any unapproved automation, delete repetitive or deceptive pins rather than re-saving them, replace redirecting or shortened links with direct links to pages that deliver what the pin promises, and make sure every commercial pin discloses its commercial nature. Then restart at a human rhythm — fresh, distinct pins on a schedule you can hold, per the [pin strategy guide](/guides/pinterest-pin-strategy/) — and watch the Reports and violations center for any new restriction while you rebuild. If the deactivation was for intellectual property, the fix is different: only pin content you have the rights to post, and use the Copyright policy route for disputes."
+          "text": "A reinstated account with the same behaviour is a second suspension waiting for its date. Before you publish again, audit against the spam list above: kill any unapproved automation, delete repetitive or deceptive pins rather than re-saving them, replace redirecting or shortened links with direct links to pages that deliver what the pin promises, and make sure every commercial pin discloses its commercial nature. Then restart at a human rhythm \u2014 fresh, distinct pins on a schedule you can hold, per the [pin strategy guide](/guides/pinterest-pin-strategy/) \u2014 and watch the Reports and violations center for any new restriction while you rebuild. If the deactivation was for intellectual property, the fix is different: only pin content you have the rights to post, and use the Copyright policy route for disputes."
         }
       ]
     },
@@ -159,15 +177,15 @@
         {
           "type": "ol",
           "items": [
-            "One authentic account. The affiliate guidelines say to operate generally one Pinterest account — your authentic presence. No side accounts to amplify yourself.",
-            "Original content that adds unique value. Every pin should be genuinely new — a fresh design and title, not the same pin saved again and again. The [SEO checklist](/guides/pinterest-seo-checklist/) runs this per pin.",
-            "Honest links. Link directly to the page the pin promises; no redirect chains, no abused shorteners, no redirecting old Pins to new destinations. Pinners should be able to anticipate where a link goes. If a link itself is blocked while your account is fine, the [blocked-link guide](/guides/pinterest-link-blocked-as-spam/) covers diagnosis and the official fix.",
-            "Disclose commercial content. Affiliate links and paid partnerships need clear disclosure of their commercial nature — the [affiliate disclosure guide](/guides/pinterest-affiliate-disclosure/) has the wording and placement.",
+            "One authentic account. The affiliate guidelines say to operate generally one Pinterest account \u2014 your authentic presence. No side accounts to amplify yourself.",
+            "Original content that adds unique value. Every pin should be genuinely new \u2014 a fresh design and title, not the same pin saved again and again. The [SEO checklist](/guides/pinterest-seo-checklist/) runs this per pin.",
+            "Honest links. Link directly to the page the pin promises \u2014 no redirect chains, no abused shorteners, no redirecting old Pins to new destinations. The link-level detail (what gets a destination flagged, and the fix) is covered in the [blocked-link guide](/guides/pinterest-link-blocked-as-spam/); at account level, the rule is simply that Pinners should be able to anticipate where a link goes.",
+            "Disclose commercial content. Affiliate links and paid partnerships need clear disclosure of their commercial nature \u2014 the [affiliate disclosure guide](/guides/pinterest-affiliate-disclosure/) has the wording and placement.",
             "No unapproved automation. Scheduling through Pinterest's own tools or approved partners is one thing; services that automatically follow, save, comment or message on your behalf are what the spam rules prohibit.",
             "No bought engagement, no keyword stuffing, no inauthentic traffic. Titles carry one honest search phrase (see the [SEO guide](/guides/pinterest-seo-guide/)), and growth comes from saves and clicks you earned.",
-            "Vary your actions. Rate limit blocks trigger on repeated identical actions in a short window — mass follows, rapid identical comments, saving lots of pins from one website quickly. A varied, human rhythm avoids them.",
+            "Vary your actions. Rate limit blocks trigger on repeated identical actions in a short window \u2014 mass follows, rapid identical comments, saving lots of pins from one website quickly. A varied, human rhythm avoids them.",
             "Keep the account email current and monitored. Enforcement notices and one-click appeal links arrive by email; an email you no longer read is an appeal you cannot file. A [business account with a claimed website](/guides/pinterest-business-account-setup/) also gives you Analytics and the violations center visibility to catch restrictions early.",
-            "Check the Reports and violations center monthly. A limited-distribution restriction you can see is a warning you can act on before it becomes a deactivation — the same monthly discipline as reading [Analytics](/guides/pinterest-analytics-explained/)."
+            "Check the Reports and violations center monthly. A limited-distribution restriction you can see is a warning you can act on before it becomes a deactivation \u2014 the same monthly discipline as reading [Analytics](/guides/pinterest-analytics-explained/)."
           ]
         }
       ]
@@ -177,7 +195,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Our @wexontech account has never been suspended or deactivated, and has received zero policy warnings — its first-month record (10,637 impressions across 30 October to 29 November 2026, whole account) is published with screenshots on [Our Pinterest Results](/guides/our-pinterest-results/). So this guide cannot tell you 'how we got our account back', because that has never happened. What it can do is put Pinterest's own words in one place: what counts as spam, which states exist (deactivated, limited distribution, rate-limited, protected), where appeals actually go, and which numbers Pinterest simply does not publish. If your account is suspended today, the honest sequence is: diagnose which state you are in, read the notice, fix anything genuinely wrong, appeal once through an official route, and wait — without building a second account that turns a fixable problem into a permanent one."
+          "text": "Our @wexontech account has never been suspended or deactivated, and has received zero policy warnings \u2014 its first-month record (10,637 impressions across 30 October to 29 November 2026, whole account) is published with screenshots on [Our Pinterest Results](/guides/our-pinterest-results/). So this guide cannot tell you 'how we got our account back', because that has never happened. What it can do is put Pinterest's own words in one place: which states exist (deactivated, limited distribution, rate-limited, protected), where appeals actually go, and which numbers Pinterest simply does not publish. If your account is suspended today, the sequence that follows from those pages is: diagnose which state you are in, read the notice, fix anything genuinely wrong, appeal once through an official route, and wait \u2014 without building a second account that turns a fixable problem into a permanent one."
         }
       ]
     }
@@ -189,19 +207,23 @@
     },
     {
       "question": "How long does a Pinterest suspension appeal take?",
-      "answer": "Pinterest does not publish a timeline. Its Help page says only that once you send a request, it will take a look and get back to you. Anyone quoting a number of hours or days is guessing — including pages that promise reinstatement by a deadline."
+      "answer": "Pinterest does not publish a timeline. Its Help page says only that once you send a request, it will take a look and get back to you. Anyone quoting a number of hours or days is guessing \u2014 including pages that promise reinstatement by a deadline."
     },
     {
       "question": "Can I just create a new Pinterest account?",
       "answer": "No. The Terms of Service say that if Pinterest has previously disabled your account for violating the Terms, its policies or for legal reasons, you will not create a new account without Pinterest's express written permission. Appeal the original account instead."
     },
     {
-      "question": "My impressions dropped to near zero — have I been suspended?",
-      "answer": "Almost certainly not. A suspension shows at login, not in Analytics. Low impressions are a distribution problem — new-account testing, keyword matching, freshness — covered in [why pins get no views](/guides/why-pins-get-no-views/) and the shadowban section of the [mistakes guide](/guides/pinterest-mistakes-to-avoid/). The one enforcement state that affects reach without locking you out is limited distribution, and it is visible in the Reports and violations center."
+      "question": "My impressions dropped to near zero \u2014 have I been suspended?",
+      "answer": "Almost certainly not. A suspension shows at login, not in Analytics. Low impressions are a distribution problem \u2014 new-account testing, keyword matching, freshness \u2014 covered in [why pins get no views](/guides/why-pins-get-no-views/) and the shadowban section of the [mistakes guide](/guides/pinterest-mistakes-to-avoid/). The one enforcement state that affects reach without locking you out is limited distribution, and it is visible in the Reports and violations center."
     },
     {
       "question": "How many warnings do you get before Pinterest suspends an account?",
-      "answer": "Pinterest publishes no strike count. Its Help page says accounts may be deactivated due to single or repeat violations of the Community Guidelines — so one severe violation can be enough, and there is no promised number of warnings."
+      "answer": "Pinterest publishes no strike count. Its Help page says accounts may be deactivated due to single or repeat violations of the Community Guidelines \u2014 so one severe violation can be enough, and there is no promised number of warnings."
+    },
+    {
+      "question": "I never received an enforcement email. Can I still appeal?",
+      "answer": "Yes. The email's one-click link is only one of the three routes Pinterest names; the others are in-product and via the Help Center, which you can reach from the login error. Before you conclude no email exists, check the spam folder of the address on the account \u2014 enforcement notices go to the account email, which is also where Pinterest writes back. If you can still log in and the restriction is on content rather than the account, the Reports and violations center is the route instead."
     }
   ],
   "key_takeaways": [
@@ -233,16 +255,12 @@
       "url": "https://policy.pinterest.com/en/community-guidelines-2022"
     },
     {
-      "label": "Pinterest Enforcement",
+      "label": "Pinterest Policy \u2014 Enforcement and appeals",
       "url": "https://policy.pinterest.com/en/enforcement-2024"
     },
     {
       "label": "Pinterest Terms of Service",
       "url": "https://policy.pinterest.com/en/terms-of-service"
-    },
-    {
-      "label": "Pinterest Policy — Enforcement and appeals",
-      "url": "https://policy.pinterest.com/enforcement"
     }
   ]
 }

@@ -6,7 +6,7 @@
   "meta_title": "Pinterest Affiliate Marketing Guide: Rules & Programs",
   "description": "Pinterest affiliate marketing explained: which programs allow Pinterest traffic, disclosure rules, cookies and the checklist before you pin any link.",
   "excerpt": "Affiliate marketing is Pinterest's most accessible earning route — and the one with the most rules. Here are the programs, the disclosure requirements, and the checklist to run before pinning a single link.",
-  "read_mins": 10,
+  "read_mins": 8,
   "sections": [
     {
       "heading": "Quick answer: allowed, with rules that differ by program",
@@ -54,7 +54,7 @@
               "AliExpress Portals",
               "Visual, low-price gadgets and home finds",
               "Strong for home, decor and gadget boards",
-              "Cookie around 30 days — check the current figure; shipping times vary"
+              "Cookie length: verify in your Portals dashboard — published figures conflict (days, not weeks); shipping times vary"
             ],
             [
               "Awin (incl. ShareASale)",
@@ -78,7 +78,7 @@
         },
         {
           "type": "p",
-          "text": "Start with one or two programs that fit your niche. Add more only when the first ones earn clicks and your dashboard shows which products convert."
+          "text": "Start with one or two programs that fit your niche. Add more only when the first ones earn clicks and your dashboard shows which products convert. Treat every cookie length, commission rate and placement rule in the table above as a pointer, not a promise: networks and merchants change terms, and the program's own dashboard and terms page are the only authority. Where this guide could not verify a figure against a primary source — AliExpress cookie length is the clearest case, with published figures conflicting — it says so instead of printing a number."
         }
       ]
     },
@@ -88,6 +88,46 @@
         {
           "type": "p",
           "text": "Every pin carrying an affiliate link needs a clear disclosure that a reader understands before clicking — wording like 'This pin contains affiliate links' in the description, and the same honesty on the landing page. This is required by Pinterest policy and by regulators such as the FTC in the US (and equivalents elsewhere). Disclosure is not a conversion killer; hidden affiliate relationships are a trust and account killer. The [affiliate disclosure guide](/guides/pinterest-affiliate-disclosure/) covers the rules, wording and placement across programs; the FTC's endorsement guidance is linked in the sources below — read it once, properly."
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g2-disclosure-placement.svg",
+          "alt": "Diagram of affiliate disclosure placement: on the pin itself, at the top of the landing page before the first link, next to each recommendation, plus Amazon's required sentence on Amazon pages. Disclosure must be clear and conspicuous.",
+          "caption": "Disclosure before the click, in every place the reader meets the recommendation. The FTC standard is 'difficult to miss and easily understandable'."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Placement",
+            "Clear wording",
+            "Weak wording to avoid"
+          ],
+          "rows": [
+            [
+              "Pin description",
+              "This pin contains affiliate links — I may earn a commission if you buy",
+              "#partner, #collab, or thanks-brand language readers must decode"
+            ],
+            [
+              "Top of landing page",
+              "This page contains affiliate links. If you buy through them I may earn a commission at no extra cost to you",
+              "A lone disclosure page in the footer that nobody opens before clicking"
+            ],
+            [
+              "Next to a product recommendation",
+              "Plain sentence beside the recommendation, before the link",
+              "Disclosure after the buy button, or hidden behind a read-more tap"
+            ],
+            [
+              "Pages with Amazon links",
+              "As an Amazon Associate I earn from qualifying purchases (Amazon's required sentence) plus your own clear disclosure",
+              "Assuming the Amazon sentence alone covers every program on the page"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The regulator behind this in the US is the FTC: its Endorsement Guides require material connections — affiliate commissions included — to be disclosed clearly and conspicuously, meaning difficult to miss and easily understandable by ordinary readers, and unavoidable in interactive media such as social posts. Pinterest's own commercial guidelines point the same way. Our [affiliate disclosure page](/affiliate-disclosure/) shows how this site handles it, and the [disclosure guide](/guides/pinterest-affiliate-disclosure/) walks through placement pin by pin."
         }
       ]
     },
@@ -117,6 +157,19 @@
       ]
     },
     {
+      "heading": "Worked example: what 9 outbound clicks can and cannot earn",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use our real first month as the arithmetic. In the 30 days to 25 November 2026 our pins to this website produced 2,183 impressions, 74 pin clicks and 9 outbound clicks — an outbound rate of 0.41%. Suppose every one of those 9 visits had landed on a page with affiliate links. Even before any conversion rate, the ceiling is 9 chances to earn. That is not a failure of affiliate marketing; it is the shape of the funnel. Commissions are a fraction of outbound clicks, outbound clicks are a fraction of pin clicks, and pin clicks are a fraction of impressions. A beginner who joins five programs before the chain produces steady outbound clicks has five dashboards showing zero."
+        },
+        {
+          "type": "p",
+          "text": "The practical order follows: build impressions with searchable pins, earn pin clicks with clear packaging, earn outbound clicks with exact-page links — then place one program's links on the pages that already receive visits, disclose properly, and read the program's own reports monthly. If outbound clicks are near zero, the fix is traffic, not another program. The [AliExpress affiliate guide](/guides/aliexpress-affiliate-pinterest/) and the [Amazon Associates guide](/guides/amazon-associates-pinterest/) each apply this order to one program's rules."
+        }
+      ]
+    },
+    {
       "heading": "What affiliate marketing needs first: traffic",
       "blocks": [
         {
@@ -141,7 +194,15 @@
     },
     {
       "question": "How long do affiliate cookies last?",
-      "answer": "It varies: Amazon's is about 24 hours; AliExpress Portals' is around 30 days (check the current figure). Longer cookies help slow, seasonal searches; neither matters if the product page is weak."
+      "answer": "It varies by program and changes over time. Amazon's window is about 24 hours from the click (with a longer window for cart additions — confirm in the Commission Income Statement). For AliExpress Portals, published figures conflict, so check the current figure inside your Portals account rather than trusting any guide, including this one. Neither window matters if the product page is weak."
+    },
+    {
+      "question": "Does disclosure reduce clicks?",
+      "answer": "There is no honest evidence in this guide's data either way, and we will not invent a percentage. Disclosure is required by Pinterest policy and by regulators such as the FTC regardless. What demonstrably kills trust — and accounts — is a reader discovering an undisclosed commission after the fact."
+    },
+    {
+      "question": "Can I use link shorteners or cloaking for affiliate links?",
+      "answer": "Use each program's official link tools. Amazon's Operating Agreement prohibits cloaking or obscuring that a link goes to Amazon, and Pinterest can block deceptive redirects. A shortener that hides the destination creates risk on both sides; a full, honest URL does not."
     }
   ],
   "key_takeaways": [

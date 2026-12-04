@@ -22,6 +22,37 @@
       ]
     },
     {
+      "heading": "Who this section is for",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This section is for new and early accounts: you have published pins, the numbers are small or flat, and you want to know whether that is normal and what to change. It is also the section to read before [earning](/pinterest-earning/), because every earning route needs the outbound clicks that growth produces. No followers, budget or finished website required — our account reached its first website visits starting from zero."
+        }
+      ]
+    },
+    {
+      "heading": "Read in this order",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "[How to grow on Pinterest](/guides/how-to-grow-on-pinterest/) — the roadmap: which numbers move, in which order.",
+            "[Pinterest impressions](/guides/pinterest-impressions/) — why new accounts start near zero, and what raises impressions.",
+            "[Why pins get no views](/guides/why-pins-get-no-views/) — diagnose a flat pin before you blame the algorithm.",
+            "[How the Pinterest algorithm works](/guides/pinterest-algorithm/) — what Pinterest actually rewards, in plain language.",
+            "[Pin strategy](/guides/pinterest-pin-strategy/) and [board strategy](/guides/pinterest-board-strategy/) — the publishing rhythm and board structure that hold growth together.",
+            "[Mistakes to avoid](/guides/pinterest-mistakes-to-avoid/) — including ours — and, if something goes wrong, [account suspended](/guides/pinterest-account-suspended/) and [link blocked as spam](/guides/pinterest-link-blocked-as-spam/)."
+          ]
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g6-reading-order.svg",
+          "alt": "Diagram showing how to read a topic section: start with the quick-answer guide, then the core system guides, then apply checklists while publishing, then measure in Analytics monthly",
+          "caption": "Read in order once, then use the checklists as a two-minute audit before every publish."
+        }
+      ]
+    },
+    {
       "heading": "What growth is made of",
       "blocks": [
         {
@@ -77,6 +108,15 @@
           "text": "These are one beginner account's early numbers, published so you can calibrate expectations — not platform benchmarks. The full, dated record lives on [Our Pinterest Results](/guides/our-pinterest-results/), updated monthly with screenshots."
         }
       ]
+    },
+    {
+      "heading": "Diagnose growth in the order the numbers move",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Growth stalls at one of three steps, and each step has a different fix. If impressions are flat, Pinterest is not showing your pins — that is a keywords, boards and freshness problem, covered by the [impressions guide](/guides/pinterest-impressions/). If impressions rise but pin clicks do not, people see the pin and do not open it — that is a title and image-text problem, covered by [which pins get clicks](/guides/which-pins-get-clicks/). If pin clicks rise but outbound clicks do not, the pin promises something the linked page does not deliver — link every pin to the exact page it promises. Our own first month moved through all three steps in order: 142 impressions and zero outbound clicks on 12 November 2026, then 2,183 impressions, 74 pin clicks and the first 9 outbound clicks by 25 November 2026."
+        }
+      ]
     }
   ],
   "faqs": [
@@ -95,6 +135,14 @@
     {
       "question": "Why are my impressions stuck at zero?",
       "answer": "New accounts are tested on small audiences, and pins without clear keywords give Pinterest nothing to match. The [impressions guide](/guides/pinterest-impressions/) walks through the causes in order."
+    },
+    {
+      "question": "How many boards should a beginner have?",
+      "answer": "Fewer, keyworded boards beat many vague ones. Each board is a ranking asset with a searchable name, not a folder. Start with boards that match the searches in your niche, and add a board only when you have pins that genuinely belong in it. The board strategy guide covers naming and structure."
+    },
+    {
+      "question": "My link was blocked as spam — is my account finished?",
+      "answer": "Usually not. A blocked link is most often fixed by editing the pin's link and removing anything that looks like a redirect or shortener, following Pinterest's own instructions. A suspended account is a separate, more serious case with its own appeal route. Both official processes are documented in this section's guides."
     }
   ],
   "keep_learning": [

@@ -56,6 +56,10 @@
         {
           "type": "p",
           "text": "Saves are Pinterest's 'worth keeping' signal, and our first 36 pins to this website earned 0. Announcements and opinions get opened; checklists, steps and references get saved. Fix: build save-worthy formats into your mix — numbered steps, comparisons, templates, 'start here' roadmaps — and watch the saves column monthly."
+        },
+        {
+          "type": "p",
+          "text": "Why this one is structural, not cosmetic: Pinterest states that the more your ideas are saved, the more your content shows up across Pinterest. A pin nobody saves can still earn impressions and even clicks, but it sends no 'worth keeping' signal back into distribution. Practical fix: audit your last 20 pins and label each one 'open-only' or 'keep-worthy'. If almost all are open-only — announcements, opinions, single tips with no reference value — convert the next batch into checklists, step lists, comparisons or templates on the same topics. Same knowledge, keepable format."
         }
       ]
     },
@@ -92,6 +96,10 @@
         {
           "type": "p",
           "text": "Fifty pins in a weekend followed by three quiet weeks teaches Pinterest nothing consistent and exhausts you. Fix: a fixed rhythm you can hold for 90 days — ours is 3 fresh pins a day; yours can be 1. The [pin strategy guide](/guides/pinterest-pin-strategy/) covers batching."
+        },
+        {
+          "type": "p",
+          "text": "Pinterest's own best-practice guidance points the same way: create frequently and consistently, aim for original content weekly, and avoid repeatedly saving the same pins, which can be flagged as spam. Consistency is also how you learn anything: a steady rhythm produces comparable monthly numbers, while bursts produce noise you cannot interpret. If 3 pins a day is not sustainable, 1 good fresh pin a day for 90 days beats 50 in a weekend followed by silence — every time."
         }
       ]
     },
@@ -101,6 +109,10 @@
         {
           "type": "p",
           "text": "Boards named like personal folders ('My stuff', 'Ideas') carry no searchable words. Boards are ranking assets: name them for searches, write keyworded descriptions, and save each pin to its most relevant board first."
+        },
+        {
+          "type": "p",
+          "text": "Worked example from our own boards: a board called 'Ideas' tells Pinterest nothing; 'Small Kitchen Gadgets' and 'Pinterest SEO Tips' read like searches, because they are. Rename boards to the phrases people type, write a description with the same discipline, and save each new pin to its single most relevant board first. Pinterest's optimisation guidance explicitly lists board titles and board descriptions among the places to put relevant keywords — treat them as ranking assets, not folders."
         }
       ]
     },
@@ -110,6 +122,10 @@
         {
           "type": "p",
           "text": "Each affiliate program sets its own rules about Pinterest traffic and disclosure. Pinning first and checking later risks rejected commissions or a closed account. Fix: read the program's own terms before the first pin, and disclose on every pin. The [affiliate guide](/guides/pinterest-affiliate-marketing-guide/) has the checklist."
+        },
+        {
+          "type": "p",
+          "text": "The order matters: program terms first, pins second. Pinterest's Commercial and Branded Content Guidelines require affiliates to be transparent about the commercial nature of their content and their links, to keep affiliate content original, and to use affiliate links in moderation rather than repetitively or in large volumes. On top of that, each program (Amazon, AliExpress, networks) sets its own rules for Pinterest traffic. A pin that breaks either layer can lose commissions or the account — checking first costs ten minutes."
         }
       ]
     },
@@ -141,11 +157,61 @@
       ]
     },
     {
+      "heading": "Diagnose yourself in five minutes: symptom, mistake, fix",
+      "blocks": [
+        {
+          "type": "img",
+          "src": "/assets/img/g3-funnel-diagnosis.svg",
+          "alt": "Funnel diagnosis diagram: low impressions point to relevance and freshness; impressions without pin clicks point to image and title; pin clicks without outbound clicks point to the destination; clicks without saves point to content format.",
+          "caption": "Work top-down. Fixing saves will not help an account whose real problem is keywordless titles — find the broken stage first."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Symptom in Analytics",
+            "Most likely mistake",
+            "First fix to try"
+          ],
+          "rows": [
+            [
+              "Near-zero impressions after 30+ pins",
+              "Mistakes 1, 2, 7 — unsearchable titles, duplicate titles, unchecked niche",
+              "One distinct keyword-first title per pin; re-check demand in Trends"
+            ],
+            [
+              "Impressions, almost no pin clicks",
+              "Mistake 5 — unreadable or identical visuals",
+              "Readable text at thumbnail size; vary layout and format across the week"
+            ],
+            [
+              "Pin clicks, almost no outbound clicks",
+              "Mistake 3 — homepage links or pin/page mismatch",
+              "Link to the exact page promised; match the page title to the pin"
+            ],
+            [
+              "Outbound clicks, zero saves",
+              "Mistake 4 — open-only content",
+              "Add checklists, steps and comparisons to the same topics"
+            ],
+            [
+              "Numbers jump around daily, no trend",
+              "Mistakes 6, 8 — daily judging, bursty pinning",
+              "Fixed rhythm; monthly decisions; leave the library intact"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Our own first month is the worked example behind this table: pins to this website went from 142 impressions (15 pins, 12 November 2026) to 2,183 impressions, 74 pin clicks and 9 outbound clicks (36 pins, 25 November 2026) after titles became distinct and keyword-first and links pointed at exact pages. Nine outbound clicks is not an income — it is proof the chain works once the mismatches are fixed. If your numbers are stuck at an earlier stage, [why pins get no views](/guides/why-pins-get-no-views/) and the [SEO checklist](/guides/pinterest-seo-checklist/) go deeper on the first two stages."
+        }
+      ]
+    },
+    {
       "heading": "Pinterest shadowban: can Pinterest shadowban you?",
       "blocks": [
         {
           "type": "p",
-          "text": "Beginners often ask whether Pinterest has 'shadowbanned' them when impressions stay low. Honest answer: Pinterest does not publish a shadowban checker or confirm shadowbans as a named penalty, and there is no official tool that tells you your account is shadowbanned. What does exist is ordinary low distribution: a new account, weak keyword matching and unproven content all earn small numbers at first. Our own account is the example — 10,637 impressions across 30 October to 29 November 2026 with zero policy warnings and no evidence of any hidden penalty; the low numbers traced back to the twelve mistakes above, not to a ban."
+          "text": "Beginners often ask whether Pinterest has 'shadowbanned' them when impressions stay low. Honest answer: We have found no official Pinterest shadowban checker, and Pinterest does not name 'shadowban' as a penalty in its help or policy pages; there is no official tool that tells you your account is shadowbanned. What does exist is ordinary low distribution: a new account, weak keyword matching and unproven content all earn small numbers at first. Our own account is the example — 10,637 impressions across 30 October to 29 November 2026 with zero policy warnings and no evidence of any hidden penalty; the low numbers traced back to the twelve mistakes above, not to a ban."
         },
         {
           "type": "p",

@@ -26,7 +26,7 @@
         },
         {
           "type": "p",
-          "text": "One related observation, labelled as observation: Pinterest's audience skews female in most published platform demographics, and categories like beauty, nails, home and crafts are visibly strong in Trends. Our own account's Audience Insights still shows 'Not enough data to display', so we cannot verify our audience split yet — we treat the female-majority point as a market observation to check in your own Analytics once Pinterest unlocks it, not as a fact about our account."
+          "text": "One related observation, labelled as observation only: categories like beauty, nails, home and crafts are visibly strong in Trends, which is why they appear in every niche shortlist. We do not claim a demographic split for Pinterest or for our account — our own Audience Insights still shows 'Not enough data to display', so we cannot verify our audience yet. Treat any demographic claim you read elsewhere as something to check in your own Analytics once Pinterest unlocks it, not as a fact to build a niche on."
         }
       ]
     },
@@ -124,6 +124,54 @@
       ]
     },
     {
+      "heading": "Worked example: reading three candidate topics",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "To make the method concrete, here is how the four passes looked for the three directions we actually considered, using only what Trends and Pinterest search showed us. We publish no search volumes because Trends reports relative interest, not counts — anyone who converts a Trends curve into an exact monthly volume is guessing."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Candidate topic",
+            "What Trends showed",
+            "What search autocomplete showed",
+            "Decision"
+          ],
+          "rows": [
+            [
+              "Gym products",
+              "Flat, near-zero interest across the period we checked",
+              "Almost no related phrases",
+              "Dropped before creating content"
+            ],
+            [
+              "Gadgets & kitchen tools",
+              "Steady interest, no dependence on one spike",
+              "Dozens of specific phrases (tools, storage, cleaning)",
+              "Committed — product pins built on these phrases"
+            ],
+            [
+              "Home organisation",
+              "Steady interest with seasonal lifts around planning moments",
+              "Many specific phrases by room and problem",
+              "Kept as the second content pillar; seasonal pins planned ahead of peaks"
+            ]
+          ]
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g3-trends-reading.svg",
+          "alt": "Diagram of reading a Pinterest Trends curve in four passes: shape, compare candidates, collect exact phrases, note seasonal timing.",
+          "caption": "The four passes we run on every candidate topic. Pass 3 is the one beginners skip — and it is where your first month of pin titles comes from."
+        },
+        {
+          "type": "p",
+          "text": "Notice what the table does not contain: follower counts, competitor income, or anyone's screenshot. The decision rests on two things you can check yourself in under an hour — the shape of demand, and whether real search phrases exist in depth. If both are weak, no amount of design skill fixes the niche. If both are strong, the next step is turning those phrases into pins, which is the job of [Pinterest SEO](/guides/pinterest-seo-guide/) and the [growth roadmap](/guides/how-to-grow-on-pinterest/)."
+        }
+      ]
+    },
+    {
       "heading": "Limits of the tool — honestly",
       "blocks": [
         {
@@ -158,6 +206,10 @@
     {
       "question": "Does Trends work outside the US?",
       "answer": "Trends covers several regions; set the region to where your audience is. We operate from Pakistan but target US/UK/CA searches, so we read the US data."
+    },
+    {
+      "question": "What is the difference between Pinterest Trends and Pinterest Predicts?",
+      "answer": "Trends is the live tool: it shows how search interest for topics you choose has moved over time, in the region you select. Predicts is Pinterest's annual forecast report of trends it expects to grow next year. Use Trends to validate your niche today; use Predicts, once published, as ideas to validate in Trends — not as a substitute for checking."
     }
   ],
   "key_takeaways": [
@@ -187,6 +239,10 @@
     {
       "label": "Pinterest Newsroom — Creators to Watch 2027 (17 Nov 2026; Predicts date confirmed)",
       "url": "https://newsroom.pinterest.com/en-ca/news/creators-to-watch-2027/"
+    },
+    {
+      "label": "Pinterest Help Center — Pin performance and distribution (trending content)",
+      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
     }
   ]
 }

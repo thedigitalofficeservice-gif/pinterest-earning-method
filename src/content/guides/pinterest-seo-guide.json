@@ -6,7 +6,7 @@
   "meta_title": "Pinterest SEO Guide: Keywords, Titles & Boards",
   "description": "Pinterest SEO explained: keyword-first titles, descriptions, boards, fresh pins and alt text — the complete system behind our growth, with real data.",
   "excerpt": "Pinterest SEO is how pins get found: the right words in titles, descriptions, boards and image text. This is the complete system — the same one behind our account's move from 142 to 2,183 impressions.",
-  "read_mins": 11,
+  "read_mins": 10,
   "sections": [
     {
       "heading": "Quick answer: Pinterest SEO in one paragraph",
@@ -23,6 +23,10 @@
         {
           "type": "p",
           "text": "Pinterest is a visual search engine. A user types a phrase — 'small kitchen gadgets', 'pinterest seo', 'student side hustle ideas' — and Pinterest returns pins whose text and image signals match that phrase, ranked by relevance, pin quality and freshness, and engagement history. Unlike a social feed, a pin does not need followers to rank; it needs to match. That is why a brand-new account with 1 follower (ours) can reach 10k monthly views: search does the distribution, not the audience."
+        },
+        {
+          "type": "p",
+          "text": "Pinterest describes distribution in its own help pages without publishing a formula: as people search, save and engage with a pin, Pinterest uses that engagement to decide what is relevant to show next; there is no set engagement window, so a pin can gain traction hours, days or months after publishing; and language, location, season, format and trending topics all affect engagement. Two beginner consequences follow. First, a slow first week proves nothing — judge monthly. Second, saves matter because they are the clearest 'worth keeping' signal Pinterest can observe, which is why save-worthy formats (checklists, steps, comparisons) belong in every pin mix."
         }
       ]
     },
@@ -47,6 +51,37 @@
         {
           "type": "p",
           "text": "Put the search phrase at the start of the title, then add the benefit or hook: 'Pinterest SEO: 5 Title Fixes That Get Pins Found'. The first characters carry the most weight in matching and in the feed, where titles truncate. Keep titles honest — a title that promises what the pin and page don't deliver earns opens without outbound clicks, the exact pattern our 366-impression, zero-visit pin showed. One distinct title per pin, always: our twelve duplicate titles earned zero clicks for weeks (see [which pins get clicks](/guides/which-pins-get-clicks/))."
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g3-title-anatomy.svg",
+          "alt": "Anatomy of a keyword-first pin title: search phrase first, specific promise second, honest outcome third, within Pinterest's 100-character title limit.",
+          "caption": "The title structure we use on every pin. The first words do the matching; the rest earns the open — and must stay true to the page."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Title",
+            "Why it fails or works"
+          ],
+          "rows": [
+            [
+              "You Won't Believe These Kitchen Hacks!!!",
+              "No searchable words; clickbait promise the page cannot keep"
+            ],
+            [
+              "Kitchen gadgets",
+              "Searchable but too broad — competes with every gadget pin on Pinterest"
+            ],
+            [
+              "Small Kitchen Gadgets for Tiny Counters: 7 Tested Picks",
+              "Specific phrase first, countable promise, audience named"
+            ],
+            [
+              "Pinterest SEO for Beginners: 5 Title Fixes That Get Pins Found",
+              "Phrase + audience first, specific fixes, honest outcome"
+            ]
+          ]
         }
       ]
     },
@@ -56,6 +91,10 @@
         {
           "type": "p",
           "text": "Write 2–3 natural sentences that include the main phrase and close relatives — the words a searcher might use instead. Descriptions support matching for longer, specific searches; they are not a keyword dump. End with a clear reason to click through and the honest line about what the page contains. If the pin carries an affiliate link, the disclosure belongs here too — see the [affiliate guide](/guides/pinterest-affiliate-marketing-guide/) for the rules."
+        },
+        {
+          "type": "p",
+          "text": "Worked example. Weak description: 'Great tips for your kitchen!! #kitchen #gadgets #musthave'. It contains no searchable phrase, promises nothing checkable, and gives Pinterest nothing to match. Working description: 'Small kitchen gadgets that save counter space: a foldable dish rack, a 5-in-1 vegetable slicer and a magnetic spice strip, tested in a rental kitchen. Full list with what each one replaced — and the two we would not buy again.' The main phrase appears in the first sentence, close relatives (counter space, rental kitchen) support longer searches, and the last clause gives a reason to click that the page must honestly deliver. Pinterest allows up to 800 characters for descriptions and uses them to judge relevance, while titles are capped at 100 characters — so the title carries the main phrase, and the description carries the supporting language. Neither is a keyword dump; both are written for a person first."
         }
       ]
     },
@@ -74,6 +113,10 @@
         {
           "type": "p",
           "text": "Pinterest reads the text on your pin image, and so do people scrolling muted feeds. Put the key phrase or a short readable version of it on the image itself — large enough to read at thumbnail size. Then write alt text: a plain, accurate description of the image including the topic. Alt text is an accessibility feature first and a relevance signal second; write it for a person who cannot see the image, and the keyword takes care of itself."
+        },
+        {
+          "type": "p",
+          "text": "Alt text, concretely: Pinterest lets you add up to 500 characters of alternative text to standard and video pins, read aloud to people using screen readers. Good alt text describes what is in the image — 'Vertical pin showing a foldable dish rack over a small kitchen sink, headline reads Small Kitchen Gadgets for Tiny Counters' — not a list of keywords. Write it when you publish, not as an afterthought, and include the words printed on the image, because a screen reader cannot read text baked into a picture. Pinterest also recommends a 2:3 aspect ratio and high-quality, undistorted images; blurry pins are harder to understand and, in Pinterest's own words, harder to distribute."
         }
       ]
     },
@@ -199,6 +242,14 @@
     {
       "question": "Can I rank on Pinterest with no followers?",
       "answer": "Yes. Search-driven distribution does not require an audience. Our account reached 10k monthly views with 1 follower."
+    },
+    {
+      "question": "How often should I publish fresh pins for SEO?",
+      "answer": "Pinterest's guidance is to create regularly and consistently — original content weekly at minimum — rather than in bursts. Our routine is 3 fresh pins a day, but the number matters less than holding a rhythm for 90 days and giving every pin a distinct keyword-first title."
+    },
+    {
+      "question": "Do I need to claim my website for Pinterest SEO?",
+      "answer": "Claiming is not required to publish pins, but Pinterest states that without claiming and verifying your website, content saved from your site is treated as saved content and is not highlighted in your Analytics Overview. Claim the site so domain-level numbers are attributed to you."
     }
   ],
   "key_takeaways": [
@@ -236,6 +287,10 @@
     {
       "label": "Google Search Central — SEO Starter Guide",
       "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+    },
+    {
+      "label": "Pinterest Help Center — Add alternative text to your Pins",
+      "url": "https://help.pinterest.com/en-gb/node/2461"
     }
   ]
 }

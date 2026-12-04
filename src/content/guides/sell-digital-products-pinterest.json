@@ -5,8 +5,8 @@
   "title": "Selling Digital Products on Pinterest: Process, Honestly",
   "meta_title": "Selling Digital Products on Pinterest: Process",
   "description": "Selling digital products with Pinterest: choosing, building, listing and pinning a product — the real process, including our not-yet-launched one.",
-  "excerpt": "Digital products are Pinterest's highest-margin route — and the one with the most hype. Here is the real process: pick, build, list, pin. Including our own product, built but not yet launched.",
-  "read_mins": 9,
+  "excerpt": "Digital products are a high-margin Pinterest route — and the one with the most hype. Here is the real process: pick, build, list, pin, with a storefront comparison, a pre-launch checklist and our own product, built but not yet launched.",
+  "read_mins": 8,
   "sections": [
     {
       "heading": "Quick answer: product first, pins second, patience throughout",
@@ -47,6 +47,39 @@
         {
           "type": "p",
           "text": "Storefront options include Etsy (built-in search traffic, fees per sale), Gumroad (simple, creator-friendly), or your own site (full control, you bring all traffic). We prepared our product for Gumroad (store created, listing copy written, price decided) — the upload step is still pending, which is exactly the honest state many products sit in. Choose based on where your buyers already shop and how much traffic you can send yourself; Pinterest pins can feed any of them."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Storefront",
+            "What you get",
+            "What you give up",
+            "Fits when"
+          ],
+          "rows": [
+            [
+              "Etsy",
+              "Built-in marketplace search; buyers already shopping there",
+              "Marketplace fees per sale and listing rules — check current fees before pricing",
+              "Your buyers already search Etsy for this format"
+            ],
+            [
+              "Gumroad",
+              "Simple listing and delivery for digital files; you keep the product page",
+              "You bring nearly all the traffic yourself",
+              "You can send Pinterest traffic and want a fast launch"
+            ],
+            [
+              "Your own website",
+              "Full control of page, pricing, email list and supporting guides",
+              "You handle checkout, delivery and all traffic",
+              "You already publish guides pins can link to"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Worked example — our workbook: we chose Gumroad because the product is a business tool, not a craft-marketplace item, and because our pins and guides can send the traffic. Store created, listing copy written, launch price set at $29, upload still pending. That pending state is the honest lesson: choosing a storefront takes an afternoon; finishing, documenting and supporting the product is the real work. Whichever storefront you pick, confirm its current fees, payout terms and digital-delivery rules on its own site before you set a price — fees change, and a price set from someone else's screenshot goes stale."
         }
       ]
     },
@@ -71,6 +104,65 @@
         {
           "type": "p",
           "text": "We set our workbook's launch price at $29 — a deliberate decision, not a market promise. Price from the product's usefulness and comparable listings, not from income goals. And set expectations by the traffic chain: product sales are outbound clicks that convert, and early Pinterest traffic is small (our account's first month: 9 outbound clicks across all pins). A digital product is a long-tail asset: built once, pinned for months, judged quarterly — not a launch-week lottery."
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g2-digital-product-funnel.svg",
+          "alt": "Diagram showing digital product sales as the end of the Pinterest traffic chain: 2,183 impressions, 74 pin clicks (3.39%), 9 outbound clicks (0.41%) in 30 days to 25 November 2026, with sales only a subset of visits.",
+          "caption": "Sales sit at the end of the traffic chain. With our first month's 9 outbound clicks, even a good product would sell rarely — which is why traffic comes before product launches."
+        },
+        {
+          "type": "p",
+          "text": "Do the arithmetic with your own numbers before you build. Sales can only come from outbound clicks, and outbound clicks are a small fraction of impressions: our account produced 9 outbound clicks from 2,183 impressions in 30 days (25 November 2026), and the whole account reached 10,637 impressions across 30 October–29 November 2026. A product pinned to a small account is therefore a slow, compounding asset. If those numbers discourage you, the fix is not a different product — it is the [traffic chain](/guides/start-a-blog-pinterest-traffic/) and the wider [earning routes overview](/guides/how-to-make-money-on-pinterest/) first. Judge a product quarterly on outbound clicks per pin, not on launch-week sales."
+        }
+      ]
+    },
+    {
+      "heading": "Pre-launch checklist: before the first pin",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Check",
+            "Pass looks like",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "Demand verified",
+              "Exact buyer phrases found in Trends and autocomplete",
+              "Pins need searches to match; no search, no traffic"
+            ],
+            [
+              "Product tested by a stranger",
+              "Someone who is not you completed the main task unaided",
+              "Your first buyer's first ten minutes decide refunds and reviews"
+            ],
+            [
+              "Listing matches the file",
+              "Screenshots, contents list and format on the listing equal what downloads",
+              "Mismatch between pin, listing and file kills trust"
+            ],
+            [
+              "Support route ready",
+              "A contact method and a simple fix-or-refund approach written down",
+              "Digital delivery is automatic; support is not"
+            ],
+            [
+              "Pin set planned",
+              "One pin per buyer phrase, each linking to the listing or product page",
+              "One generic pin cannot cover five different searches"
+            ],
+            [
+              "Measurement ready",
+              "Outbound clicks tracked per pin from day one",
+              "Without per-pin data you cannot tell which phrase sells"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If a row fails, fix it before pinning. A pin that sends a buyer to a confusing listing wastes the scarcest thing a new account has — outbound clicks. The [affiliate marketing guide](/guides/pinterest-affiliate-marketing-guide/) makes the same point from the other side: monetisation sits downstream of clicks, whatever you sell."
         }
       ]
     },
@@ -96,7 +188,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "We publish one short video per guide on our YouTube channel. This is the one for this guide."
+          "text": "The short version of this guide is in the video below; the checklist and storefront comparison above are the parts worth saving."
         },
         {
           "type": "video",
@@ -123,6 +215,14 @@
     {
       "question": "How long until a digital product sells via Pinterest?",
       "answer": "It depends on traffic, which takes months to build. Treat the product as a long-tail asset pinned steadily and judged quarterly."
+    },
+    {
+      "question": "Should I build the product or grow traffic first?",
+      "answer": "Validate demand first, then build the smallest useful version, then grow traffic while you finish it. Building a large product for an account with no outbound clicks yet risks months of work with no buyers to test it on. Our workbook was built before launch traffic existed — we would validate phrases and pin companion content earlier next time."
+    },
+    {
+      "question": "Can I sell a digital product without Pinterest ads?",
+      "answer": "Yes. This guide is about organic pins matched to searches. Ads are a separate, paid route with their own setup; nothing in the process above requires them. Start organic, measure outbound clicks, and only consider paid promotion once a pin already sends buyers without help."
     }
   ],
   "key_takeaways": [
@@ -148,6 +248,10 @@
     {
       "label": "Pinterest Commercial and Branded Content Guidelines",
       "url": "https://policy.pinterest.com/en/commercial-and-branded-content-guidelines"
+    },
+    {
+      "label": "Pinterest Help Center — Analytics",
+      "url": "https://help.pinterest.com/en/business/article/pinterest-analytics"
     }
   ]
 }

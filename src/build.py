@@ -99,6 +99,41 @@ SITEMAP_LASTMOD = {
     "/guides/sell-digital-products-pinterest/": "2026-12-04",
     "/guides/pinterest-for-youtube-creators/": "2026-12-04",
     "/guides/google-adsense-pinterest-blog/": "2026-12-04",
+    # Low-value audit (4 Dec 2026): every content page audited and improved in
+    # place — worked examples, tables, diagrams, FAQs, primary-source citations,
+    # unverified claims removed/softened. Homepage prose + numbers strip added.
+    "/guides/": "2026-12-04",
+    "/about/": "2026-12-04",
+    "/affiliate-disclosure/": "2026-12-04",
+    "/contact/": "2026-12-04",
+    "/privacy-policy/": "2026-12-04",
+    "/resources/": "2026-12-04",
+    "/start-here/": "2026-12-04",
+    "/terms/": "2026-12-04",
+    "/pinterest-analytics/": "2026-12-04",
+    "/pinterest-earning/": "2026-12-04",
+    "/pinterest-growth/": "2026-12-04",
+    "/pinterest-seo/": "2026-12-04",
+    "/pinterest-strategy/": "2026-12-04",
+    "/guides/amazon-associates-pinterest/": "2026-12-04",
+    "/guides/best-niches-for-pinterest/": "2026-12-04",
+    "/guides/claim-website-pinterest-rich-pins/": "2026-12-04",
+    "/guides/how-to-grow-on-pinterest/": "2026-12-04",
+    "/guides/how-to-make-money-on-pinterest/": "2026-12-04",
+    "/guides/make-money-on-pinterest-without-a-blog/": "2026-12-04",
+    "/guides/our-pinterest-results/": "2026-12-04",
+    "/guides/pinterest-affiliate-marketing-guide/": "2026-12-04",
+    "/guides/pinterest-algorithm/": "2026-12-04",
+    "/guides/pinterest-analytics-explained/": "2026-12-04",
+    "/guides/pinterest-board-strategy/": "2026-12-04",
+    "/guides/pinterest-business-account-setup/": "2026-12-04",
+    "/guides/pinterest-keyword-research/": "2026-12-04",
+    "/guides/pinterest-link-blocked-as-spam/": "2026-12-04",
+    "/guides/pinterest-mistakes-to-avoid/": "2026-12-04",
+    "/guides/pinterest-seo-checklist/": "2026-12-04",
+    "/guides/pinterest-seo-guide/": "2026-12-04",
+    "/guides/start-a-blog-pinterest-traffic/": "2026-12-04",
+    "/guides/why-pins-get-no-views/": "2026-12-04",
 }
 def sitemap_lastmod(path):
     return SITEMAP_LASTMOD.get(path, page_lastmod(path))
@@ -620,12 +655,13 @@ def page_home():
     latest = [g for g in GUIDES if g not in featured]
     cats = "".join(cat_card(c) for c in content.CATEGORIES)
     feat = "".join(guide_card(g) for g in featured)
-    lat = "".join(guide_card(g) for g in latest)
+    lat = "".join(guide_card(g) for g in latest[:9])
     body = f"""
 <section class="hero"><div class="wrap">
   <span class="eyebrow">{icon('pin', 14)} Grow on Pinterest — with real data</span>
   <h1>Grow on Pinterest with <em>real data</em>, not hype</h1>
   <p class="lede">Impressions, pin clicks, outbound clicks, Pinterest SEO and niche research — every number from our own beginner account, shown with screenshots. No income claims, ever.</p>
+  <p class="sub">Published by Digital Office Services and run on our own Pinterest account, <a href="https://www.pinterest.com/wexontech/" target="_blank" rel="noopener">@wexontech</a> — the same account every screenshot and number on this site comes from. <a href="/about/">About this site</a>.</p>
   <div class="actions"><a class="btn" href="/start-here/">Start Here {icon('arrow', 17)}</a><a class="btn ghost" href="/guides/">Browse All Guides</a></div>
   <div class="trustrow">
     <span>{icon('check', 16)} Real account numbers, with screenshots</span>
@@ -637,8 +673,13 @@ def page_home():
 <section class="block"><div class="wrap">
   <p class="kicker">Our first month, in numbers</p>
   <h2 class="title">142 → 2,183 impressions. 0 → 9 website visits.</h2>
-  <p class="sub">One beginner account, 30 days, steady fresh pins. Small numbers, honestly labelled — see the full record with screenshots on <a href="/guides/our-pinterest-results/">Our Pinterest Results</a>.</p>
-  <div class="grid c3">{feat}</div>
+  <p class="sub">One beginner account, 30 days, steady fresh pins. Small numbers, honestly labelled — see the full record with screenshots on <a href="/guides/our-pinterest-results/">Our Pinterest Results</a> (updated monthly; figures below are pins linking to this website, 30 days to 25 November 2026).</p>
+  <div class="steps">
+    <div class="step"><span class="n">142 → 2,183</span><h3>Impressions</h3><p>15 pins on 12 November 2026 grew to 36 pins by 25 November. Whole account, same period: 10,637 impressions (30 Oct–29 Nov 2026).</p></div>
+    <div class="step"><span class="n">74</span><h3>Pin clicks</h3><p>People who opened a pin — a 3.39% engagement rate on the 25 November figures. Impressions flatter; pin clicks show real interest.</p></div>
+    <div class="step"><span class="n">9</span><h3>Outbound clicks</h3><p>Actual visits to this website — a 0.41% outbound click rate. This is the number every guide on this site is built to grow.</p></div>
+  </div>
+  <div class="grid c3" style="margin-top:26px">{feat}</div>
 </div></section>
 <section class="block" style="padding-top:6px"><div class="wrap">
   <p class="kicker">Choose your topic</p>
@@ -656,6 +697,11 @@ def page_home():
   </div>
   <p style="margin-top:26px"><a class="btn" href="/start-here/">Open the Start Here roadmap {icon('arrow', 17)}</a></p>
   </div>
+</div></section>
+<section class="block"><div class="wrap">
+  <p class="kicker">How this site works</p>
+  <h2 class="title">Real account, official rules, no hype</h2>
+  <p class="sub">Every guide here is written from one beginner Pinterest account we run ourselves, checked against Pinterest's own help pages and the official terms of every program we mention. Where we show numbers, they are ours — small, dated and screenshot-backed. Where a rule matters, we link the official source so you can confirm it yourself. Some links on this site are affiliate links, disclosed where they appear — see our <a href="/affiliate-disclosure/">Affiliate Disclosure</a>. Start with <a href="/start-here/">Start Here</a>, check the evidence on <a href="/guides/our-pinterest-results/">Our Pinterest Results</a>, or browse the <a href="/resources/">official references</a> behind every guide.</p>
 </div></section>
 <section class="block"><div class="wrap">
   <p class="kicker">Latest guides</p>

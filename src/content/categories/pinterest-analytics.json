@@ -22,6 +22,35 @@
       ]
     },
     {
+      "heading": "Who this section is for",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This section is for anyone who has opened Pinterest Analytics, seen four similar-sounding numbers, and wondered which one actually means 'traffic'. If your impressions are growing but your website visits are not — or if you cannot tell whether a pin 'worked' — start here. You do not need a large account: every example in this section comes from our own beginner account (@wexontech), including the pins that earned nothing."
+        }
+      ]
+    },
+    {
+      "heading": "Read in this order",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "[Pinterest Analytics explained](/guides/pinterest-analytics-explained/) — the four metrics defined, and the funnel that connects them.",
+            "[Which pins get clicks](/guides/which-pins-get-clicks/) — our 36 pins, pin by pin: what earned clicks and what earned zero.",
+            "[Video pins vs image pins](/guides/video-pins-vs-image-pins/) — the five video metrics Pinterest actually gives you, on real pins.",
+            "[Our Pinterest Results](/guides/our-pinterest-results/) — the living monthly record, with screenshots. Check your own month against it."
+          ]
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g6-reading-order.svg",
+          "alt": "Diagram showing how to read a topic section: start with the quick-answer guide, then the core system guides, then apply checklists while publishing, then measure in Analytics monthly",
+          "caption": "Read in order once, then use the checklists as a two-minute audit before every publish."
+        }
+      ]
+    },
+    {
       "heading": "Why we publish our own data",
       "blocks": [
         {
@@ -46,6 +75,20 @@
           ]
         }
       ]
+    },
+    {
+      "heading": "What our data shows, and how to use it",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In the 30 days to 25 November 2026, pins pointing to this website recorded 2,183 impressions, 74 pin clicks and 9 outbound clicks — an engagement rate of 3.39% and an outbound click rate of 0.41%. The whole account recorded 10,637 impressions across 30 October to 29 November 2026. Read those as a funnel, not as three separate scores: each step keeps only a small share of the step before, so the useful question is never 'are my numbers big?' but 'which step is losing the most people?' Fix that step, publish for another month, and measure again."
+        },
+        {
+          "type": "callout",
+          "title": "A monthly review in five minutes",
+          "text": "Write down impressions, pin clicks, outbound clicks and saves for the last 30 days. Divide pin clicks by impressions, and outbound clicks by impressions. Compare with last month — not with anyone else's account. Then change exactly one thing: the topic, the title format, or the page your pins link to."
+        }
+      ]
     }
   ],
   "faqs": [
@@ -64,6 +107,14 @@
     {
       "question": "How often should I check Pinterest Analytics?",
       "answer": "Monthly for decisions, weekly at most for curiosity. Daily checking on a new account mostly measures noise."
+    },
+    {
+      "question": "What is a good engagement rate on Pinterest?",
+      "answer": "There is no official benchmark, and anyone quoting one is guessing. On our own beginner account, 3.39% of impressions became pin clicks in the 30 days to 25 November 2026. Use your own month-over-month trend as the benchmark; a rising rate on rising impressions is what healthy early growth looks like."
+    },
+    {
+      "question": "Why do my Analytics totals not match the sum of my pins?",
+      "answer": "Pinterest groups pins that share the same image and link, so displayed totals and per-pin sums can differ. We publish the displayed totals as the headline numbers and label them as such, rather than quietly picking whichever figure looks larger."
     }
   ],
   "keep_learning": [

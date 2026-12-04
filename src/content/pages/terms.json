@@ -10,7 +10,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Last updated: November 2026. All content on Pinterest Earning Method is published for general education. It is not financial, business or legal advice, and it does not create any professional relationship between you and this website. Decisions about your business, accounts and money are yours; consider qualified professional advice for your specific situation."
+          "text": "Last updated: December 2026. All content on Pinterest Earning Method is published for general education. It is not financial, business or legal advice, and it does not create any professional relationship between you and this website. Decisions about your business, accounts and money are yours; consider qualified professional advice for your specific situation."
         }
       ]
     },
@@ -33,6 +33,15 @@
       ]
     },
     {
+      "heading": "Links to other websites",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This site links to Pinterest, Amazon, AliExpress, Google, the FTC and other third-party websites for reference and, in some cases, through affiliate links (see our [Affiliate Disclosure](/affiliate-disclosure/)). We do not control those websites and are not responsible for their content, terms, prices or privacy practices. A link is provided so you can check the official source yourself — it is not an endorsement of everything on the destination site."
+        }
+      ]
+    },
+    {
       "heading": "Intellectual property and acceptable use",
       "blocks": [
         {
@@ -42,11 +51,24 @@
       ]
     },
     {
+      "heading": "Your responsibilities",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When you act on anything published here, you are responsible for following the current terms of the platforms and programs involved — Pinterest's Community Guidelines, each affiliate program's operating agreement, and the advertising and disclosure laws that apply where you live and where your audience is. Those documents, not this website, govern your accounts and your income. If a guide here and an official program page ever disagree, the official page is right and the guide is out of date — please tell us via the [Contact page](/contact/) so we can fix it."
+        }
+      ]
+    },
+    {
       "heading": "Liability",
       "blocks": [
         {
           "type": "p",
           "text": "To the maximum extent permitted by law, this website is provided 'as is' without warranties, and we are not liable for losses arising from reliance on its content. These terms may be updated; continued use of the site constitutes acceptance of the current version."
+        },
+        {
+          "type": "p",
+          "text": "These terms may be updated as the site evolves; the current version will always be on this page, with its updated date shown above. Questions about these terms go to thedigitalofficeservice@gmail.com or via the [Contact page](/contact/)."
         }
       ]
     }

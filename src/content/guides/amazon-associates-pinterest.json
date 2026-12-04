@@ -6,7 +6,7 @@
   "meta_title": "Amazon Associates on Pinterest: Rules & Signup",
   "description": "Amazon Associates with Pinterest traffic: the signup process, the accepted-networks rule most guides get wrong, and the compliant pins-to-website route.",
   "excerpt": "Amazon Associates is the most common Pinterest affiliate program — and the most commonly misdescribed. Here is the signup process, the traffic-source rule, and the compliant way to use Pinterest with it.",
-  "read_mins": 9,
+  "read_mins": 8,
   "sections": [
     {
       "heading": "Quick answer: use Pinterest to feed your website, not raw links",
@@ -29,6 +29,10 @@
         {
           "type": "p",
           "text": "Amazon Associates requires you to declare your traffic sources (your websites and social accounts) and only use affiliate links in ways the Operating Agreement allows. Amazon maintains a list of accepted social media networks for direct link sharing; Pinterest is not on that list. That means: do not pin raw Amazon affiliate links as pin destinations. Instead, declare your website, place Amazon links on your website's pages with proper disclosure, and let Pinterest pins send visitors to those pages. Always confirm the current position in the Operating Agreement and your account settings — program rules change, and Amazon's own pages are the authority, not this guide."
+        },
+        {
+          "type": "p",
+          "text": "The list itself, from Amazon's Application Review Process help page (checked for this guide): Facebook (open group pages and fan pages, not personal pages), Instagram, Twitter, YouTube, TikTok and Twitch.tv — each listed by its exact account URL, public, and established (Amazon says at least 500 organic followers in most cases). Pinterest is not on that list. Amazon also states that all declared Sites must have robust original content — its rule of thumb is at least 10 posts — and that website content should be recent, generally within the last 60 days. Those two sentences explain most beginner rejections: the account was opened before the website had anything on it."
         }
       ]
     },
@@ -70,6 +74,35 @@
         {
           "type": "p",
           "text": "There is one other sanctioned route, and it is not plain Associates: the Amazon Influencer Program with Storefront linking, where eligible creators connect an Amazon Storefront to their Pinterest business account and affiliate links plus disclosure are applied automatically when they tag eligible products. Approval is not guaranteed and Pinterest describes it as available to eligible creators only. We document the requirements in [making money on Pinterest without a blog](/guides/make-money-on-pinterest-without-a-blog/) — if you are a plain Associate with no Storefront, the pin → your page → Amazon links workflow above remains the compliant route."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Route",
+            "How the click flows",
+            "Status under Amazon's published rules",
+            "What you need"
+          ],
+          "rows": [
+            [
+              "Pins → your declared website → Amazon links",
+              "Pin opens your page; your page carries the tagged Amazon link and disclosure",
+              "Compliant: your website is your declared Site; Pinterest is only a traffic source",
+              "A website you own, declared in Associates Central, with original content"
+            ],
+            [
+              "Raw Associates link as the pin destination",
+              "Pin opens Amazon directly with your tag",
+              "Risky: Pinterest is not on Amazon's accepted social-networks list, so the placement is not a declared Site",
+              "Do not use as a beginner; confirm in writing with Amazon first"
+            ],
+            [
+              "Amazon Influencer Storefront linking",
+              "You tag eligible products; Pinterest applies the affiliate link and disclosure",
+              "Documented for eligible Influencer Program creators only; approval not guaranteed",
+              "Influencer Program acceptance plus a Pinterest business account"
+            ]
+          ]
         }
       ]
     },
@@ -79,6 +112,37 @@
         {
           "type": "p",
           "text": "Amazon's affiliate cookie lasts about 24 hours from the click (with a longer window for items added to cart — check the current terms). Practically: the pin has to reach someone close to buying. Evergreen 'someday' content converts poorly on a 24-hour cookie; specific, problem-solving, gift-intent content converts better. This is a property of the program, not a flaw in your pins — plan content accordingly, and compare with longer-cookie programs like [AliExpress Portals](/guides/aliexpress-affiliate-pinterest/) for slow-burn topics."
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g2-amazon-cookie-timeline.svg",
+          "alt": "Diagram of the Amazon Associates window: click starts an about-24-hour session; cart items added in that window may still count if bought later; new accounts need 3 qualifying sales within 180 days before Amazon reviews their Sites.",
+          "caption": "The short window shapes the content: pins must reach people close to buying, and new accounts face a 180-day clock from application."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Clock",
+            "Length",
+            "What it means for Pinterest content"
+          ],
+          "rows": [
+            [
+              "Click session",
+              "About 24 hours from the click (confirm current terms)",
+              "The purchase decision must be close; seasonal inspiration pinned months early rarely converts on this clock"
+            ],
+            [
+              "Cart additions",
+              "Items added to cart inside the session may still count if bought later — check the current Commission Income Statement",
+              "List-style and gift content can work if the reader carts now and buys soon after"
+            ],
+            [
+              "New-account review",
+              "3 qualifying sales within the first 180 days, then Amazon reviews (Associates Central Help)",
+              "Do not apply with an empty site: the clock starts at application, personal orders do not count"
+            ]
+          ]
         }
       ]
     },
@@ -88,6 +152,31 @@
         {
           "type": "p",
           "text": "Amazon requires a specific disclosure statement on sites using its links (the 'As an Amazon Associate I earn from qualifying purchases' wording — use the current required text from the Operating Agreement) plus clear affiliate disclosure near links. On the Pinterest side, disclose in pin descriptions that the destination contains affiliate links. Both layers, every time — the [affiliate disclosure guide](/guides/pinterest-affiliate-disclosure/) explains how Amazon's wording sits on top of the FTC standard."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Where",
+            "Wording that works",
+            "Wording that fails"
+          ],
+          "rows": [
+            [
+              "Your website (Amazon requirement)",
+              "As an Amazon Associate I earn from qualifying purchases — stated clearly and prominently (Operating Agreement, section 5)",
+              "A disclosure page linked only from the footer, with nothing near the links"
+            ],
+            [
+              "Pin description",
+              "This pin links to my page, which contains affiliate links — I may earn a commission",
+              "#partner or vague thanks-to-the-brand language a reader cannot decode"
+            ],
+            [
+              "Next to the recommendation",
+              "A short plain sentence before the link, in the same place the reader sees the recommendation",
+              "Disclosure after the link, or hidden behind a read-more tap"
+            ]
+          ]
         }
       ]
     }
@@ -108,6 +197,14 @@
     {
       "question": "Can I use Amazon product images on my pins?",
       "answer": "Only as the Operating Agreement and Amazon's image tools allow. Use official link/image tools; don't scrape or alter product images outside the permitted routes."
+    },
+    {
+      "question": "When should I apply — before or after building my site?",
+      "answer": "After. Amazon's help pages say new accounts need 3 qualifying sales within the first 180 days and that Sites need robust original content (rule of thumb: at least 10 posts, recent content). Applying with an empty site starts a clock you cannot pause. Build the pages first, then apply."
+    },
+    {
+      "question": "Does Amazon Storefront linking change the disclosure rule?",
+      "answer": "No. Pinterest's Help Center says affiliate links are applied automatically to tagged Amazon products for eligible Influencer Program creators, but you still owe readers a clear disclosure that your pins can earn you a commission. Automatic linking changes how the tag is attached, not your disclosure obligation."
     }
   ],
   "key_takeaways": [
@@ -133,6 +230,18 @@
     {
       "label": "Amazon Associates Operating Agreement",
       "url": "https://affiliate-program.amazon.com/help/operating/agreement/"
+    },
+    {
+      "label": "Amazon Associates Central Help — Application Review Process (accepted social networks; 3 sales in 180 days)",
+      "url": "https://affiliate-program.amazon.com/help/node/topic/G8TW5AE9XL2VX9VM?pf_rd_p=22197818-8f80-48ce-8862-6f691c22539c&ref_=amb_link_0SCmvU4qQnOltlh4q-t01g_5&pf_rd_r=R7DEJY781RW2A26PBDVF"
+    },
+    {
+      "label": "Amazon Associates Central Help — Account Dormancy (180-day window)",
+      "url": "https://affiliate-program.amazon.com/help/node/topic/G7MJTPEP9NC3YKMG"
+    },
+    {
+      "label": "Pinterest Help Center — Connect Amazon and Pinterest (Storefront linking, eligible creators)",
+      "url": "https://help.pinterest.com/en/business/article/connect-amazon-and-pinterest"
     }
   ]
 }

@@ -32,6 +32,71 @@
       ]
     },
     {
+      "heading": "The 90 days, phase by phase",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Phase",
+            "Do this",
+            "Milestone that tells you it worked",
+            "Guide"
+          ],
+          "rows": [
+            [
+              "Days 1–7: set up",
+              "Create the free business account, claim your website, validate one niche in Pinterest Trends, write your day-one baseline (followers, boards, zero metrics)",
+              "Setup complete; you can open Analytics and see your own empty dashboard",
+              "[Business account setup](/guides/pinterest-business-account-setup/) · [Trends niche research](/guides/pinterest-trends-niche-research/)"
+            ],
+            [
+              "Days 8–30: publish and learn",
+              "Build your keyword list, run the SEO checklist before every publish, publish fresh pins on a fixed rhythm you can keep",
+              "First impressions appear; pins are being shown and tested",
+              "[Pinterest SEO guide](/guides/pinterest-seo-guide/) · [Keyword research](/guides/pinterest-keyword-research/) · [Pin strategy](/guides/pinterest-pin-strategy/)"
+            ],
+            [
+              "Days 31–60: measure and fix",
+              "First monthly Analytics review: find your weakest funnel step (impressions, pin clicks or outbound clicks) and change one thing",
+              "Pin clicks follow impressions; you can name your best topic from data, not hope",
+              "[Analytics explained](/guides/pinterest-analytics-explained/) · [Which pins get clicks](/guides/which-pins-get-clicks/)"
+            ],
+            [
+              "Days 61–90: double down, then choose",
+              "Make more of what earned outbound clicks; only now pick ONE earning route that matches what you already have",
+              "First outbound clicks arriving; one earning route chosen with its rules read",
+              "[Growth roadmap](/guides/how-to-grow-on-pinterest/) · [How to make money on Pinterest](/guides/how-to-make-money-on-pinterest/)"
+            ]
+          ]
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g6-90day-roadmap.svg",
+          "alt": "Diagram of the four phases of the first 90 days on Pinterest: days 1–7 set up and check demand, days 8–30 publish and learn SEO, days 31–60 measure and double down, days 61–90 review and choose one earning route",
+          "caption": "The 90 days in order. Our own first month ran from 142 impressions (12 Nov 2026) to 2,183 impressions with the first 9 outbound clicks (25 Nov 2026)."
+        },
+        {
+          "type": "h3",
+          "text": "If your numbers are flat"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Flat impressions at day 30: check keywords and boards first — [why pins get no views](/guides/why-pins-get-no-views/) and the [impressions guide](/guides/pinterest-impressions/) work through the causes in order.",
+            "Impressions but no pin clicks: the pin is being shown and not opened — title and image text are the fix, covered in [which pins get clicks](/guides/which-pins-get-clicks/).",
+            "Pin clicks but no outbound clicks: the pin promises more than the page delivers, or the link goes to the wrong page — link every pin to the exact page it promises, and see the [traffic guide](/guides/start-a-blog-pinterest-traffic/).",
+            "A link blocked or an account suspended: stop and read the official process first — [blocked-link guide](/guides/pinterest-link-blocked-as-spam/) and [account suspended guide](/guides/pinterest-account-suspended/).",
+            "Before any of that, run the [mistakes guide](/guides/pinterest-mistakes-to-avoid/) — most stalls are on that list, including several of ours."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "The one rule for all 90 days",
+          "text": "Change one thing at a time and judge it monthly. Our impressions rose from 142 to 2,183 while pin count, titles, topics and time all changed together — which is why we cannot credit any single step, and why your own monthly review matters more than any single tip on this page."
+        }
+      ]
+    },
+    {
       "heading": "What 'good' looks like at day 90",
       "blocks": [
         {

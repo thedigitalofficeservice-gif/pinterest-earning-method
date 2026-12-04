@@ -19,6 +19,23 @@
         {
           "type": "p",
           "text": "We read everything, but please understand: we can't review individual Pinterest accounts for free or give personal financial advice. For learning, start with the guides — that's what they're for."
+        },
+        {
+          "type": "p",
+          "text": "The form at the bottom of this page opens your own email program with the message addressed to us — nothing you type into it is stored by this website. Writing directly to the address above works exactly the same way."
+        }
+      ]
+    },
+    {
+      "heading": "Before you email: the three pages that answer most questions",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "New to Pinterest growth? The [Start Here roadmap](/start-here/) gives you the first 90 days in order.",
+            "Wondering whether your numbers are normal? Compare them with our dated record on [Our Pinterest Results](/guides/our-pinterest-results/).",
+            "Checking a platform rule? The [Resources page](/resources/) lists the official page for each rule, with notes on when to use it."
+          ]
         }
       ]
     },
@@ -37,6 +54,50 @@
         {
           "type": "p",
           "text": "To help us answer, include the page address and the exact sentence you are asking about — for a correction, that is the fastest route to a fix. Tell us what you were trying to do when the question came up. We read every message and reply as soon as we can; corrections are read first. There is no fixed turnaround time, so please do not re-send the same message — one copy is enough."
+        }
+      ]
+    },
+    {
+      "heading": "What to write about — and what to check first",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Your message",
+            "Please include",
+            "Faster route, if one exists"
+          ],
+          "rows": [
+            [
+              "A correction to a guide",
+              "The page address and the exact sentence you are questioning",
+              "— corrections are read first"
+            ],
+            [
+              "A question about a guide",
+              "The page address and what you were trying to do when the question came up",
+              "The guide's own FAQ and the [Start Here roadmap](/start-here/) answer most first-month questions"
+            ],
+            [
+              "A topic you want covered",
+              "The problem you are stuck on, in one or two sentences",
+              "The [topic sections](/guides/) show what already exists"
+            ],
+            [
+              "A privacy request",
+              "What data you want accessed, corrected or deleted",
+              "Our [Privacy Policy](/privacy-policy/) explains what we hold"
+            ],
+            [
+              "A problem with your own Pinterest account",
+              "— we cannot fix account problems by email",
+              "Pinterest's own Help Center is the official route; our [account suspended guide](/guides/pinterest-account-suspended/) and [blocked-link guide](/guides/pinterest-link-blocked-as-spam/) explain the official process"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Two honest limits: we cannot review individual Pinterest accounts for free, and we cannot give personal financial advice. What we can do — and do — is keep the guides accurate, publish our own numbers monthly on [Our Pinterest Results](/guides/our-pinterest-results/), and answer questions about the material itself."
         }
       ]
     }

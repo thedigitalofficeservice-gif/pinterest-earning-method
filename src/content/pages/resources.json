@@ -10,29 +10,92 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Links below last checked: 3 December 2026. Official pages move; if a link breaks, tell us via the [Contact page](/contact/)."
+          "text": "Links below last checked: 4 December 2026. Official pages move; if a link breaks, tell us via the [Contact page](/contact/)."
         },
         {
           "type": "p",
           "text": "Platform rules live on platform websites. Before acting on any program detail, check the official source — these are the pages that count."
         },
         {
-          "type": "ul",
-          "items": [
-            "[Pinterest Business](https://business.pinterest.com/) — business accounts, ads and shopping features.",
-            "[Pinterest Help Center](https://help.pinterest.com/) — account, pins, Rich Pins and policy documentation.",
-            "[Pinterest Trends](https://trends.pinterest.com/) — the free tool that shows what people search for by season and region.",
-            "[Pinterest Help Center — Claim your website](https://help.pinterest.com/en/business/article/claim-your-website) — the claiming instructions the business-account setup guide relies on.",
-            "[Pinterest Help Center — Analytics](https://help.pinterest.com/en/business/article/pinterest-analytics) — what each metric means, from Pinterest itself.",
-            "[Amazon Associates Central](https://affiliate-program.amazon.com/) — the Operating Agreement and current program rules.",
-            "[AliExpress Portals](https://portals.aliexpress.com/) — affiliate registration, links, reports and terms.",
-            "[Google AdSense Help](https://support.google.com/adsense/) — eligibility, policies and payments documentation.",
-            "[FTC Endorsement Guides](https://www.ftc.gov/influencers) — the disclosure rules for affiliate and sponsored content in the US.",
-            "[Pinterest Community Guidelines](https://policy.pinterest.com/en/community-guidelines-2025) — the acceptable-use and spam rules every account is judged by.",
-            "[Pinterest Predicts](https://business.pinterest.com/pinterest-predicts/) — Pinterest's official annual trend report (the 2027 edition releases 8 December 2026).",
-            "[Google Search Central](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) — Google's own SEO fundamentals, for the website side of your traffic.",
-            "[Google AdSense Help — ads.txt guide](https://support.google.com/adsense/answer/12171612) — creating and fixing your ads.txt file."
+          "type": "table",
+          "headers": [
+            "Official source",
+            "What it is",
+            "Use it when"
+          ],
+          "rows": [
+            [
+              "[Pinterest Business](https://business.pinterest.com/)",
+              "Pinterest's hub for business accounts, ads and shopping features",
+              "You are setting up or converting to a business account — see our [setup guide](/guides/pinterest-business-account-setup/)"
+            ],
+            [
+              "[Pinterest Help Center](https://help.pinterest.com/)",
+              "Pinterest's own documentation for accounts, pins, Rich Pins and policy",
+              "Any account, pin or policy question — check here before trusting any blog, including ours"
+            ],
+            [
+              "[Pinterest Trends](https://trends.pinterest.com/)",
+              "Pinterest's free tool showing what people search for, by season and region",
+              "You are choosing a niche or a topic — our [Trends guide](/guides/pinterest-trends-niche-research/) shows the workflow"
+            ],
+            [
+              "[Pinterest Help Center — Claim your website](https://help.pinterest.com/en/business/article/claim-your-website)",
+              "The four official ways to claim a website (Merchant Center, HTML tag, HTML file, DNS TXT)",
+              "You are claiming your site — walked through in [how to claim your website](/guides/claim-website-pinterest-rich-pins/)"
+            ],
+            [
+              "[Pinterest Help Center — Analytics](https://help.pinterest.com/en/business/article/pinterest-analytics)",
+              "Pinterest's own definitions of every Analytics metric",
+              "You are reading your numbers — our [analytics guide](/guides/pinterest-analytics-explained/) builds on these definitions"
+            ],
+            [
+              "[Amazon Associates Central](https://affiliate-program.amazon.com/)",
+              "Amazon's affiliate program home, including the Operating Agreement",
+              "Before joining or pinning any Amazon link — see our [Amazon guide](/guides/amazon-associates-pinterest/)"
+            ],
+            [
+              "[AliExpress Portals](https://portals.aliexpress.com/)",
+              "AliExpress's affiliate registration, link tools, reports and terms",
+              "Before joining or pinning any AliExpress link — see our [AliExpress guide](/guides/aliexpress-affiliate-pinterest/)"
+            ],
+            [
+              "[Google AdSense Help](https://support.google.com/adsense/)",
+              "Google's documentation for AdSense eligibility, policies and payments",
+              "You are applying for AdSense — our [AdSense guide](/guides/google-adsense-pinterest-blog/) documents our own application"
+            ],
+            [
+              "[FTC Endorsement Guides](https://www.ftc.gov/influencers)",
+              "The US regulator's disclosure rules for affiliate and sponsored content",
+              "Before publishing any affiliate pin — our [disclosure guide](/guides/pinterest-affiliate-disclosure/) applies them to Pinterest"
+            ],
+            [
+              "[Pinterest Community Guidelines](https://policy.pinterest.com/en/community-guidelines-2025)",
+              "Pinterest's acceptable-use and spam rules — the standard every account is judged by",
+              "Your link was blocked or your account was suspended — see [blocked links](/guides/pinterest-link-blocked-as-spam/) and [suspensions](/guides/pinterest-account-suspended/)"
+            ],
+            [
+              "[Pinterest Predicts](https://business.pinterest.com/pinterest-predicts/)",
+              "Pinterest's annual trend forecast, released each December",
+              "Planning next year's topics — always read the current edition, not last year's"
+            ],
+            [
+              "[Google Search Central](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)",
+              "Google's own SEO fundamentals for websites",
+              "The website side of your traffic — pairs with [starting a blog for Pinterest traffic](/guides/start-a-blog-pinterest-traffic/)"
+            ],
+            [
+              "[Google AdSense Help — ads.txt guide](https://support.google.com/adsense/answer/12171612)",
+              "How to create and fix your ads.txt file",
+              "AdSense reports an ads.txt problem on your site"
+            ]
           ]
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g6-resources-when-to-use.svg",
+          "alt": "Diagram matching six common tasks — setting up, choosing a niche, reading numbers, joining an affiliate program, disclosure rules, and ads — to the official source for each",
+          "caption": "Which official source to check, and when. Platform rules live on platform websites; these are the pages that count."
         }
       ]
     },
@@ -42,13 +105,17 @@
         {
           "type": "ul",
           "items": [
-            "Canva (free plan) — pin design, product mockups and simple graphics.",
-            "Pinterest Analytics (built in) — your impressions, saves and outbound clicks; your most important dashboard.",
-            "Pinterest Trends (free) — demand and seasonality checks before you commit to a niche or topic.",
-            "A keyword list you maintain yourself — a simple spreadsheet of phrases, updated from Pinterest autocomplete.",
-            "Your affiliate dashboards — program reports are the ground truth for clicks, orders and payments.",
-            "A scheduler you trust — Pinterest's built-in scheduler or an established third-party tool, once your volume justifies it."
+            "Canva (free plan) — pin design, product mockups and simple graphics. Use it from day one; upgrade only if you hit a specific free-plan limit.",
+            "Pinterest Analytics (built in, free with a business account) — your impressions, pin clicks, outbound clicks and saves. Use it monthly for decisions; it is your most important dashboard.",
+            "Pinterest Trends (free) — demand and seasonality checks before you commit to a niche or topic. Use it before you create, not after.",
+            "A keyword list you maintain yourself — a simple spreadsheet of phrases, updated from Pinterest autocomplete. Use it every time you write a pin title; see the [keyword research guide](/guides/pinterest-keyword-research/).",
+            "Your affiliate dashboards — program reports are the ground truth for clicks, orders and payments. Use them, not impressions, to judge an earning route.",
+            "A scheduler you trust — Pinterest's built-in scheduler or an established third-party tool, once your volume justifies it. Use it to hold a rhythm you chose, not to increase volume for its own sake."
           ]
+        },
+        {
+          "type": "p",
+          "text": "None of these tools replaces the two habits that actually move the numbers: keyword-first titles and fresh pins on a rhythm you keep. Our account reached its first outbound clicks using free tools only — the dated record is on [Our Pinterest Results](/guides/our-pinterest-results/)."
         }
       ]
     },

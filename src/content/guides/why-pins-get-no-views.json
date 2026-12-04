@@ -5,24 +5,114 @@
   "title": "Why Your Pins Get No Views: 9 Causes Checked on a Real Account",
   "meta_title": "Why Your Pins Get No Views: 9 Causes",
   "description": "Why your Pinterest pins get no views: 9 causes checked on our real account — testing, keywords, duplicates, seasonality and more, each with its fix.",
-  "excerpt": "Pins stuck at zero views? We checked the nine usual causes against our own account's data — including the pins of ours that sat at 5 impressions. Here is the diagnosis order.",
-  "read_mins": 8,
+  "excerpt": "Pins stuck at zero views? We checked the nine usual causes against our own account's data — including pins that sat at 5 impressions — with a diagnosis table, a normal timeline, and the order to work through before you change anything.",
+  "read_mins": 13,
   "sections": [
     {
       "heading": "Quick answer: usually testing, keywords, or time",
       "blocks": [
         {
           "type": "p",
-          "text": "A pin with no views is usually one of three things: Pinterest is still testing it on a small audience, its title contains no words anyone searches for, or it simply hasn't been placed yet — pins routinely take weeks. Our account has pins that sat at 5 impressions in their first week and pins that earned their first click weeks later untouched. Work through the nine causes below in order; the first three explain most zero-view pins."
+          "text": "A pin with no views is usually one of three things: Pinterest is still matching it to its first audiences, its title contains no words anyone searches for, or it simply has not been placed yet — pins routinely take weeks. Pinterest states the long tail explicitly: there is no set engagement window, so a pin can gain engagement hours, days, months or even years after publishing, and older pins can suddenly increase. Our account has pins that sat at 5 impressions in their first week and pins that earned their first click weeks later untouched. Work through the nine causes below in order; the first three explain most zero-view pins. Do not start by deleting, reposting, or assuming a penalty."
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g1-no-views-timeline.svg",
+          "alt": "Timeline diagram: days 0 to 7 first showing, weeks 2 to 4 placement builds, day 30 first fair judgement, later seasonal resurface, then diagnosis if still zero.",
+          "caption": "A normal pin timeline. Judging a 5-day-old pin against a 30-day-old pin manufactures a problem that may not exist."
         }
       ]
     },
     {
-      "heading": "Cause 1: the pin is new and being tested",
+      "heading": "The nine causes at a glance",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "#",
+            "Cause",
+            "Typical symptom",
+            "Quick test",
+            "Fix"
+          ],
+          "rows": [
+            [
+              "1",
+              "New pin, still being matched",
+              "0–single-digit impressions in week 1",
+              "Pin age under 2–3 weeks",
+              "Wait; publish the next fresh pin; judge at 30 days"
+            ],
+            [
+              "2",
+              "No searchable words in title",
+              "Zero impressions at 30+ days",
+              "Title contains no typed search phrase",
+              "Keyword-first titles for future pins ([keyword research](/guides/pinterest-keyword-research/))"
+            ],
+            [
+              "3",
+              "New account, thin track record",
+              "Everything slow, then gradual lift",
+              "Account under ~1 month of steady pinning",
+              "Steady fresh pins; build the evidence base"
+            ],
+            [
+              "4",
+              "Duplicate / near-duplicate pins",
+              "Several pins, all near zero",
+              "Same title/design repeated",
+              "Distinct design + distinct title per pin"
+            ],
+            [
+              "5",
+              "Wrong or vague board",
+              "Pin shown to wrong interests",
+              "Board name matches no search",
+              "Boards named for searches; most relevant board first"
+            ],
+            [
+              "6",
+              "Seasonal topic, wrong month",
+              "Zero now, topic peaks later",
+              "Trends curve peaks in another season",
+              "Publish weeks ahead of the rise; keep the pin for next year"
+            ],
+            [
+              "7",
+              "No Pinterest demand for niche",
+              "Whole niche flat, not one pin",
+              "Trends flat near zero for 2 years",
+              "Change sub-topic or niche"
+            ],
+            [
+              "8",
+              "Weak first impression",
+              "Impressions but no pin clicks; video swipe-away",
+              "Thumbnail unclear; slow hook",
+              "2:3 vertical, readable text, hook in 3 seconds"
+            ],
+            [
+              "9",
+              "Link / destination problems",
+              "Pin clicks but no outbound clicks",
+              "Broken, redirected or homepage link",
+              "Exact-page links, checked in batch"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Read the symptom column first. Zero impressions and impressions-without-clicks are different problems with different fixes, and confusing them wastes weeks. The detailed causes below follow the same order; the diagnosis checklist at the end turns the table into a sequence you can run on any stuck pin in five minutes."
+        }
+      ]
+    },
+    {
+      "heading": "Cause 1: the pin is new and still being matched",
       "blocks": [
         {
           "type": "p",
-          "text": "Every pin starts with a small test audience. Zero or single-digit impressions in week one is the normal starting state, not a failure. On our account, a pin with 5 impressions in its first days later became a normal performer. Fix: none needed — publish the next fresh pin and judge at 30 days."
+          "text": "Every pin starts by being matched to relevant searches, feeds and related pins, and Pinterest uses the engagement it earns to decide what to show next. Zero or single-digit impressions in week one is the normal starting state, not a failure. On our account, a pin with 5 impressions in its first days later became a normal performer, and several pins earned first clicks weeks after publishing with no edits. Pinterest does not publish a fixed testing timetable or audience size, so anyone quoting an exact 'test period' is guessing — but the direction is documented: engagement can arrive long after publishing. Fix: none needed yet. Publish the next fresh pin, keep the rhythm, and judge at 30 days against pins of the same age."
         }
       ]
     },
@@ -31,7 +121,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "If your title doesn't contain a phrase people type, Pinterest cannot match your pin to any search. This was our most expensive early mistake. Fix: one search phrase per pin, first in the title, found via [keyword research](/guides/pinterest-keyword-research/) — autocomplete and Trends, not imagination."
+          "text": "If your title does not contain a phrase people type, Pinterest cannot match your pin to any search. Pinterest's guidance is to give each pin a descriptive title with strong keywords in the description, and to add context everywhere — title, description, link, board, topics. This was our most expensive early mistake: generic titles matched nothing in particular, however good the underlying guides were. Fix: one search phrase per pin, first in the title, found via [keyword research](/guides/pinterest-keyword-research/) — autocomplete and Trends, not imagination. Apply the fix to future pins; do not churn old pins' titles daily chasing a match, because you will destroy the very data that tells you whether the fix worked."
         }
       ]
     },
@@ -40,7 +130,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "A new account has no track record, so test audiences are smaller and placement is slower. Our account needed most of its first month for impressions to move from 142 to 2,183 (pins to this website). Fix: steady fresh pins daily; the evidence base is what you're building."
+          "text": "A new account has no track record, so matching is slower and first audiences are smaller. Our account needed most of its first month for claimed-site impressions to move from 142 (15 pins, 12 Nov 2026) to 2,183 (36 pins, 25 Nov 2026) — growth that followed fresh-pin volume and keyword clarity together, not any single pin. Fix: steady fresh pins on a fixed rhythm (Pinterest's stated guidance is original content weekly, published frequently and consistently), a claimed website, and patience measured in weeks. The evidence base — matched searches, earned clicks, kept pins — is what you are building. See the [growth roadmap](/guides/how-to-grow-on-pinterest/) for the sequence and [our results](/guides/our-pinterest-results/) for the month that proved it."
         }
       ]
     },
@@ -49,7 +139,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Twelve of our pins shared one identical title and earned zero clicks for weeks — identical pins compete for one match instead of covering distinct searches, and sameness reads as low uniqueness. Fix: distinct design + distinct keyword title for every pin, even to the same page."
+          "text": "Twelve of our pins shared one identical title and earned zero clicks for weeks — identical pins compete for one match instead of covering distinct searches, and sameness reads as low uniqueness. Pinterest's distribution guidance warns against repeatedly saving the same pins or uploading content that already exists on Pinterest, noting you may be flagged as spam and temporarily blocked from creating pins. Fix: distinct design + distinct keyword title for every pin, even to the same page. Same page, different searches: problem angle, checklist angle, comparison angle. If you already have duplicates live, leave them (deletion removes late-placement chances) and make every new pin distinct. [Pin strategy](/guides/pinterest-pin-strategy/) sets the cadence without duplicates."
         }
       ]
     },
@@ -58,7 +148,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "A pin saved first to an irrelevant or vaguely-named board sends a confused topical signal. Fix: boards named for searches, each pin to its single most relevant board first. Board names carry keywords just like titles."
+          "text": "A pin saved first to an irrelevant or vaguely-named board sends a confused topical signal. Pinterest advises saving content to a relevant board as part of adding context, and optimising board titles and descriptions with relevant keywords. Fix: boards named for searches, each pin to its single most relevant board first. Board names carry keywords just like titles — 'Pinterest SEO & Growth' can be matched; 'My Stuff' cannot. Audit board names before you blame pins: rename vague boards for the searches they actually contain, and move future pins accordingly. Full method: [board strategy](/guides/pinterest-board-strategy/)."
         }
       ]
     },
@@ -67,7 +157,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "A holiday pin published in January waits eleven months for its searches. [Pinterest Trends](/guides/pinterest-trends-niche-research/) shows each topic's seasonal shape — publish 6–10 weeks ahead of the peak. If your pin's season hasn't arrived, low views are timing, not quality."
+          "text": "A holiday pin published in January waits eleven months for its searches. [Pinterest Trends](/guides/pinterest-trends-niche-research/) shows each topic's seasonal shape over up to two years — publish weeks ahead of the rise (Pinterest's creator guidance is to plan seasonal content 45–60 days in advance and launch before the moment), because a pin published at the peak is still being matched as searches fall. If your pin's season has not arrived, low views are timing, not quality — and Pinterest notes high-quality relevant pins resurface seasonally, so the correct action is to keep the pin, note its season in your keyword sheet, and publish the next seasonal set early. Deleting an out-of-season pin deletes next year's head start."
         }
       ]
     },
@@ -76,7 +166,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Some topics simply aren't searched on Pinterest. Our first niche, gym products, showed near-zero interest in Trends. No title fix rescues a demand problem. Fix: validate demand in Trends before creating; if the line is flat near zero, change niche or sub-topic."
+          "text": "Some topics simply are not searched on Pinterest. Our first niche, gym products, showed near-zero interest in Trends across two years. No title fix rescues a demand problem, and no posting schedule creates searches that do not exist. Fix: validate demand in Trends before creating; if the line is flat near zero, change niche or sub-topic. Distinguish this from Cause 2: Cause 2 is one pin with no searchable words in a searched topic (fixable); Cause 7 is a whole topic nobody searches in any words (not fixable by pinning harder). The Trends veto in [keyword research](/guides/pinterest-keyword-research/) exists to catch this before you invest a month."
         }
       ]
     },
@@ -85,7 +175,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "If the test audience scrolls past — image unclear at thumbnail size, title promising something the image doesn't show — distribution stops. For video pins, the equivalent is a slow hook: half our viewers left inside 10 seconds. Fix: vertical 2:3, readable text, title and image saying the same thing; video hooks inside 3 seconds."
+          "text": "If the first audience scrolls past — image unclear at thumbnail size, title promising something the image does not show — distribution stalls, because engagement is what widens showing. Pinterest recommends high-quality images or videos (blurry or distorted media makes the idea hard to see), a 2:3 aspect ratio for images, vertical formats for its mobile audience, and a strong thumbnail for videos. For video pins, the equivalent failure is a slow hook: on our YouTube cross-posts, 42.9% of Shorts viewers swiped away, with decisions made in the first seconds — the same hook weakness stalls Pinterest video pins. Fix: vertical 2:3, readable text, title and image saying the same thing; video hooks inside 3 seconds with on-screen text for muted viewing. Symptom check: impressions exist but pin clicks do not — that is this cause (or Cause 2), not a matching failure. See [impressions](/guides/pinterest-impressions/) for the step-by-step."
         }
       ]
     },
@@ -94,7 +184,16 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Pins linking to broken pages, redirects or irrelevant destinations earn distrust. A subtler version: the pin links to your homepage while promising a specific guide — clicks die at the mismatch. Fix: exact-page links, checked in batch before scheduling."
+          "text": "Pins linking to broken pages, redirects or irrelevant destinations earn distrust. Pinterest's troubleshooting list starts here for a reason: check where pins link, avoid broken links, make sure pin image, text and keywords match the landing page, and link to a page with additional related content. A subtler version: the pin links to your homepage while promising a specific guide — clicks die at the mismatch, which is exactly what wasted our early clicks. Fix: exact-page links, checked in batch before scheduling; claim your website so published-pin analytics attribute correctly ([claim guide](/guides/claim-website-pinterest-rich-pins/)); and re-check live pins monthly. Symptom check: pin clicks exist but outbound clicks do not — start here. If links are being blocked outright rather than merely mismatched, see [link blocked as spam](/guides/pinterest-link-blocked-as-spam/)."
+        }
+      ]
+    },
+    {
+      "heading": "Worked example: one stuck pin, diagnosed",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pin: a gadget roundup pin, 12 days old, 5 impressions, 0 pin clicks. Diagnosis in order. Age (Cause 1): 12 days is inside the normal matching window — too early to verdict. Title (Cause 2): 'Amazing Gadgets You Need!' contains no phrase anyone types — this is the primary fix, applied to the next pins for the same page ('Small Kitchen Gadgets That Save Space', if autocomplete and Trends support it). Duplicates (Cause 4): two sibling pins share near-identical titles — future pins get distinct phrases. Board (Cause 5): saved to 'Products' — renamed and re-aimed at the kitchen-search board family. Demand (Cause 7): Trends shows steady interest in the problem phrases, so the niche is fine. Links (Cause 9): pin links to the exact roundup page, live and matching. Verdict: keep the pin (it may still be placed, and its 30-day data will confirm the title diagnosis), fix titles and board for the next three fresh pins, judge the set at 30 days. No deletion, no reposting, no penalty assumed — one identified cause, one controlled change."
         }
       ]
     },
@@ -110,14 +209,18 @@
         {
           "type": "ol",
           "items": [
-            "How old is the pin? Under 2–3 weeks: probably testing. Wait.",
-            "Does the title start with a real search phrase? If not, that's the fix — for future pins.",
-            "Is the topic searched on Pinterest at all (Trends)? If flat, it's a niche problem.",
-            "Is it seasonal? Check the shape; publish ahead of peaks.",
-            "Is it a near-duplicate of your other pins? Make the next one distinct.",
-            "Board relevant and keyworded? Destination exact and live?",
-            "Still zero at 30+ days with all of the above right? Retire the angle, keep the pin, move on — some pins simply don't get placed."
+            "How old is the pin? Under 2–3 weeks: probably still being matched. Wait, and judge at 30 days.",
+            "Does the title start with a real search phrase? If not, that is the fix — for future pins.",
+            "Is the topic searched on Pinterest at all (Trends)? If flat for two years, it is a niche problem.",
+            "Is it seasonal? Check the shape; publish ahead of peaks and keep out-of-season pins for next year.",
+            "Is it a near-duplicate of your other pins? Make the next one distinct in design and title.",
+            "Board relevant and keyworded? Destination exact, live and matching the promise?",
+            "Still zero at 30+ days with all of the above right? Retire the angle, keep the pin, move on — some pins simply do not get placed, and the next fresh pin is a better use of the hour."
           ]
+        },
+        {
+          "type": "p",
+          "text": "A final distinction: performance problems (this guide) are not policy problems. If you have received an actual notice — link blocked, account limited, pin removed — that is a different workflow with different fixes; start with [link blocked as spam](/guides/pinterest-link-blocked-as-spam/) or [account suspended](/guides/pinterest-account-suspended/) as applicable. Do not treat a quiet pin as a policy event, and do not treat a policy notice as a content problem."
         }
       ]
     },
@@ -140,44 +243,56 @@
   "faqs": [
     {
       "question": "How long should I wait before worrying about a pin with no views?",
-      "answer": "At least 2–3 weeks, and judge at 30 days. Our pins earned first clicks weeks after publishing with no edits."
+      "answer": "At least 2–3 weeks, and judge at 30 days. Pinterest states there is no set engagement window — engagement can arrive hours, days, months or years later. Our pins earned first clicks weeks after publishing with no edits. Compare pins only at the same age."
     },
     {
       "question": "Should I delete zero-view pins?",
-      "answer": "Generally no — deletion removes their chance of late placement. Fix future pins instead. Remove only pins that break policy or link to dead pages."
+      "answer": "Generally no — deletion removes their chance of late or seasonal placement, which Pinterest says happens for relevant pins. Fix future pins instead. Remove only pins that break policy or link to dead pages you cannot repair."
     },
     {
       "question": "Can one bad pin hurt my whole account?",
-      "answer": "A single weak pin doesn't poison an account; patterns do (spammy duplicates, misleading links). Keep the pattern clean and individual zeros are just data."
+      "answer": "A single weak pin does not poison an account; patterns do (spammy duplicates, misleading links, repetitive affiliate volume). Pinterest warns that repeatedly saving the same pins may be flagged as spam. Keep the pattern clean and individual zeros are just data."
     },
     {
       "question": "My older pins get views but new ones don't. Why?",
-      "answer": "Older pins have had time to be placed; new ones are in testing. That's the normal sequence, not a decline — compare pins at the same age."
+      "answer": "Older pins have had time to be placed; new ones are still being matched. That is the normal sequence, not a decline — compare pins at the same age. If new pins stay at zero past 30 days while older pins at the same age had moved, then work the diagnosis order (keywords first)."
+    },
+    {
+      "question": "My pin gets impressions but no clicks. Is that 'no views'?",
+      "answer": "No — it is a different funnel step with a different fix. Impressions without pin clicks mean the pin is being matched but not chosen: thumbnail clarity, title promise, or keyword-to-intent match. Work Cause 8 and Cause 2, and see [Pinterest impressions](/guides/pinterest-impressions/) for the full step diagnosis."
+    },
+    {
+      "question": "Should I edit a stuck pin's title to add keywords?",
+      "answer": "Prefer fixing future pins and keeping the stuck pin as evidence. Editing can help if the title is genuinely keywordless, but repeated edits destroy your ability to learn what worked, and Pinterest's freshness factor rewards new distinct pins over churned old ones. One considered edit is reasonable; daily title-chasing is not."
+    },
+    {
+      "question": "When is zero views actually a policy problem?",
+      "answer": "When Pinterest tells you so: a blocked link, a removed pin, a limited account, or a notice in your account. Silence is performance; a notice is policy. Handle notices via the [link-blocked](/guides/pinterest-link-blocked-as-spam/) and [account-suspended](/guides/pinterest-account-suspended/) guides — do not guess at penalties from quiet pins."
     }
   ],
   "key_takeaways": [
-    "Zero views in week one is usually testing, not failure. Judge at 30 days.",
-    "Keywordless titles are the most common fixable cause.",
-    "Duplicates compete with themselves — distinct title and design per pin.",
-    "Check demand (Trends) and seasonality before blaming the pin.",
-    "Work the diagnosis in order; retire angles, not pins."
+    "Zero views in week one is usually matching, not failure. Judge at 30 days, same age, same scope.",
+    "Keywordless titles are the most common fixable cause — one real search phrase per pin, first in the title.",
+    "Duplicates compete with themselves — distinct title and design per pin; never delete your way to growth.",
+    "Check demand (Trends) and seasonality before blaming the pin; keep out-of-season pins for resurfacing.",
+    "Work the diagnosis in order; retire angles, not pins. Silence is performance, a notice is policy."
   ],
   "sources": [
     {
-      "label": "Pinterest Help Center",
-      "url": "https://help.pinterest.com/"
+      "label": "Pinterest Help Center — Pin performance and distribution",
+      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
     },
     {
-      "label": "Pinterest Trends",
+      "label": "Pinterest Create — How to increase your discoverability on Pinterest",
+      "url": "https://create.pinterest.com/en-gb/blog/how-to-increase-discoverability-seo-pinterest"
+    },
+    {
+      "label": "Pinterest Trends (tool)",
       "url": "https://trends.pinterest.com/"
     },
     {
-      "label": "Pinterest Business",
-      "url": "https://business.pinterest.com/"
-    },
-    {
-      "label": "Pinterest Help Center — Pin performance and distribution",
-      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+      "label": "Pinterest Help Center — Browse Pinterest Trends",
+      "url": "https://help.pinterest.com/en/business/article/pinterest-trends"
     },
     {
       "label": "Pinterest Help Center — Prevent rate limit blocks",

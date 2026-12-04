@@ -10,7 +10,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Last updated: November 2026. This website is an educational publication. We do not sell personal information, we do not run user accounts, and we do not collect payment information. This policy explains the data involved in visiting the site, emailing us, clicking affiliate links, and — when enabled — analytics and advertising cookies."
+          "text": "Last updated: December 2026. This website is an educational publication. We do not sell personal information, we do not run user accounts, and we do not collect payment information. This policy explains the data involved in visiting the site, emailing us, clicking affiliate links, watching an embedded video, and — when enabled — analytics and advertising cookies."
         }
       ]
     },
@@ -48,6 +48,15 @@
       ]
     },
     {
+      "heading": "Videos on this site",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Some guides include one of our own short videos. These are click-to-load: the page shows a play button, and the YouTube player (served from YouTube's no-cookie domain) is only created after you press play. Nothing is sent to YouTube merely because you opened the page. Once you play a video, YouTube's own privacy policy governs what it collects."
+        }
+      ]
+    },
+    {
       "heading": "Affiliate links",
       "blocks": [
         {
@@ -57,11 +66,28 @@
       ]
     },
     {
+      "heading": "Links to other websites",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This site links to Pinterest, Amazon, AliExpress, Google, the FTC and other third-party websites. Once you leave this site, the destination's privacy policy applies, not ours. We link to official pages because they are the authority for platform rules; linking is not an endorsement of a company's data practices."
+        }
+      ]
+    },
+    {
       "heading": "Your rights and contact",
       "blocks": [
         {
           "type": "p",
           "text": "Depending on where you live, you may have rights to access, correct or delete personal data we hold about you (for example, emails you sent us). Contact us at thedigitalofficeservice@gmail.com with any privacy request and we will respond within a reasonable time. We may update this policy as the site evolves; the current version will always be on this page, with its updated date shown above."
+        },
+        {
+          "type": "p",
+          "text": "Email correspondence is kept only as long as needed to respond and to maintain the record of a correction or privacy request, and is then deleted in the ordinary course of managing the mailbox. This site is a general-audience educational publication and is not directed at children; we do not knowingly collect personal information from children, and if you believe a child has emailed us, contact us and we will delete the message."
+        },
+        {
+          "type": "p",
+          "text": "If this policy changes — for example when analytics or advertising is first enabled — the change will be made on this page and the 'Last updated' date above will change with it. Questions about this policy go to the same address: thedigitalofficeservice@gmail.com, or via the [Contact page](/contact/)."
         }
       ]
     }

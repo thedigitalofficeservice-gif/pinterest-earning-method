@@ -6,7 +6,7 @@
   "meta_title": "Pinterest Impressions: Why Low & How to Raise Them",
   "description": "Why your Pinterest impressions are low or dropping, and how to raise them: new-account testing, keywords, fresh pins, seasonality.",
   "excerpt": "Low impressions on a new Pinterest account are normal — Pinterest is testing you. Here is why impressions start near zero, what raises them, and what our own graph actually did.",
-  "read_mins": 8,
+  "read_mins": 10,
   "sections": [
     {
       "heading": "Quick answer: low impressions are the starting state",
@@ -79,6 +79,56 @@
       ]
     },
     {
+      "heading": "Diagnostic table: symptom → likely cause → first test",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Symptom",
+            "Most likely cause",
+            "First test (14 days)",
+            "Do not do"
+          ],
+          "rows": [
+            [
+              "Near-zero impressions, new account",
+              "Testing period + few fresh pins",
+              "Publish 1 fresh pin/day, distinct keywords",
+              "Delete and restart the account"
+            ],
+            [
+              "Impressions on one pin only",
+              "That pin matched a search; others unclear",
+              "Remake its angle for 3 related guides",
+              "Copy its title onto every pin"
+            ],
+            [
+              "Sudden drop across all pins",
+              "Seasonality or fewer fresh pins",
+              "Check Trends for your keywords; resume cadence",
+              "Mass-delete old pins"
+            ],
+            [
+              "Impressions up, clicks flat",
+              "Creative/promise problem, not distribution",
+              "New images + specific titles",
+              "Chase more impressions"
+            ]
+          ]
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g4-impressions-diagnosis.svg",
+          "alt": "Diagram: check new account, unclear topic, and too few fresh pins in order when impressions are low",
+          "caption": "Check in order. Most low-impression accounts fail at step 2 or 3, not step 1."
+        },
+        {
+          "type": "p",
+          "text": "Our own graph: 142 impressions (15 pins, 12 Nov 2026) to 2,183 impressions (36 pins, 25 Nov 2026) for pins to this website. The change was more fresh pins matched to searches — not a trick. If impressions fall, work through [why pins get no views](/guides/why-pins-get-no-views/) before assuming a penalty."
+        }
+      ]
+    },
+    {
       "heading": "What our graph actually did",
       "blocks": [
         {
@@ -141,6 +191,10 @@
     {
       "question": "How long before impressions pick up?",
       "answer": "On our account, the climb was visible within the first month of daily fresh pins, with individual pins often taking weeks to be placed. Give a new account 30–90 days of steady publishing."
+    },
+    {
+      "question": "Can I buy impressions or use engagement groups to raise them?",
+      "answer": "Do not. Artificial engagement violates Pinterest's Community Guidelines and teaches Pinterest the wrong audience. It also destroys your analytics: you can no longer tell which pins real searchers want. Earn distribution with fresh, searchable pins instead."
     }
   ],
   "key_takeaways": [

@@ -5,21 +5,69 @@
   "title": "How the Pinterest Algorithm Works: The 4 Signals Pinterest Names",
   "meta_title": "How the Pinterest Algorithm Works (4 Signals)",
   "description": "How the Pinterest algorithm works: the 4 signals Pinterest itself names — engagement, relevance, uniqueness and quality — mapped to our real account data.",
-  "excerpt": "Pinterest names four ranking factors: engagement, relevance, uniqueness and quality. Here is what each means in practice, and how our own account's data exposes the weak one.",
-  "read_mins": 8,
+  "excerpt": "Pinterest names four discoverability factors: relevance, uniqueness, content quality and user engagement. Here is what each means in Pinterest's own words, how distribution widens or stalls, and how our account's data exposes our weak one.",
+  "read_mins": 11,
   "sections": [
     {
-      "heading": "Quick answer: four named signals",
+      "heading": "Quick answer: four named factors, no hack",
       "blocks": [
         {
           "type": "img",
           "src": "/assets/img/algorithm-factors.svg",
           "alt": "Diagram of the four ranking factors Pinterest names: relevance, engagement, uniqueness and quality.",
-          "caption": "Pinterest names four ranking factors. Relevance is the one a beginner fully controls on day one — start there."
+          "caption": "Pinterest names four discoverability factors. Relevance is the one a beginner fully controls on day one — start there."
         },
         {
           "type": "p",
-          "text": "Pinterest describes its ranking in terms of four broad factors: engagement (how people interact with a pin), relevance (how well the pin matches a search), uniqueness (how fresh and distinct the pin is), and quality (how trustworthy and well-made the pin and its source are). There is no single 'algorithm hack' — there is a matching system that rewards pins which are clearly about something searchable, genuinely new, and proven to interest the people shown them. Our account's data maps cleanly onto the four: relevance and uniqueness we fixed first (keyword titles, fresh pins daily) and impressions followed; engagement — specifically saves — is still our weak signal, at 0–1 saves."
+          "text": "Pinterest describes discoverability in terms of four factors: relevance (the pin clearly shows what it is about, so it can be matched to the right audience), uniqueness (original ideas and imagery new to the platform are highlighted), content quality (sharp visuals, working links, content that looks right on desktop and mobile), and user engagement (saves, clicks, comments and shares — the more people engage, the more the pin shows up). Pinterest also states the mechanism plainly: as people search, save and engage with a pin, Pinterest uses that engagement to determine what content is most relevant to share. There is no single 'algorithm hack' — there is a matching system that rewards pins which are clearly about something searchable, genuinely new, and proven to interest the people shown them."
+        },
+        {
+          "type": "p",
+          "text": "Our account's data maps cleanly onto the four. Relevance and uniqueness we fixed first (keyword titles, fresh pins on a steady rhythm) and impressions followed — claimed-site impressions grew from 142 (15 pins, 12 Nov 2026) to 2,183 (36 pins, 25 Nov 2026). Engagement — specifically saves — is still our weak signal, at 0–1 saves in the same windows. That pattern is the most useful thing this guide can teach you: name your weak factor from your funnel, then fix that one. The rest of this guide takes each factor in turn, in Pinterest's terms, with the beginner action that moves it."
+        }
+      ]
+    },
+    {
+      "heading": "The four factors at a glance",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Factor (Pinterest's term)",
+            "What Pinterest says it means",
+            "Beginner action",
+            "Our account's evidence"
+          ],
+          "rows": [
+            [
+              "Relevance",
+              "Pin clearly shows what it is about; descriptive title, strong keywords in description, image reflects content",
+              "One search phrase per pin, first in the title ([keyword research](/guides/pinterest-keyword-research/))",
+              "Generic early titles matched nothing; keyword titles preceded the impressions growth"
+            ],
+            [
+              "Uniqueness",
+              "Original ideas and imagery new to the platform are highlighted",
+              "Fresh design + distinct title per pin; original content weekly",
+              "Twelve duplicate-title pins earned zero clicks for weeks"
+            ],
+            [
+              "Content quality",
+              "Sharp, well-lit visuals; links work; looks good on desktop and mobile",
+              "2:3 vertical, readable text, exact-page links, claimed website",
+              "Homepage links wasted early clicks; exact-page links fixed the step"
+            ],
+            [
+              "User engagement",
+              "Saves, clicks, comments, shares — more engagement, more showing",
+              "Hooks in 3 seconds (video); save-worthy structure (images)",
+              "3.39% pin clicks, 0.41% outbound, 0–1 saves — saves are the gap"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Pinterest does not publish weights or a ranking order for these factors, and any guide that ranks them precisely is inventing precision. What can be said from Pinterest's own pages is directional: relevance determines who can be matched, engagement determines whether showing widens, uniqueness favours the fresh over the repeated, and quality (including link quality and context from title, description, board and topics) supports the match. Treat the table as a diagnostic, not a formula."
         }
       ]
     },
@@ -28,7 +76,11 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Relevance is keyword matching: the words in your pin title, description, board name, image text and the page you link to, compared against what the searcher typed. It is the signal a beginner controls most completely, and the one our early pins failed — generic titles matched nothing in particular. The fix is the whole [SEO system](/guides/pinterest-seo-guide/): one search phrase per pin, first in the title, supported in the description, on a board named for the search."
+          "text": "Relevance is keyword matching: the words in your pin title, description, board name, image text, topic tags and the page you link to, compared against what the searcher typed and what the viewer is interested in. Pinterest's guidance is explicit — give each pin a descriptive title, put clear details and strong keywords in the description, and make sure the image accurately reflects the content. It also advises adding context everywhere it fits: title, description, link, a strong video thumbnail, and a relevant board. It is the signal a beginner controls most completely, and the one our early pins failed — generic titles matched nothing in particular."
+        },
+        {
+          "type": "p",
+          "text": "Worked example. Weak pin: title 'Great Tips!', image text 'Must Read', board 'My Stuff', linking to a homepage. Pinterest has almost no words to match, so the pin can only be shown broadly and vaguely — if at all. Strong pin on the same content: title 'Pinterest Impressions Low? 6 Causes & Fixes', description listing the causes in natural sentences, board 'Pinterest SEO & Growth', image text repeating the search phrase, linking to the exact [impressions guide](/guides/pinterest-impressions/). Every surface now says the same searchable thing. The fix is the whole [SEO system](/guides/pinterest-seo-guide/): one search phrase per pin, first in the title, supported in the description, on a board named for the search. Relevance is not keyword stuffing — it is one clear topic, stated consistently."
         }
       ]
     },
@@ -37,7 +89,11 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Pinterest favours fresh pins: content it has not seen before. A new image, or the same destination with a genuinely new design and title, counts as fresh; re-pinning identical content does not. Uniqueness is why a steady rhythm of new pins outperforms a static library — each fresh pin is a new ranking candidate. It is also why our twelve duplicate-title pins underperformed: identical titles signalled sameness where the system rewards distinctness. See [pin strategy](/guides/pinterest-pin-strategy/)."
+          "text": "Pinterest favours fresh pins: original ideas and imagery new to the platform. A new image, or the same destination with a genuinely new design and title, counts as fresh; re-pinning identical content does not — Pinterest's distribution guidance warns against repeatedly saving the same pins or uploading content that already exists, noting you may be flagged as spam and temporarily blocked from creating pins. Uniqueness is why a steady rhythm of new pins outperforms a static library: each fresh pin is a new matching candidate. Pinterest's stated cadence guidance is to create original content weekly and publish frequently and consistently — it publishes no pins-per-day benchmark, so any exact daily quota in a guide is that guide's invention."
+        },
+        {
+          "type": "p",
+          "text": "It is also why our twelve duplicate-title pins underperformed: identical titles signalled sameness where the system rewards distinctness, and identical pins compete for one match instead of covering distinct searches. Fresh does not mean frantic. Three genuinely distinct pins to one strong page — problem angle, checklist angle, comparison angle, each with its own search phrase — beat twelve near-copies. See [pin strategy](/guides/pinterest-pin-strategy/) for how we set cadence without duplicates."
         }
       ]
     },
@@ -46,7 +102,11 @@
       "blocks": [
         {
           "type": "p",
-          "text": "When a test audience clicks, saves or watches a pin, distribution widens; when they scroll past, it stalls. Saves are the strongest 'worth keeping' signal, clicks show interest, and outbound clicks show the pin delivered someone to a destination. Our funnel — 3.39% pin-click rate, 0.41% outbound rate, near-zero saves — tells a precise story: our pins earn opens, some earn visits, almost none earn keeps. That pattern points at content format (announcements vs reference material), not at a penalty. If your engagement is weak, diagnose by step with the [analytics guide](/guides/pinterest-analytics-explained/)."
+          "text": "When the people first shown a pin click, save, comment, share or watch, distribution widens; when they scroll past, it stalls. Pinterest encourages exactly the behaviours that feed this: invite saves and follows, reply to comments, and create content worth keeping — adding that the more ideas are saved or the account is followed, the more content shows up across Pinterest. Saves are the clearest 'worth keeping' signal, pin clicks show interest, and outbound clicks show the pin delivered someone to a destination. Our funnel — 3.39% pin-click rate, 0.41% outbound rate, near-zero saves — tells a precise story: our pins earn opens, some earn visits, almost none earn keeps. That pattern points at content format (announcements versus reference material), not at a penalty."
+        },
+        {
+          "type": "p",
+          "text": "Diagnose by step, not by mood. Impressions with no pin clicks: the first impression (image, title, match) is failing. Pin clicks with no outbound clicks: the opened pin is not delivering the title's promise, or the destination mismatches. Outbound clicks with no saves: the content is useful once but not keep-worthy — add steps, checklists, tables or comparisons that reward saving. If your engagement is weak, work the funnel with the [analytics guide](/guides/pinterest-analytics-explained/) and compare only pins of the same age. Engagement also varies with language, location, seasons, holidays, formats and trending topics, per Pinterest — so a dip is not automatically a quality verdict."
         }
       ]
     },
@@ -55,31 +115,41 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Quality covers the pin itself (clear image, readable text, honest promise) and the source behind it (a claimed website, a complete profile, pages that deliver what pins promise). Claiming your website, keeping metadata clean, and linking to exact pages all feed this signal. So does consistency: an account that publishes steadily looks like a real publisher. Our [business account setup guide](/guides/pinterest-business-account-setup/) covers the trust basics."
+          "text": "Quality covers the pin itself (clear image, readable text, honest promise) and the source behind it (a claimed website, a complete profile, pages that deliver what pins promise). Pinterest's distribution checklist is concrete: avoid broken links, make sure pin image, text and keywords match the landing page, link to a page with additional related content, keep the site loading fast, maintain a safe domain, claim your website so published-pin analytics are attributed correctly, and create quality pins — high-quality images or videos, with a 2:3 aspect ratio recommended for images. Claiming your website, keeping metadata clean, and linking to exact pages all feed this signal. So does consistency: an account that publishes steadily looks like a real publisher. Our [business account setup guide](/guides/pinterest-business-account-setup/) and the [claim-your-website guide](/guides/claim-website-pinterest-rich-pins/) cover the trust basics step by step."
         }
       ]
     },
     {
-      "heading": "How the signals combine: the test-audience model",
+      "heading": "How distribution widens — or stalls",
       "blocks": [
         {
+          "type": "img",
+          "src": "/assets/img/g1-algorithm-distribution.svg",
+          "alt": "Flow diagram: publish a fresh pin, a first audience sees it, engagement widens distribution or weak engagement stalls it, and strong pins resurface later.",
+          "caption": "Distribution in practice. Pinterest does not publish a fixed test size — judge the pattern over 30 days, not the first week."
+        },
+        {
           "type": "p",
-          "text": "In practice, a new pin is shown to a small audience first. Relevance decides who that audience is; engagement decides whether distribution widens; uniqueness decides how much the system favours the pin over older copies; quality breaks ties. This explains the beginner experience exactly: pins sit near zero while being tested, then move — sometimes weeks later, untouched, as ours did. It also explains why no single trick works: you need to be matchable, fresh, interesting and trustworthy at the same time."
+          "text": "In practice, a new pin is shown to a first audience matched by relevance; engagement from that audience determines whether showing widens; uniqueness favours the pin over older copies; quality supports the match throughout. Pinterest does not publish the size of any first audience or a fixed testing timetable, so treat 'test audience' as a practical description of the pattern, not as Pinterest's term. What Pinterest does publish is the long tail: there is no set engagement window, so a pin can gain engagement hours, days, months or even years after publishing, and high-quality relevant pins can resurface seasonally. That explains the beginner experience exactly: pins sit near zero while being matched, then move — sometimes weeks later, untouched, as ours did. It also explains why no single trick works: you need to be matchable, fresh, interesting and trustworthy at the same time."
         }
       ]
     },
     {
-      "heading": "What to do with this",
+      "heading": "What to do with this (in order)",
       "blocks": [
         {
           "type": "ol",
           "items": [
-            "Relevance first: keyword-first titles from real searches ([keyword research](/guides/pinterest-keyword-research/)).",
-            "Uniqueness always: fresh design + distinct title per pin, on a fixed rhythm.",
-            "Engagement by format: hooks in 3 seconds for video; save-worthy structure (steps, checklists) for images.",
-            "Quality basics: claimed website, exact-page links, honest promises, complete profile.",
-            "Measure monthly by funnel step; strengthen the weakest signal, one at a time."
+            "Relevance first: keyword-first titles from real searches ([keyword research](/guides/pinterest-keyword-research/)), descriptive titles, strong keywords in descriptions, boards named for searches.",
+            "Uniqueness always: fresh design + distinct title per pin, original content on a fixed weekly rhythm. No duplicates, no re-uploads.",
+            "Engagement by format: hooks in 3 seconds for video; save-worthy structure (steps, checklists, comparisons) for images; invite saves explicitly.",
+            "Quality basics: claimed website, exact-page links checked in batch, honest promises, complete profile, fast-loading pages.",
+            "Measure monthly by funnel step; strengthen the weakest factor, one at a time. Our current weakest is saves — yours is whatever your funnel says it is."
           ]
+        },
+        {
+          "type": "p",
+          "text": "If impressions are the weak step, start with [Pinterest impressions](/guides/pinterest-impressions/); if pins sit at zero, work [why pins get no views](/guides/why-pins-get-no-views/) in order. The algorithm rewards the same things readers do: clarity about topic, genuine newness, and content worth keeping. That is good news — it means the optimisation and the honesty point in the same direction."
         }
       ]
     }
@@ -87,44 +157,60 @@
   "faqs": [
     {
       "question": "Is there a Pinterest shadowban?",
-      "answer": "Pinterest does not publish a 'shadowban' concept. Low distribution on a new account is almost always the test-audience model plus weak relevance — both fixable. Check keywords and freshness before assuming suppression."
+      "answer": "Pinterest does not publish a 'shadowban' concept. Low distribution on a new account is almost always the matching-plus-engagement model with weak relevance — both fixable. Check keywords, freshness, duplicates and link health (Pinterest's own troubleshooting list) before assuming suppression. Genuine policy issues are a separate matter; see our [account suspended guide](/guides/pinterest-account-suspended/) if you have received an actual notice."
     },
     {
       "question": "Does posting time affect the algorithm?",
-      "answer": "Far less than relevance and freshness. Fixed times help your data comparability; they are not a ranking lever by themselves."
+      "answer": "Far less than relevance, freshness and engagement. Pinterest publishes no best day or hour; its timing guidance is regularity (original content weekly) and seasonal lead time. Fixed times help your data comparability; they are not a ranking lever by themselves."
     },
     {
       "question": "Do followers affect ranking?",
-      "answer": "Only indirectly. Search matching does the heavy lifting — our account reached 10k monthly views with 1 follower."
+      "answer": "Only indirectly. Pinterest matches pins to people beyond your followers who are looking for that content, and search does the heavy lifting — our account reached 10,637 whole-account impressions in 30 days (to 29 Nov 2026) with 1 follower. Follows help at the margin ('the more your account is followed, the more your content shows up'), but they are not the entry ticket."
     },
     {
       "question": "How long does a pin take to rank?",
-      "answer": "Weeks is normal. Several of our pins earned first clicks weeks after publishing with no edits. Judge pins at 30+ days."
+      "answer": "Weeks is normal, and Pinterest states there is no set engagement window — engagement can arrive hours, days, months or years after publishing. Several of our pins earned first clicks weeks after publishing with no edits. Judge pins at 30+ days, compared at the same age."
+    },
+    {
+      "question": "Are saves really more important than clicks?",
+      "answer": "Pinterest lists saves, clicks, comments and shares together as engagement, and separately encourages saves because saved ideas show up more across Pinterest. It does not publish a precise weighting, so any exact ranking of signals is invented. Practically: saves signal keep-worthiness, outbound clicks signal delivered value — a healthy account needs both, and our near-zero saves are a format problem to fix, not a number to game."
+    },
+    {
+      "question": "Does deleting weak pins help the algorithm?",
+      "answer": "Generally no. Deletion removes a pin's chance of late or seasonal resurfacing, which Pinterest explicitly says happens. Fix future pins (keywords, freshness, format) and remove only pins that break policy or link to dead pages. Patterns matter more than individual zeros."
+    },
+    {
+      "question": "What is the single best beginner move?",
+      "answer": "Relevance: one real search phrase per pin, first in a descriptive title, supported in the description, on a relevant board, linking to a matching page. It is fully in your control on day one, it is the first factor Pinterest names, and it is the change that preceded our impressions growth. Everything else compounds on top of it."
     }
   ],
   "key_takeaways": [
-    "Four named signals: engagement, relevance, uniqueness, quality.",
-    "Relevance (keywords) and uniqueness (fresh pins) are the beginner's controllable levers.",
-    "Our weak signal is saves (0–1) — a content-format problem, not a penalty.",
-    "New pins are tested on small audiences first; slow starts are the system working, not failing.",
-    "Strengthen the weakest signal monthly; change one variable at a time."
+    "Four named factors: relevance, uniqueness, content quality, user engagement — in Pinterest's own terms.",
+    "Relevance (keywords) and uniqueness (fresh pins) are the beginner's controllable levers; start there.",
+    "Our weak factor is saves (0–1) — a content-format problem, not a penalty.",
+    "Distribution widens with engagement and has no set window; slow starts are the system working, not failing.",
+    "Strengthen the weakest factor monthly; change one variable at a time and compare pins at the same age."
   ],
   "sources": [
     {
-      "label": "Pinterest Business",
-      "url": "https://business.pinterest.com/"
+      "label": "Pinterest Create — How to increase your discoverability on Pinterest (four factors)",
+      "url": "https://create.pinterest.com/en-gb/blog/how-to-increase-discoverability-seo-pinterest"
     },
     {
-      "label": "Pinterest Help Center",
-      "url": "https://help.pinterest.com/"
+      "label": "Pinterest Help Center — Pin performance and distribution",
+      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+    },
+    {
+      "label": "Pinterest Create — How to create Pin and board content (formats)",
+      "url": "https://create.pinterest.com/en-ph/product-features/how-to-create-pins/"
     },
     {
       "label": "Pinterest Trends",
       "url": "https://trends.pinterest.com/"
     },
     {
-      "label": "Pinterest Help Center — Pin performance and distribution",
-      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+      "label": "Pinterest Help Center — Pinterest Analytics",
+      "url": "https://help.pinterest.com/en/business/article/pinterest-analytics"
     }
   ]
 }

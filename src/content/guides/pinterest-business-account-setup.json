@@ -6,7 +6,7 @@
   "meta_title": "Pinterest Business Account Setup Guide",
   "description": "Pinterest business account setup step by step: create or convert, claim your website, Rich Pins and Analytics — the exact setup we use ourselves.",
   "excerpt": "A free business account is the foundation of everything on Pinterest: Analytics, Rich Pins and a claimed website. Here is the exact setup we run on our own account.",
-  "read_mins": 9,
+  "read_mins": 8,
   "sections": [
     {
       "heading": "Quick answer: free, 15 minutes, non-negotiable",
@@ -40,6 +40,36 @@
             "Choose your business type honestly (creator, blogger, shop, service). It affects which features Pinterest surfaces, not your ranking.",
             "Complete the profile: a clear name (your brand, searchable), a profile photo, and a bio that says who you help and with what — keyworded, like a pin title."
           ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Personal account",
+            "Business account (free)"
+          ],
+          "rows": [
+            [
+              "Pinterest Analytics",
+              "Not available",
+              "Impressions, saves, pin clicks, outbound clicks and audience insights"
+            ],
+            [
+              "Website claiming",
+              "Possible, but Pinterest recommends a business account to get the most from it",
+              "Claimed-site attribution plus website analytics"
+            ],
+            [
+              "Ads and catalogs",
+              "Not available",
+              "Ads, product catalogs and merchant features if you sell"
+            ],
+            [
+              "Cost",
+              "Free",
+              "Free — conversion keeps your pins, boards and followers"
+            ]
+          ]
         }
       ]
     },
@@ -49,6 +79,46 @@
         {
           "type": "p",
           "text": "Claiming connects your domain to your account: pins from your site are attributed to you, your profile photo appears on them, and you unlock website analytics (which pins send you traffic). Pinterest's own instructions are the authority — follow [Claim your website](https://help.pinterest.com/en/business/article/claim-your-website) in the Help Center. The usual routes are adding a meta tag to your site's homepage, uploading an HTML file, or a DNS TXT record; on most site builders the meta tag is simplest. We claimed this site with the meta-tag route. After claiming, verify in Settings that the domain shows as claimed, then check Analytics → your claimed domain to confirm data is flowing. The full claim walkthrough — all four methods compared, the exact menu path, and what to do when Verify fails — is in [how to claim your website on Pinterest](/guides/claim-website-pinterest-rich-pins/)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Method (Pinterest Help Center)",
+            "What you do",
+            "Watch out for"
+          ],
+          "rows": [
+            [
+              "HTML tag",
+              "Copy Pinterest's personalised tag into the head section of your homepage, then verify",
+              "Tag must sit before the body section; you may remove it after claiming"
+            ],
+            [
+              "HTML file",
+              "Download Pinterest's file and upload it to your web server's root folder",
+              "A subfolder upload cannot be found by Pinterest"
+            ],
+            [
+              "DNS TXT record",
+              "Paste Pinterest's TXT record into your domain's DNS records",
+              "Changes can take up to 72 hours to take effect"
+            ],
+            [
+              "Google Merchant Center",
+              "Connect the Merchant Center account holding your product data",
+              "Available only to some accounts"
+            ]
+          ]
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/g2-claim-methods.svg",
+          "alt": "Diagram of the four Pinterest website-claim methods from the Help Center: HTML tag, HTML file, DNS TXT record, and Google Merchant Center for some accounts. A website can be claimed by only one Pinterest account.",
+          "caption": "Four ways to prove you own the domain. You must own the domain, subdomain or subpath and be able to edit its source code — marketplace shops such as Etsy or Amazon cannot be claimed."
+        },
+        {
+          "type": "p",
+          "text": "Two corrections to common advice, straight from Pinterest's Claim your website page: a business account is recommended but not strictly required to claim, and a website can be claimed by only one Pinterest account — so claim from the account your brand will keep. Once claimed, your profile picture appears alongside pins saved from your site, those pins link to your profile, and you can see how often your content is shared. The dedicated [claim website and Rich Pins guide](/guides/claim-website-pinterest-rich-pins/) covers troubleshooting when verification fails."
         }
       ]
     },
@@ -58,6 +128,10 @@
         {
           "type": "p",
           "text": "Rich Pins pull extra information from your pages (article titles, product details, recipe data) using the structured data already on your site. Pinterest now applies Rich Pin treatment automatically when it detects valid metadata on your pages — there is no separate application to submit. What you control is the quality of your pages' metadata: clear titles, descriptions and structured data. If a pin from your site is not showing rich information, check the page's metadata first, not Pinterest's settings."
+        },
+        {
+          "type": "p",
+          "text": "Precisely: Pinterest's Rich Pins help page says you add Open Graph or Schema.org markup to each page's head section, and Pinterest's system then populates rich Pin content for pins linked to those pages. There is no separate application to submit, but the markup is yours to add — article pins need og:title, og:description and og:type set to article. New pins from correctly marked-up pages appear as rich pins; check one of your own pins after setup to confirm."
         }
       ]
     },
@@ -76,6 +150,10 @@
         {
           "type": "p",
           "text": "Analytics lives in the business hub (analytics.pinterest.com). On day one, record your baseline: impressions, pin clicks, outbound clicks, saves — even if they are all zero. That baseline is what makes future growth visible and honest. Our own baseline was 142 impressions and 0 outbound clicks; a month later it was 2,183 and 9. Without the baseline, that story is unprovable. The [analytics guide](/guides/pinterest-analytics-explained/) explains every metric; [Our Pinterest Results](/guides/our-pinterest-results/) shows the monthly record we keep."
+        },
+        {
+          "type": "p",
+          "text": "Worked example — why the baseline matters. Our recorded baseline was 142 impressions across 15 pins on 12 November 2026, with 0 outbound clicks. Thirty days to 25 November 2026: 2,183 impressions, 74 pin clicks and 9 outbound clicks across 36 pins, with the whole account at 10,637 impressions for 30 October–29 November 2026. None of that growth story is provable without the day-one numbers, and none of it required paid tools — just a business account, a claimed website, and the discipline to write the baseline down. Record yours in a note with the date and the pin count; rates without scope mislead."
         }
       ]
     },
@@ -109,7 +187,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "We publish one short video per guide on our YouTube channel. This is the one for this guide."
+          "text": "This setup, in under a minute of video: the free account first, the website claim second, the baseline third."
         },
         {
           "type": "video",
@@ -140,6 +218,10 @@
     {
       "question": "Can I claim more than one website?",
       "answer": "Pinterest allows claiming websites you own; check the current limits in Settings → Claimed accounts, as features change."
+    },
+    {
+      "question": "Do I need a business account to claim my website?",
+      "answer": "Pinterest's Claim your website page says a business account is recommended but not required. In practice, claim from a business account anyway: Analytics is the reason claiming matters, and a website can be claimed by only one Pinterest account, so use the account you will keep long-term."
     }
   ],
   "key_takeaways": [
