@@ -66,6 +66,10 @@
             "Keep prices and availability honest: don't print prices in pins that may change; let the Amazon page show the current price.",
             "Track outbound clicks in Pinterest Analytics and orders in Associates Central. Judge monthly."
           ]
+        },
+        {
+          "type": "p",
+          "text": "There is one other sanctioned route, and it is not plain Associates: the Amazon Influencer Program with Storefront linking, where eligible creators connect an Amazon Storefront to their Pinterest business account and affiliate links plus disclosure are applied automatically when they tag eligible products. Approval is not guaranteed and Pinterest describes it as available to eligible creators only. We document the requirements in [making money on Pinterest without a blog](/guides/make-money-on-pinterest-without-a-blog/) — if you are a plain Associate with no Storefront, the pin → your page → Amazon links workflow above remains the compliant route."
         }
       ]
     },

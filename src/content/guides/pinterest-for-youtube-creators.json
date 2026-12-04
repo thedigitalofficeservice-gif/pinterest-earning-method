@@ -118,6 +118,10 @@
             "Expecting either platform to rescue the other at zero scale. Both need the same 90 days of consistent, searchable content.",
             "Ignoring retention: if viewers swipe in 2 seconds on Shorts, the same hook fails on Pinterest. Fix the first 3 seconds once, benefit twice."
           ]
+        },
+        {
+          "type": "p",
+          "text": "Two companion reads before you pin your next video: [video pins vs image pins](/guides/video-pins-vs-image-pins/) compares the formats on our own account data, and [Pinterest analytics explained](/guides/pinterest-analytics-explained/) defines the metrics — impressions, pin clicks and outbound clicks — that tell you whether a pin is actually sending viewers to your channel."
         }
       ]
     }

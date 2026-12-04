@@ -79,6 +79,63 @@
             "Measure outbound rate per format monthly on your own account. After a few hundred impressions per format, your data beats anyone's opinion — including this guide's.",
             "Consider running both: video for distribution, images for saves. That is where our own routine is heading."
           ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Question",
+            "Video pin",
+            "Image pin"
+          ],
+          "rows": [
+            [
+              "Can it link to your website?",
+              "Yes — every Pin can carry a link",
+              "Yes — every Pin can carry a link"
+            ],
+            [
+              "Distribution speed (our account)",
+              "Impressions accumulated faster",
+              "Slower to accumulate impressions"
+            ],
+            [
+              "Outbound-click rate (our account)",
+              "Nearly identical to image pins; samples too small to call a winner",
+              "Nearly identical to video pins; samples too small to call a winner"
+            ],
+            [
+              "Saves",
+              "Near zero on our account so far — a content problem, not a format verdict",
+              "Reference-style pins (checklists, steps, comparisons) are built to be saved"
+            ],
+            [
+              "Best for",
+              "Demonstrations: anything that moves, transforms or needs showing",
+              "Reference content people keep: checklists, comparisons, step lists"
+            ],
+            [
+              "Production effort",
+              "Higher — filming, editing, captions",
+              "Lower — one designed image per pin"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Whichever format you choose, judge it by the same numbers: [which pins actually get clicks](/guides/which-pins-get-clicks/) on our account, the routine in our [pin strategy guide](/guides/pinterest-pin-strategy/), and the metrics explained in [Pinterest analytics explained](/guides/pinterest-analytics-explained/). Format is the smaller variable; the pin's promise and the page behind it decide the click."
+        }
+      ]
+    },
+    {
+      "heading": "What about Idea Pins? (retired in 2023)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Older advice still talks about Idea Pins versus standard Pins, so here is the current fact: Idea Pins no longer exist as a separate format. In May 2023 Pinterest merged Idea Pins and standard Pins into one Pin format — every Pin can now carry a link, and the editing tools that were once Idea-Pin-only (music, stickers, text overlays) are available on image and video Pins alike. The name survives only as Idea ads, a paid format for business accounts."
+        },
+        {
+          "type": "p",
+          "text": "That merger is why this guide compares video pins and image pins instead: those are the two organic formats you actually choose between today. If a tutorial or tool still tells you to 'create an Idea Pin', it is describing a menu Pinterest removed in 2023 — use Create Pin and pick image or video."
         }
       ]
     },
@@ -114,6 +171,10 @@
     {
       "question": "Do video pins get saves?",
       "answer": "They can, but ours barely did (0–1). Save-worthy content — checklists, steps, references — tends to be static. Format follows content purpose."
+    },
+    {
+      "question": "Are Idea Pins still available on Pinterest?",
+      "answer": "No. Pinterest merged Idea Pins into the standard Pin format in May 2023. Today every organic Pin — image or video — can carry a link and use the editing tools that were once Idea-Pin-only. The name survives only as Idea ads, a paid format. If older advice says to create an Idea Pin, create a regular Pin instead and choose image or video."
     }
   ],
   "key_takeaways": [
@@ -139,6 +200,10 @@
     {
       "label": "Pinterest Help Center — Pin performance and distribution",
       "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+    },
+    {
+      "label": "Pinterest Create — All the details about the new Pin update (2023 format merger)",
+      "url": "https://create.pinterest.com/blog/new-pin-format-update/"
     }
   ]
 }

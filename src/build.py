@@ -83,6 +83,22 @@ SITEMAP_LASTMOD = {
     "/start-here/": "2026-12-03",
     "/guides/pinterest-impressions/": "2026-12-03",
     "/resources/": "2026-12-03",
+    # Daily fix work (4 Dec 2026): meta trims, comparison table + Idea Pins section,
+    # Creators to Watch note, Storefront paragraph, internal-link paragraphs.
+    # Sitemap lastmod only for pages whose content changed today.
+    "/": "2026-12-04",
+    "/guides/pinterest-affiliate-disclosure/": "2026-12-04",
+    "/guides/pinterest-impressions/": "2026-12-04",
+    "/guides/which-pins-get-clicks/": "2026-12-04",
+    "/guides/pinterest-account-suspended/": "2026-12-04",
+    "/guides/aliexpress-affiliate-pinterest/": "2026-12-04",
+    "/guides/pinterest-pin-strategy/": "2026-12-04",
+    "/guides/video-pins-vs-image-pins/": "2026-12-04",
+    "/guides/pinterest-trends-niche-research/": "2026-12-04",
+    "/guides/amazon-associates-pinterest/": "2026-12-04",
+    "/guides/sell-digital-products-pinterest/": "2026-12-04",
+    "/guides/pinterest-for-youtube-creators/": "2026-12-04",
+    "/guides/google-adsense-pinterest-blog/": "2026-12-04",
 }
 def sitemap_lastmod(path):
     return SITEMAP_LASTMOD.get(path, page_lastmod(path))
@@ -98,7 +114,7 @@ REDIRECTS = [
     ("/youtube-traffic/", "/guides/start-a-blog-pinterest-traffic/"),
 ]
 HOME_DESCRIPTION = ("Grow on Pinterest with real data: impressions, pin clicks, outbound clicks, SEO and niche "
-                    "research — every number from our own beginner account, with screenshots.")
+                    "research — every number from our own beginner account.")
 HERE = os.path.dirname(os.path.abspath(__file__))
 DIST = os.path.join(HERE, "..", "dist")
 CATS = {c["slug"]: c for c in content.CATEGORIES}
