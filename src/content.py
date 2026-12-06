@@ -16,7 +16,7 @@ SITE = {
     "name": "Pinterest Earning Method",
     "short": "PEM",
     "tagline": "Grow on Pinterest with real data, not hype.",
-    "base_url": "https://pinterest-earning-method.netlify.app",
+    "base_url": "https://pinterest-earning-method.pages.dev",
     "contact_email": "thedigitalofficeservice@gmail.com",
     "description": ("Pinterest Earning Method is a free educational website about growing on Pinterest: "
                     "impressions, pin clicks, outbound clicks, Pinterest SEO, niche research with "
@@ -2052,7 +2052,7 @@ GUIDES.append(G(
                 "Find the claim section. Log in, open the menu in the top right corner, select Settings, click Link to Pinterest in the left-hand navigation, then click Claim next to Websites.",
                 "Choose your verification method from the options Pinterest shows and follow its instructions. For the HTML tag: click the text in the box to copy it, click Continue, paste the tag into the head section of your homepage, and publish or redeploy so it is actually live. For the file: download it and upload it to the root folder. For DNS: paste the TXT record at your domain host.",
                 "Confirm the tag or file is live before you verify. Open your homepage and view its source, searching for the code Pinterest gave you; or open the uploaded file's address and confirm it loads. Verifying too early just produces a failed attempt.",
-                "Return to Pinterest, enter your website URL exactly as it appears — including https and any subdomain, for example https://pinterest-earning-method.netlify.app/ — and click Verify. Pinterest checks for the tag, file or record automatically. Copy the address from your browser rather than typing it from memory; a mismatch here is the most common reason a claim fails.",
+                "Return to Pinterest, enter your website URL exactly as it appears — including https and any subdomain, for example https://pinterest-earning-method.pages.dev/ — and click Verify. Pinterest checks for the tag, file or record automatically. Copy the address from your browser rather than typing it from memory; a mismatch here is the most common reason a claim fails.",
                 "After a successful claim, Pinterest says you may remove the tag, file or TXT record. Leaving it in place is also fine and costs nothing — this site's tag is still in its homepage head today. Either way, do not remove it before Verify succeeds.",
             ]),
         ]),

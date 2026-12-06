@@ -134,6 +134,12 @@ SITEMAP_LASTMOD = {
     "/guides/pinterest-seo-guide/": "2026-12-04",
     "/guides/start-a-blog-pinterest-traffic/": "2026-12-04",
     "/guides/why-pins-get-no-views/": "2026-12-04",
+    # Migration prep (6 Dec 2026, NOT deployed): pages.dev base URL flip, F-1 FAQ
+    # link rendering fix, homepage real-data visuals, "pins not showing up in
+    # search" section. Sitemap lastmod only for pages whose content changed.
+    "/": "2026-12-06",
+    "/guides/why-pins-get-no-views/": "2026-12-06",
+    "/guides/claim-website-pinterest-rich-pins/": "2026-12-06",
 }
 def sitemap_lastmod(path):
     return SITEMAP_LASTMOD.get(path, page_lastmod(path))
@@ -293,6 +299,9 @@ p.sub{text-align:center;color:var(--ink-2);max-width:620px;margin:0 auto 38px}
 .prose figure{margin:24px 0}
 .prose figure img{border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);width:100%;height:auto}
 .prose figcaption{font-size:14px;color:var(--muted);margin-top:9px;line-height:1.5}
+.proofgrid figure{margin:0}
+.proofgrid figure img{border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);width:100%;height:auto}
+.proofgrid figcaption{font-size:14px;color:var(--muted);margin-top:9px;line-height:1.5}
 .tblwrap{overflow-x:auto;margin:0 0 18px}
 .prose table{border-collapse:collapse;width:100%;font-size:15.5px;margin:0}
 .prose th,.prose td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
@@ -600,6 +609,13 @@ def linkify(escaped_text):
         return f'<a href="{href}">{label}</a>'
     return LINK_RE.sub(rep, escaped_text)
 
+def faq_answer_html(text):
+    """FAQ answers may contain [label](/path/) links — render them as real anchors.
+    Used for both the visible <details> HTML and the FAQPage JSON-LD answer text
+    (Google accepts <a> tags in FAQ answer text). Fixes F-1 (6 Dec 2026 postmortem):
+    FAQ answers previously showed raw markdown syntax to readers and in schema."""
+    return linkify(esc(text))
+
 def render_blocks(blocks):
     out = []
     for b in blocks:
@@ -679,6 +695,11 @@ def page_home():
     <div class="step"><span class="n">74</span><h3>Pin clicks</h3><p>People who opened a pin — a 3.39% engagement rate on the 25 November figures. Impressions flatter; pin clicks show real interest.</p></div>
     <div class="step"><span class="n">9</span><h3>Outbound clicks</h3><p>Actual visits to this website — a 0.41% outbound click rate. This is the number every guide on this site is built to grow.</p></div>
   </div>
+  <p class="sub" style="margin-top:26px">These are our own Pinterest Analytics screens — one beginner account, first month. Small numbers, dated, and updated monthly on <a href="/guides/our-pinterest-results/">Our Pinterest Results</a>.</p>
+  <div class="grid c2 proofgrid" style="margin-top:18px">
+    <figure><a href="/guides/our-pinterest-results/"><img src="/assets/img/pinterest-analytics-overview.png" alt="Pinterest Analytics overview for @wexontech, last 30 days: 10.64k impressions, 363 engagements, 24 outbound clicks, 1 save, 415 total audience, 19 engaged audience." loading="lazy"></a><figcaption>Analytics overview, 30 October – 29 November 2026. Impressions 10,637; engagements 363; outbound clicks 24; saves 1; total audience 415; engaged audience 19.</figcaption></figure>
+    <figure><a href="/guides/our-pinterest-results/"><img src="/assets/img/funnel-our-numbers.svg" alt="Funnel diagram of our numbers for pins to this website, 30 days to 25 November 2026: 2,183 impressions, 74 pin clicks (3.39%), 9 outbound clicks (0.41%), 0 saves." loading="lazy"></a><figcaption>The funnel behind the totals above: 36 pins, 30 days to 25 November 2026. Each step is a small fraction of the one before — that is normal early-account behaviour.</figcaption></figure>
+  </div>
   <div class="grid c3" style="margin-top:26px">{feat}</div>
 </div></section>
 <section class="block" style="padding-top:6px"><div class="wrap">
@@ -730,10 +751,10 @@ def page_category(c):
         prose_html = '<article class="prose" style="max-width:760px">' + "\n".join(parts) + "</article>"
     faq_html, faq_ld = "", None
     if c.get("faqs"):
-        items = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in c["faqs"])
+        items = "".join(f"<details><summary>{esc(q)}</summary><p>{faq_answer_html(a)}</p></details>" for q, a in c["faqs"])
         faq_html = f'<div class="faq" style="max-width:760px"><h2 style="font-family:var(--serif);font-size:26px;margin-bottom:14px">Frequently asked questions</h2>{items}</div>'
         faq_ld = {"@context": "https://schema.org", "@type": "FAQPage",
-                  "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in c["faqs"]]}
+                  "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": faq_answer_html(a)}} for q, a in c["faqs"]]}
     ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
         {"@type": "ListItem", "position": 2, "name": c["name"], "item": url("/" + c["slug"] + "/")}]}
@@ -771,10 +792,10 @@ def page_guide(g):
         takeaways = f'<div class="takeaways"><h2 class="boxhead">Key takeaways</h2><ul>{items}</ul></div>'
     faq_html, faq_ld = "", None
     if g["faqs"]:
-        items = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in g["faqs"])
+        items = "".join(f"<details><summary>{esc(q)}</summary><p>{faq_answer_html(a)}</p></details>" for q, a in g["faqs"])
         faq_html = f'<div class="faq"><h2 style="font-family:var(--serif);font-size:26px;margin-bottom:14px">Frequently asked questions</h2>{items}</div>'
         faq_ld = {"@context": "https://schema.org", "@type": "FAQPage",
-                  "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in g["faqs"]]}
+                  "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": faq_answer_html(a)}} for q, a in g["faqs"]]}
     related = [x for x in GUIDES if x["category"] == g["category"] and x["slug"] != g["slug"]]
     if len(related) < 3:
         related += [x for x in GUIDES if x["category"] != g["category"] and x not in related][:3 - len(related)]

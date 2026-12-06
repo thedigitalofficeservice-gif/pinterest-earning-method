@@ -189,6 +189,27 @@
       ]
     },
     {
+      "heading": "Pins not showing up in search: three checks before you panic",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Search is one surface, not the whole of Pinterest. A pin can earn impressions from home feeds and related pins while not yet appearing for the phrase you typed — and the reverse happens too. So ‘my pins are not showing up in search’ is a narrower problem than ‘no views’, and it has its own short checklist. Run these three checks before you change anything."
+        },
+        {
+          "type": "p",
+          "text": "Check 1 — has the pin had time to be indexed? A new pin is not instantly searchable. Pinterest first has to process the pin and match it to the searches it fits — the same slow start as Cause 1. On our account, pins sat at 5 impressions in their first week and earned their first clicks weeks later, untouched. Searching for your own pin on publishing day and not finding it is the normal state, not evidence of a problem. Judge search visibility at 30 days, alongside pins of the same age."
+        },
+        {
+          "type": "p",
+          "text": "Check 2 — is your profile hidden from search engines? Pinterest settings include a search-privacy option (Settings → Profile visibility → Search privacy) that tells external search engines such as Google and Bing to exclude your profile and boards from their results. If it is switched on, your pins will not appear in Google-style search results — that is the setting working as intended, not a distribution failure. It does not switch off matching inside Pinterest’s own search; if pins are missing there too, the cause is keywords (Cause 2) or board context (Cause 5), not this toggle."
+        },
+        {
+          "type": "p",
+          "text": "Check 3 — what does Analytics actually say? Your own searches are a weak test, because results vary by viewer and moment. The reliable signal is the pin’s own numbers in [Pinterest Analytics](/guides/pinterest-analytics-explained/). If the pin has impressions, it is being shown somewhere — the problem is search matching, not invisibility. If it has zero impressions everywhere after 30 days, with a keyworded title on a relevant board, work the diagnosis order below from the top. And check a few close variations of your phrase before concluding a pin is missing: Pinterest matches pins to related searches, not only to the exact words in a title — a pin can be findable under a neighbouring phrase and still earn no clicks, which is Cause 8, not a search problem."
+        }
+      ]
+    },
+    {
       "heading": "Worked example: one stuck pin, diagnosed",
       "blocks": [
         {
@@ -301,6 +322,10 @@
     {
       "label": "Pinterest Help Center — Account deactivation",
       "url": "https://help.pinterest.com/en/article/account-suspension"
+    },
+    {
+      "label": "Pinterest Help Center — Update your search privacy",
+      "url": "https://help.pinterest.com/en/article/update-your-search-privacy"
     }
   ]
 }
