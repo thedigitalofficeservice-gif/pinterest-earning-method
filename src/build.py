@@ -518,6 +518,15 @@ def head(title, description, path, og_type="website", extra_jsonld=None, canonic
             extra_jsonld = [extra_jsonld]
         for item in extra_jsonld:
             blocks.append(f'<script type="application/ld+json">{json.dumps(item)}</script>')
+    ga4 = SITE.get("ga4_id", "")
+    ga_snippet = ""
+    if ga4:
+        ga_snippet = (
+            f'<script async src="https://www.googletagmanager.com/gtag/js?id={ga4}"></script>\n'
+            "<script>window.dataLayer = window.dataLayer || [];"
+            "function gtag(){dataLayer.push(arguments);}"
+            f"gtag('js', new Date());gtag('config', '{ga4}');</script>"
+        )
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -531,6 +540,7 @@ def head(title, description, path, og_type="website", extra_jsonld=None, canonic
 <meta name="google-site-verification" content="t8rdoQBjCVY2Jb-P57JwH_wZ-nXgP2Lu_mn71L5xcRE">
 <meta name="p:domain_verify" content="5186115618aebc16831ab61c4e76bcb2"/>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8761432561530307" crossorigin="anonymous"></script>
+{ga_snippet}
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="{esc(SITE['name'])}">
 <meta property="og:title" content="{esc(title)}">
