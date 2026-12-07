@@ -6,7 +6,7 @@
   "meta_title": "How to Make Money on Pinterest (Honest Guide)",
   "description": "How to make money on Pinterest, honestly: Pinterest pays $0 per view — here are the routes that can pay after traffic exists, and what each one really requires.",
   "excerpt": "Pinterest does not pay you for views. Money comes from sending planners to pages that earn. Here is every legitimate route, what each requires, and why traffic comes first — no income claims.",
-  "read_mins": 10,
+  "read_mins": 12,
   "sections": [
     {
       "heading": "First, the honest truth: Pinterest pays $0 per view",
@@ -50,7 +50,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Create a product once — a planner, template, workbook, printable or course — and sell it repeatedly, using pins as the shop window. Requirements: a product people search for, a storefront (your site, Etsy, Gumroad or similar), and pins matched to buyer searches. We built a digital product ourselves (a 16-sheet Excel workbook) and document the process honestly in [selling digital products](/guides/sell-digital-products-pinterest/) — including that ours is built but not yet launched, so there are no sales figures to show."
+          "text": "Create a product once — a planner, template, workbook, printable or course — and sell it repeatedly, using pins as the shop window. Requirements: a product people search for, a storefront (your site, Etsy, Gumroad or similar), and pins matched to buyer searches. We built a digital product ourselves (a 16-sheet Excel workbook) and document the process honestly in [selling digital products](/guides/sell-digital-products-pinterest/) — including that ours is built but not yet launched, so there are no sales figures to show. The physical-product neighbour of this route is print-on-demand: a provider prints and ships each order, so you hold no stock — that guide's print-on-demand section explains how it differs from a download, and what to check before you rely on it."
         }
       ]
     },
@@ -77,6 +77,19 @@
         {
           "type": "p",
           "text": "The discipline is the same as every other route: the pin must match a search, not just announce an upload. 'New video is live' is not a search phrase; the topic of the video, phrased the way a viewer would search for it, is. Cross-traffic also runs both ways — a video description can link to the guide, and the guide's pins can link back — but each destination must deliver what the pin promised, or the outbound click you earned becomes a bounce you deserved."
+        }
+      ]
+    },
+    {
+      "heading": "Brand promotion of your Pins: extra reach, not a payment (in testing)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Since October 2026 Pinterest has been testing content promotion, documented on its [Creator Commerce Hub](https://help.pinterest.com/en/article/creator-commerce-hub) help page: participating brands can promote eligible Pins you have already created, and you get an email if a brand decides to promote one of yours. Two limits matter. First, only brands you already have a relationship with — for example an affiliate or creator program you have joined — can promote your eligible Pins; this is not open to any advertiser. Second, Pinterest describes the benefit as discovery (more people finding your content) and its help page states no payment, fee or royalty to the creator: the brand's ad spend goes to Pinterest, not to you. Pinterest's own tips for improving your chances are to mention brands in Pin titles and descriptions, keep making shoppable content, and keep content brand-safe."
+        },
+        {
+          "type": "p",
+          "text": "Treat this as possible extra distribution for Pins that already earn at their destination — an affiliate page, a product listing, your own site — never as an income route by itself. If a promoted Pin links somewhere you earn nothing, the promotion gives you reach only. You can opt out at account level: Settings, then Content permissions, then turn off the toggle labelled 'Let advertisers promote your content' (Pinterest notes you may not see this setting if your content is not used for promotion, and opting out does not stop campaigns a brand is already running). The earning maths underneath does not change: see the [affiliate guide](/guides/pinterest-affiliate-marketing-guide/) for the routes that actually pay after the click."
         }
       ]
     },
@@ -213,6 +226,10 @@
     {
       "question": "Do I need a Pinterest business account to earn?",
       "answer": "You need it to measure, which comes first. Pinterest states that business accounts get access to tools such as Pinterest Analytics. Without per-pin impressions and outbound clicks you are guessing. The account is free; set it up before your first pin, not after."
+    },
+    {
+      "question": "Will Pinterest pay me if a brand promotes my Pin?",
+      "answer": "No payment is stated. Pinterest's Creator Commerce Hub help page says participating brands you already have a relationship with can promote eligible Pins, that you will get an email if one does, and that the benefit is discovery; it mentions no fee or royalty to the creator. Any money still comes from your Pin's destination — an affiliate link, product or page that earns — exactly as with organic traffic."
     }
   ],
   "key_takeaways": [
@@ -254,6 +271,14 @@
     {
       "label": "TechCrunch — Pinterest shuts down its Creator Rewards program (30 Nov 2022)",
       "url": "https://techcrunch.com/2022/11/30/pinterest-shuts-down-its-creator-rewards-program/?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAAE_nyOrcVW2QsNvJhuCVy32OA-vlaDBYU7sCx2ubHboD3KBbMBPj3rzjWfon5Gdh8ih0o5igiX-gQpel0wSlIyPwSCh0DosLwfFkhfGWRWkPnk8SMMH7BgHWcbqa58C06x6C20y4qpYWLCpKo5v9rUeg_INZjhB17orkEbCrqgpH"
+    },
+    {
+      "label": "Pinterest Help Center — Creator Commerce Hub (content promotion test)",
+      "url": "https://help.pinterest.com/en/article/creator-commerce-hub"
+    },
+    {
+      "label": "Social Media Today — Pinterest expands creator content promotions (7 Oct 2026)",
+      "url": "https://www.socialmediatoday.com/news/pinterest-expands-creator-content-promotions/832447/"
     }
   ]
 }

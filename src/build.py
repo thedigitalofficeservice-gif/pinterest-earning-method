@@ -134,6 +134,22 @@ SITEMAP_LASTMOD = {
     "/guides/pinterest-seo-guide/": "2026-12-04",
     "/guides/start-a-blog-pinterest-traffic/": "2026-12-04",
     "/guides/why-pins-get-no-views/": "2026-12-04",
+    # Daily fix work (5 Dec 2026): brand-promotion section (pillar), print-on-demand
+    # section (sell-digital), Dec 2026 shopping surfaces (affiliate guide),
+    # seasonal-wording harmonisation (trends), Rich Pins 24h claim corrected (claim).
+    "/guides/how-to-make-money-on-pinterest/": "2026-12-05",
+    "/guides/sell-digital-products-pinterest/": "2026-12-05",
+    "/guides/pinterest-affiliate-marketing-guide/": "2026-12-05",
+    "/guides/pinterest-trends-niche-research/": "2026-12-05",
+    "/guides/claim-website-pinterest-rich-pins/": "2026-12-05",
+    # Daily fix work (6 Dec 2026): checklist Rich Pins 24h claim corrected,
+    # algorithm myth FAQ (7-day boost / 35-second rule), Amazon internal links,
+    # official sources added (which-pins, claim).
+    "/guides/pinterest-seo-checklist/": "2026-12-06",
+    "/guides/pinterest-algorithm/": "2026-12-06",
+    "/guides/amazon-associates-pinterest/": "2026-12-06",
+    "/guides/which-pins-get-clicks/": "2026-12-06",
+    "/guides/claim-website-pinterest-rich-pins/": "2026-12-06",
     # Migration prep (6 Dec 2026, NOT deployed): pages.dev base URL flip, F-1 FAQ
     # link rendering fix, homepage real-data visuals, "pins not showing up in
     # search" section. Sitemap lastmod only for pages whose content changed.

@@ -6,7 +6,7 @@
   "meta_title": "Selling Digital Products on Pinterest: Process",
   "description": "Selling digital products with Pinterest: choosing, building, listing and pinning a product — the real process, including our not-yet-launched one.",
   "excerpt": "Digital products are a high-margin Pinterest route — and the one with the most hype. Here is the real process: pick, build, list, pin, with a storefront comparison, a pre-launch checklist and our own product, built but not yet launched.",
-  "read_mins": 8,
+  "read_mins": 10,
   "sections": [
     {
       "heading": "Quick answer: product first, pins second, patience throughout",
@@ -80,6 +80,28 @@
         {
           "type": "p",
           "text": "Worked example — our workbook: we chose Gumroad because the product is a business tool, not a craft-marketplace item, and because our pins and guides can send the traffic. Store created, listing copy written, launch price set at $29, upload still pending. That pending state is the honest lesson: choosing a storefront takes an afternoon; finishing, documenting and supporting the product is the real work. Whichever storefront you pick, confirm its current fees, payout terms and digital-delivery rules on its own site before you set a price — fees change, and a price set from someone else's screenshot goes stale."
+        }
+      ]
+    },
+    {
+      "heading": "Physical products without stock: print-on-demand",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Print-on-demand (POD) is the physical neighbour of a digital product, not the same thing. You upload a design, a provider prints it on a made-to-order item — a mug, shirt, poster or similar — and the provider handles production and shipping when someone orders, so you buy no stock upfront. You still need a destination that can take the order: your own store connected to the provider, or a marketplace listing the provider fulfils. Providers such as Printful describe exactly this model — design, publish to your store, promote with Pins, provider fulfils each order. Pinterest's role is unchanged: it sends traffic to the product page; it does not sell or ship anything for you."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Design rights first: only use designs you created yourself or are properly licensed to use commercially. A design copied from another seller is a takedown and an account risk, not a product.",
+            "Check the provider's current base prices, fees, shipping times and returns handling on its own site before you set your price — these change, and a price set from someone else's screenshot goes stale.",
+            "Keep the product page honest: mockups must match the real item, and delivery times must be stated where the buyer will see them. A Pin that promises what the page cannot deliver earns a bounce, not a sale.",
+            "Expectations stay the same as for downloads: sales come from outbound clicks, early traffic is small, and the product is judged over months, not launch week."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The practical difference from a download: a digital file is delivered instantly with no per-unit production or shipping cost, while a POD item carries a per-order production cost, a delivery wait and returns handled under the provider's and store's terms. Both routes need the same work first — a search phrase with real demand (see the [best niches guide](/guides/best-niches-for-pinterest/) and the [keyword research guide](/guides/pinterest-keyword-research/)) and Pins matched to it. We have not run a POD product ourselves, so this section describes the model and its checks, not results: there are no sales figures to show, and any guide that promises them is guessing."
         }
       ]
     },
@@ -223,6 +245,10 @@
     {
       "question": "Can I sell a digital product without Pinterest ads?",
       "answer": "Yes. This guide is about organic pins matched to searches. Ads are a separate, paid route with their own setup; nothing in the process above requires them. Start organic, measure outbound clicks, and only consider paid promotion once a pin already sends buyers without help."
+    },
+    {
+      "question": "Is print-on-demand the same as selling digital products?",
+      "answer": "No. A digital product is a file delivered instantly; print-on-demand is a physical item a provider prints and ships per order, with per-order production costs, delivery times and returns terms. Both need a storefront or listing to take the order and Pins matched to real searches to send buyers there."
     }
   ],
   "key_takeaways": [
@@ -252,6 +278,10 @@
     {
       "label": "Pinterest Help Center — Analytics",
       "url": "https://help.pinterest.com/en/business/article/pinterest-analytics"
+    },
+    {
+      "label": "Printful — How to make money on Pinterest (provider guide, print-on-demand section)",
+      "url": "https://www.printful.com/blog/how-to-make-money-on-pinterest"
     }
   ]
 }

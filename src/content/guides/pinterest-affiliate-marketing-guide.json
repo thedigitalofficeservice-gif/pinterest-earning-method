@@ -6,7 +6,7 @@
   "meta_title": "Pinterest Affiliate Marketing Guide: Rules & Programs",
   "description": "Pinterest affiliate marketing explained: which programs allow Pinterest traffic, disclosure rules, cookies and the checklist before you pin any link.",
   "excerpt": "Affiliate marketing is Pinterest's most accessible earning route — and the one with the most rules. Here are the programs, the disclosure requirements, and the checklist to run before pinning a single link.",
-  "read_mins": 8,
+  "read_mins": 10,
   "sections": [
     {
       "heading": "Quick answer: allowed, with rules that differ by program",
@@ -170,6 +170,19 @@
       ]
     },
     {
+      "heading": "New shopping surfaces: Wishlists, Compare and Holiday Boards (December 2026)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest rolled out a suite of AI shopping tools for the 2026 holiday season (announced in a mid-November 2026 post, reported 1 December 2026). The Compare tool, inside Pinterest Assistant, shows similar products side by side — price, availability and reviews. Wishlists let people save products and be notified about price drops or restocks; at the report date Wishlists were being tested on iOS in the US and Canada. Holiday Boards highlight discounts and gift ideas: Deal Boards are hand-selected by Pinterest editors, and Gift Guide Boards focus on shoppable gift ideas. Pinterest groups these features under its 'Pinterest Intelligence' label — its own term for its first-party signals and models, not a creator program."
+        },
+        {
+          "type": "p",
+          "text": "None of these surfaces pays creators; they are discovery and comparison tools for shoppers. The practical effect on affiliate work is about accuracy: when products are compared side by side, the price and availability on your destination page need to match what your Pin led people to expect. Stale prices and out-of-stock landing pages were already trust-killers (see [which Pins get clicks](/guides/which-pins-get-clicks/)); comparison surfaces make them visible faster. Disclosure, program terms and the pre-pin checklist above apply exactly as before — new surfaces change where products are seen, not the rules for linking to them."
+        }
+      ]
+    },
+    {
       "heading": "What affiliate marketing needs first: traffic",
       "blocks": [
         {
@@ -203,6 +216,10 @@
     {
       "question": "Can I use link shorteners or cloaking for affiliate links?",
       "answer": "Use each program's official link tools. Amazon's Operating Agreement prohibits cloaking or obscuring that a link goes to Amazon, and Pinterest can block deceptive redirects. A shortener that hides the destination creates risk on both sides; a full, honest URL does not."
+    },
+    {
+      "question": "Do Pinterest Wishlists or the Compare tool pay creators?",
+      "answer": "No. Wishlists, Compare and Holiday Boards are shopping and discovery features for users — saving products, comparing price and availability, and browsing gift ideas. They do not pay creators. Earning still happens at the destination your Pin links to, under your affiliate program's terms and with disclosure, as everywhere else in this guide."
     }
   ],
   "key_takeaways": [
@@ -244,6 +261,10 @@
     {
       "label": "FTC — .com Disclosures: four key points (summary)",
       "url": "https://www.ftc.gov/business-guidance/blog/2013/03/ftc-reboots-com-disclosures-four-key-points-one-possible-way-bypass-issue-altogether"
+    },
+    {
+      "label": "Retail Dive — Pinterest enhances AI tools in time for the holidays (1 Dec 2026)",
+      "url": "https://www.retaildive.com/news/pinterest-ai-tools-holidays-wishlists-product-comparison-deals/875655/"
     }
   ]
 }

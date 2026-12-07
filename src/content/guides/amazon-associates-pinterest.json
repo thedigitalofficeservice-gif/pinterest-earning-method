@@ -65,7 +65,7 @@
           "type": "ol",
           "items": [
             "Create a page on your declared website for the product or topic: honest description, who it's for, drawbacks, and your Amazon link with clear affiliate disclosure.",
-            "Make fresh pins for that page — keyword-first titles matched to buyer searches ('small kitchen gadgets under $20' style intent, without inventing prices you can't verify).",
+            "Make fresh pins for that page — keyword-first titles matched to buyer searches ('small kitchen gadgets under $20' style intent, without inventing prices you can't verify). Find those phrases with [Pinterest keyword research](/guides/pinterest-keyword-research/).",
             "Link pins to your page, never directly to Amazon.",
             "Keep prices and availability honest: don't print prices in pins that may change; let the Amazon page show the current price.",
             "Track outbound clicks in Pinterest Analytics and orders in Associates Central. Judge monthly."
@@ -111,7 +111,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Amazon's affiliate cookie lasts about 24 hours from the click (with a longer window for items added to cart — check the current terms). Practically: the pin has to reach someone close to buying. Evergreen 'someday' content converts poorly on a 24-hour cookie; specific, problem-solving, gift-intent content converts better. This is a property of the program, not a flaw in your pins — plan content accordingly, and compare with longer-cookie programs like [AliExpress Portals](/guides/aliexpress-affiliate-pinterest/) for slow-burn topics."
+          "text": "Amazon's affiliate cookie lasts about 24 hours from the click (with a longer window for items added to cart — check the current terms). Practically: the pin has to reach someone close to buying. Evergreen 'someday' content converts poorly on a 24-hour cookie; specific, problem-solving, gift-intent content converts better. This is a property of the program, not a flaw in your pins — plan content accordingly, and compare with longer-cookie programs like [AliExpress Portals](/guides/aliexpress-affiliate-pinterest/) for slow-burn topics. For how Amazon compares with other programs that allow Pinterest traffic, see the [Pinterest affiliate marketing guide](/guides/pinterest-affiliate-marketing-guide/)."
         },
         {
           "type": "img",

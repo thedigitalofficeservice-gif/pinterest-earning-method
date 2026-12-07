@@ -4,16 +4,16 @@
   "category": "pinterest-strategy",
   "title": "How to Claim Your Website on Pinterest and Enable Rich Pins",
   "meta_title": "How to Claim Your Website on Pinterest + Rich Pins",
-  "description": "How to claim your website on Pinterest step by step \u2014 HTML tag, file or DNS \u2014 and enable Rich Pins automatically from your pages' metadata. No validator.",
+  "description": "How to claim your website on Pinterest step by step — HTML tag, file or DNS — and enable Rich Pins automatically from your pages' metadata. No validator.",
   "excerpt": "Claiming your website is the five-minute step that turns Pinterest from a place you post into a place you can measure. Here is the exact claim walkthrough we used on this site on 11 November 2026, how to check it worked, and how Rich Pins switch on by themselves.",
-  "read_mins": 14,
+  "read_mins": 15,
   "sections": [
     {
       "heading": "Quick answer: claim in minutes, Rich Pins automatic",
       "blocks": [
         {
           "type": "p",
-          "text": "To claim your website on Pinterest: open Settings, choose Link to Pinterest, click Claim next to Websites, prove ownership with an HTML tag, an HTML file, a DNS TXT record (or Google Merchant Centre, on some accounts), then click Verify. Pinterest checks automatically. Rich Pins need no application and no validator: add Open Graph or Schema.org markup to each page and Pinterest populates the extra information by itself, allowing up to 24 hours to sync. We claimed this website on 11 November 2026 with the HTML tag route. If you still need the business account itself, start with the [business account setup guide](/guides/pinterest-business-account-setup/) \u2014 this guide goes deep on the claim and Rich Pins only."
+          "text": "To claim your website on Pinterest: open Settings, choose Link to Pinterest, click Claim next to Websites, prove ownership with an HTML tag, an HTML file, a DNS TXT record (or Google Merchant Centre, on some accounts), then click Verify. Pinterest checks automatically. Rich Pins need no application and no validator: add Open Graph or Schema.org markup to each page and Pinterest populates the extra information by itself. Pinterest does not publish a sync time for article Pins — the 24-hour figure on its Rich Pins help page applies to product Pins from Etsy, Teachers Pay Teachers and eBay — so verify with a newly saved Pin rather than a clock. We claimed this website on 11 November 2026 with the HTML tag route. If you still need the business account itself, start with the [business account setup guide](/guides/pinterest-business-account-setup/) — this guide goes deep on the claim and Rich Pins only."
         }
       ]
     },
@@ -22,7 +22,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Claiming connects your website to your Pinterest profile. In Pinterest's own description, it gives you insight into how often your content is shared on Pinterest, and whenever an image from your claimed website is saved, your profile picture appears alongside the pin, the pin links to your Pinterest profile, and people see the option to follow you. The full official steps live in [Claim your website](https://help.pinterest.com/en/business/article/claim-your-website) in the Pinterest Help Center \u2014 follow that page if anything here and Pinterest ever disagree."
+          "text": "Claiming connects your website to your Pinterest profile. In Pinterest's own description, it gives you insight into how often your content is shared on Pinterest, and whenever an image from your claimed website is saved, your profile picture appears alongside the pin, the pin links to your Pinterest profile, and people see the option to follow you. The full official steps live in [Claim your website](https://help.pinterest.com/en/business/article/claim-your-website) in the Pinterest Help Center — follow that page if anything here and Pinterest ever disagree."
         },
         {
           "type": "p",
@@ -32,13 +32,13 @@
           "type": "ul",
           "items": [
             "Attribution. Pins from your domain are connected to your profile. When someone saves your article from your site, Pinterest knows it came from you.",
-            "Analytics for your domain. You can see impressions, saves, pin clicks and outbound clicks for pins linking to your site \u2014 including pins other people created from your pages, not only your own. The [analytics guide](/guides/pinterest-analytics-explained/) defines each of those numbers.",
-            "A measured domain. Rich Pins themselves run on markup, not on the claim: Pinterest populates them from the Open Graph or Schema.org markup on each page (below). Claiming is what ties pins from your domain to your profile and counts their performance in your domain analytics \u2014 you need both, for different reasons."
+            "Analytics for your domain. You can see impressions, saves, pin clicks and outbound clicks for pins linking to your site — including pins other people created from your pages, not only your own. The [analytics guide](/guides/pinterest-analytics-explained/) defines each of those numbers.",
+            "A measured domain. Rich Pins themselves run on markup, not on the claim: Pinterest populates them from the Open Graph or Schema.org markup on each page (below). Claiming is what ties pins from your domain to your profile and counts their performance in your domain analytics — you need both, for different reasons."
           ]
         },
         {
           "type": "p",
-          "text": "Claiming is free, and it changes nothing about how your website looks to visitors. The verification code Pinterest gives you sits in your site's code or DNS settings, invisible on the page itself. Two honest limits: claiming does not boost your pins in search by itself, and it does not guarantee traffic. It is plumbing \u2014 the measurement and attribution that makes every later decision possible. One rule from Pinterest worth knowing before you start: a website can only be claimed by one Pinterest account, and you must own the domain, subdomain or subpath and be able to edit its source code, so most social accounts and marketplace shops (Etsy, eBay, Amazon) cannot be claimed."
+          "text": "Claiming is free, and it changes nothing about how your website looks to visitors. The verification code Pinterest gives you sits in your site's code or DNS settings, invisible on the page itself. Two honest limits: claiming does not boost your pins in search by itself, and it does not guarantee traffic. It is plumbing — the measurement and attribution that makes every later decision possible. One rule from Pinterest worth knowing before you start: a website can only be claimed by one Pinterest account, and you must own the domain, subdomain or subpath and be able to edit its source code, so most social accounts and marketplace shops (Etsy, eBay, Amazon) cannot be claimed."
         }
       ]
     },
@@ -47,7 +47,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Pinterest currently lists four ways to claim a website. Which ones you see depends on your account, so check the current list in the Help Center before you start \u2014 but in practice the choice is simple:"
+          "text": "Pinterest currently lists four ways to claim a website. Which ones you see depends on your account, so check the current list in the Help Center before you start — but in practice the choice is simple:"
         },
         {
           "type": "table",
@@ -97,12 +97,12 @@
         {
           "type": "ol",
           "items": [
-            "Use a business account. Pinterest's claim flow starts from a business account login, and Analytics and the other business tools need one \u2014 it is free, so if your account is personal, convert it first. The [setup guide](/guides/pinterest-business-account-setup/) covers creating or converting an account without losing your pins.",
+            "Use a business account. Pinterest's claim flow starts from a business account login, and Analytics and the other business tools need one — it is free, so if your account is personal, convert it first. The [setup guide](/guides/pinterest-business-account-setup/) covers creating or converting an account without losing your pins.",
             "Find the claim section. Log in, open the menu in the top right corner, select Settings, click Link to Pinterest in the left-hand navigation, then click Claim next to Websites.",
             "Choose your verification method from the options Pinterest shows and follow its instructions. For the HTML tag: click the text in the box to copy it, click Continue, paste the tag into the head section of your homepage, and publish or redeploy so it is actually live. For the file: download it and upload it to the root folder. For DNS: paste the TXT record at your domain host.",
             "Confirm the tag or file is live before you verify. Open your homepage and view its source, searching for the code Pinterest gave you; or open the uploaded file's address and confirm it loads. Verifying too early just produces a failed attempt.",
-            "Return to Pinterest, enter your website URL exactly as it appears \u2014 including https and any subdomain, for example https://pinterest-earning-method.pages.dev/ \u2014 and click Verify. Pinterest checks for the tag, file or record automatically. Copy the address from your browser rather than typing it from memory; a mismatch here is the most common reason a claim fails.",
-            "After a successful claim, Pinterest says you may remove the tag, file or TXT record. Leaving it in place is also fine and costs nothing \u2014 this site's tag is still in its homepage head today. Either way, do not remove it before Verify succeeds."
+            "Return to Pinterest, enter your website URL exactly as it appears — including https and any subdomain, for example https://pinterest-earning-method.netlify.app/ — and click Verify. Pinterest checks for the tag, file or record automatically. Copy the address from your browser rather than typing it from memory; a mismatch here is the most common reason a claim fails.",
+            "After a successful claim, Pinterest says you may remove the tag, file or TXT record. Leaving it in place is also fine and costs nothing — this site's tag is still in its homepage head today. Either way, do not remove it before Verify succeeds."
           ]
         }
       ]
@@ -115,7 +115,7 @@
           "items": [
             "Your settings list the site. Go to Settings and select Claimed accounts: your website should appear under Websites. That list is the definitive check.",
             "Your profile shows the website. Open your public Pinterest profile: your website address should appear connected to it, and pins saved from your site carry your profile picture and link back to your profile.",
-            "Analytics recognises your domain. Open Pinterest Analytics and look for your claimed domain. New data takes time to appear \u2014 a claim made today will not show a month of history tomorrow \u2014 but the domain should be recognised.",
+            "Analytics recognises your domain. Open Pinterest Analytics and look for your claimed domain. New data takes time to appear — a claim made today will not show a month of history tomorrow — but the domain should be recognised.",
             "A pin from your site carries attribution. Save a pin from one of your own pages and open it: it should connect back to your profile and your site cleanly, with no warnings."
           ]
         },
@@ -136,7 +136,7 @@
           "type": "ul",
           "items": [
             "Article Pins add the headline, description and author of an article or blog post. For most readers of this site, this is the relevant type: every guide you publish can become one. Pinterest does not count listicles or pages with mostly images and little text as articles.",
-            "Product Pins include the most up-to-date pricing, availability and product information \u2014 shown only when the product is in stock, the price is accurate, the data was updated recently and merchant guidelines are met.",
+            "Product Pins include the most up-to-date pricing, availability and product information — shown only when the product is in stock, the price is accurate, the data was updated recently and merchant guidelines are met.",
             "Recipe Pins add a title, serving size, cook time, ratings, diet preference and an ingredient list to recipes saved from your site."
           ]
         },
@@ -157,21 +157,21 @@
             ],
             [
               "og:type",
-              "Set to article \u2014 this is what tells Pinterest the page is an article"
+              "Set to article — this is what tells Pinterest the page is an article"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "That is the complete required set Pinterest lists for article pages using Open Graph; the Schema.org alternative uses url, name, author and description on an Article item instead. Check one live article page's source for these three properties before you assume your theme or plugin added them \u2014 if og:type is missing or set to something else, the page will not populate as an Article Rich Pin."
+          "text": "That is the complete required set Pinterest lists for article pages using Open Graph; the Schema.org alternative uses url, name, author and description on an Article item instead. Check one live article page's source for these three properties before you assume your theme or plugin added them — if og:type is missing or set to something else, the page will not populate as an Article Rich Pin."
         },
         {
           "type": "p",
-          "text": "How to enable Rich Pins on Pinterest, in full: add the right markup to each page you want enabled, and Pinterest does the rest. For articles, Pinterest's [Create rich Pins](https://help.pinterest.com/en/business/article/rich-pins) page asks for Open Graph or Schema.org markup in the head section of each page \u2014 for Open Graph, the required fields are og:title (your headline), og:description (a short description) and og:type set to article. Most modern site builders and blogging platforms add this automatically; if your site is hand-built, check that each article page includes it. Once the markup is in place, Pinterest's system starts populating Rich Pin content for pins linked to those pages automatically \u2014 there is no application, no validator and no approval step. Older guides describe a Rich Pin Validator tool; Pinterest retired it. Allow up to 24 hours for Pinterest to sync a page's information to its pins, and verify by saving a pin from a live article page and opening it to look for the extra information."
+          "text": "How to enable Rich Pins on Pinterest, in full: add the right markup to each page you want enabled, and Pinterest does the rest. For articles, Pinterest's [Create rich Pins](https://help.pinterest.com/en/business/article/rich-pins) page asks for Open Graph or Schema.org markup in the head section of each page — for Open Graph, the required fields are og:title (your headline), og:description (a short description) and og:type set to article. Most modern site builders and blogging platforms add this automatically; if your site is hand-built, check that each article page includes it. Once the markup is in place, Pinterest's system starts populating Rich Pin content for pins linked to those pages automatically — there is no application, no validator and no approval step. Older guides describe a Rich Pin Validator tool; Pinterest retired it. Pinterest does not publish a sync time for article Pins (the 24-hour figure on its help page covers product Pins from Etsy, Teachers Pay Teachers and eBay), so verify by saving a pin from a live article page and opening it to look for the extra information."
         },
         {
           "type": "p",
-          "text": "Honesty about our own site: every guide here carries Open Graph tags, but we have not yet confirmed Rich Pin information appearing on a saved pin from this site, so we do not claim Rich Pins are live here. Treat the save-a-pin check as part of your own setup, not an assumption. Two more limits: Rich Pins add information to your pins, they do not redesign them \u2014 your image, title and description still do the attracting, which is why the [Pinterest SEO guide](/guides/pinterest-seo-guide/) matters as much as the markup. And editing a pin's details manually on Pinterest overwrites the synced rich metadata for that pin, so let the automatic information stand."
+          "text": "Honesty about our own site: every guide here carries Open Graph tags, but we have not yet confirmed Rich Pin information appearing on a saved pin from this site, so we do not claim Rich Pins are live here. Treat the save-a-pin check as part of your own setup, not an assumption. Two more limits: Rich Pins add information to your pins, they do not redesign them — your image, title and description still do the attracting, which is why the [Pinterest SEO guide](/guides/pinterest-seo-guide/) matters as much as the markup. And editing a pin's details manually on Pinterest overwrites the synced rich metadata for that pin, so let the automatic information stand."
         }
       ]
     },
@@ -181,17 +181,17 @@
         {
           "type": "ul",
           "items": [
-            "Verify fails or the claim never clears. The most common cause is verifying before the tag or file was actually live \u2014 a deploy that had not finished, or a DNS record still spreading (Pinterest allows up to 72 hours). Re-check that the tag is visible in your live homepage source, then verify again.",
+            "Verify fails or the claim never clears. The most common cause is verifying before the tag or file was actually live — a deploy that had not finished, or a DNS record still spreading (Pinterest allows up to 72 hours). Re-check that the tag is visible in your live homepage source, then verify again.",
             "Wrong domain or subdomain. example.com and www.example.com are different addresses, and so is a subdomain such as blog.example.com. Claim the exact address your site actually lives on, and check what you entered character by character. Each website you claim is treated as a separate domain unless they route to the same place.",
-            "The tag is on the wrong page. The HTML tag belongs in the head of the homepage Pinterest checks \u2014 not on a single article, and not in a draft that was never published. If your platform has separate fields for the homepage and for posts, use the homepage one.",
-            "A plugin or theme ate the tag. Some platforms strip code they do not recognise. If the tag is in your settings but absent from the live page source, that is what happened \u2014 use your platform's official verification field or plugin instead of pasting raw code. Pinterest's claim page lists per-platform resources for common hosts.",
+            "The tag is on the wrong page. The HTML tag belongs in the head of the homepage Pinterest checks — not on a single article, and not in a draft that was never published. If your platform has separate fields for the homepage and for posts, use the homepage one.",
+            "A plugin or theme ate the tag. Some platforms strip code they do not recognise. If the tag is in your settings but absent from the live page source, that is what happened — use your platform's official verification field or plugin instead of pasting raw code. Pinterest's claim page lists per-platform resources for common hosts.",
             "The site is already claimed. A website can only be claimed by one Pinterest account. If a previous account or a colleague claimed it, that claim has to be removed there first (Settings, Claimed accounts, Unclaim) before yours can succeed.",
             "More than one website. You can claim more than one website, but each one is claimed separately, with its own verification. Claim the main one first and get it working before adding a second."
           ]
         },
         {
           "type": "p",
-          "text": "If you have checked all six and the claim still fails, leave it for a day and try once more \u2014 DNS and platform caches are the usual hidden cause, and they clear on their own. Do not keep re-verifying every few minutes; repeated failed attempts do not speed anything up."
+          "text": "If you have checked all six and the claim still fails, leave it for a day and try once more — DNS and platform caches are the usual hidden cause, and they clear on their own. Do not keep re-verifying every few minutes; repeated failed attempts do not speed anything up."
         }
       ]
     },
@@ -205,8 +205,8 @@
         {
           "type": "ol",
           "items": [
-            "Publish pins that link to exact pages \u2014 never to your homepage when the image promises a specific article. The claim makes those pins measurable; the exact link makes them useful.",
-            "Wait a week, then open Analytics. Note which of your pages earned the first outbound clicks. Those are early signals, not verdicts \u2014 but they tell you which topics to write more about. Our own dated record is on [Our Pinterest Results](/guides/our-pinterest-results/).",
+            "Publish pins that link to exact pages — never to your homepage when the image promises a specific article. The claim makes those pins measurable; the exact link makes them useful.",
+            "Wait a week, then open Analytics. Note which of your pages earned the first outbound clicks. Those are early signals, not verdicts — but they tell you which topics to write more about. Our own dated record is on [Our Pinterest Results](/guides/our-pinterest-results/).",
             "Fix the pages that get clicks but lose visitors. A pin that earns clicks and a page that answers the pin's promise is the whole system. If the page is thin, improve the page before making more pins about it.",
             "Keep the claim and the metadata maintained. Every new article needs the same Open Graph or Schema.org markup as the old ones, or its Rich Pin simply will not populate."
           ]
@@ -228,7 +228,7 @@
           "type": "video",
           "youtube_id": "WpUCFnHQ5rQ",
           "title": "Claim Your Website: Rich Pins, More Credibility",
-          "caption": "Our video on claiming: Rich Pins switch on automatically from your pages' data once the site is claimed \u2014 no application, no validator. Steps above."
+          "caption": "Our video on claiming: Rich Pins switch on automatically from your pages' data once the site is claimed — no application, no validator. Steps above."
         }
       ]
     }
@@ -236,7 +236,7 @@
   "faqs": [
     {
       "question": "Why should I claim my website on Pinterest?",
-      "answer": "Because it connects pins from your domain to your profile \u2014 your profile picture appears alongside them and they link to your profile \u2014 and unlocks analytics for pins linking to your site, including pins other people make from your pages. Without it, you publish blind."
+      "answer": "Because it connects pins from your domain to your profile — your profile picture appears alongside them and they link to your profile — and unlocks analytics for pins linking to your site, including pins other people make from your pages. Without it, you publish blind."
     },
     {
       "question": "How long does Pinterest website claiming take?",
@@ -244,11 +244,11 @@
     },
     {
       "question": "How do I enable Rich Pins on Pinterest?",
-      "answer": "Add Open Graph or Schema.org markup to the head of each page you want enabled \u2014 for articles: og:title, og:description and og:type set to article. Pinterest then populates Rich Pin content automatically; there is no validator, application or approval step. Allow up to 24 hours to sync, then save a pin from the page to check."
+      "answer": "Add Open Graph or Schema.org markup to the head of each page you want enabled — for articles: og:title, og:description and og:type set to article. Pinterest then populates Rich Pin content automatically; there is no validator, application or approval step. Pinterest does not publish a sync time for article Pins, so save a pin from the page and check it for the extra information."
     },
     {
       "question": "Do I need to claim my website before Rich Pins work?",
-      "answer": "The markup on your pages is what enables Rich Pins. Claiming connects those pins to your profile and counts them in your domain analytics, so do both \u2014 claim first, then check your pages' markup."
+      "answer": "The markup on your pages is what enables Rich Pins. Claiming connects those pins to your profile and counts them in your domain analytics, so do both — claim first, then check your pages' markup."
     },
     {
       "question": "Can I claim more than one website?",
@@ -256,32 +256,36 @@
     },
     {
       "question": "I added the markup but my pins still look plain. Why?",
-      "answer": "Work through the causes in order. First, time: Pinterest says to allow up to 24 hours for a page's information to sync, and the check is a newly saved pin from the live page, not an old pin. Second, the tags: open the page source and confirm og:title, og:description and og:type set to article are actually present \u2014 a theme that omits og:type is the usual culprit. Third, the page type: Pinterest does not count listicles or pages with mostly images and little text as articles. Fourth, manual edits: editing a pin's details on Pinterest overwrites the synced rich metadata for that pin, so test with a fresh save and leave its details alone."
+      "answer": "Work through the causes in order. First, time: Pinterest does not publish a sync time for article Pins, so judge by a newly saved pin from the live page, not an old pin — and give the system time to populate the data before concluding anything. Second, the tags: open the page source and confirm og:title, og:description and og:type set to article are actually present — a theme that omits og:type is the usual culprit. Third, the page type: Pinterest does not count listicles or pages with mostly images and little text as articles. Fourth, manual edits: editing a pin's details on Pinterest overwrites the synced rich metadata for that pin, so test with a fresh save and leave its details alone."
     }
   ],
   "key_takeaways": [
-    "Claiming is free and invisible to visitors; it buys you attribution and domain analytics \u2014 we claimed this site on 11 Nov 2026.",
-    "Pick the HTML tag unless you have a reason not to \u2014 and confirm it is live in your homepage source before pressing Verify.",
+    "Claiming is free and invisible to visitors; it buys you attribution and domain analytics — we claimed this site on 11 Nov 2026.",
+    "Pick the HTML tag unless you have a reason not to — and confirm it is live in your homepage source before pressing Verify.",
     "Claim the exact address your site lives on; a subdomain or www mismatch is the most common failure. DNS can take up to 72 hours.",
-    "Rich Pins need correct page markup (Open Graph or Schema.org) \u2014 no validator or approval; Pinterest populates them automatically, allowing up to 24 hours for sync.",
+    "Rich Pins need correct page markup (Open Graph or Schema.org) — no validator or approval; Pinterest populates them automatically (no sync time is published for article Pins — verify with a newly saved Pin).",
     "The claim earns nothing by itself; it exists so you can see which pins and pages earn outbound clicks, and do more of that."
   ],
   "sources": [
     {
-      "label": "Pinterest Help Center \u2014 Claim your website",
+      "label": "Pinterest Help Center — Claim your website",
       "url": "https://help.pinterest.com/en/business/article/claim-your-website"
     },
     {
-      "label": "Pinterest Help Center \u2014 Create rich Pins",
+      "label": "Pinterest Help Center — Create rich Pins",
       "url": "https://help.pinterest.com/en/business/article/rich-pins"
     },
     {
-      "label": "Pinterest Help Center \u2014 Types of Pins on Pinterest",
+      "label": "Pinterest Help Center — Types of Pins on Pinterest",
       "url": "https://help.pinterest.com/en/article/types-of-pins-on-pinterest"
     },
     {
       "label": "Pinterest Business",
       "url": "https://business.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Help Center — Pin performance and distribution",
+      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
     }
   ]
 }
