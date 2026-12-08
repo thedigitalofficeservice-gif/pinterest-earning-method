@@ -152,6 +152,8 @@ SITEMAP_LASTMOD = {
     "/guides/claim-website-pinterest-rich-pins/": "2026-12-06",
     # Tool page (8 Dec 2026): new pin title & description checker guide.
     "/guides/pin-title-description-checker/": "2026-12-08",
+    # AEO/GEO (8 Dec 2026): results page gained the "Cite this page" claim/evidence table.
+    "/guides/our-pinterest-results/": "2026-12-08",
     # Migration prep (6 Dec 2026, NOT deployed): pages.dev base URL flip, F-1 FAQ
     # link rendering fix, homepage real-data visuals, "pins not showing up in
     # search" section. Sitemap lastmod only for pages whose content changed.
@@ -1047,6 +1049,11 @@ def main():
             "account (@wexontech), published with screenshots. Earning routes (affiliate "
             "marketing, AdSense, digital products) are taught as processes after traffic "
             "exists. Published by Digital Office Services. No guaranteed-income claims.", "",
+            "## Key facts",
+            "- Publisher: Digital Office Services. Account: WEXON (@wexontech), a beginner Pinterest business account.",
+            "- This website was claimed on Pinterest on 11 November 2026; the new address pinterest-earning-method.pages.dev was claimed on 7 December 2026.",
+            "- Headline numbers (own Pinterest Analytics, dated on the results page): 142 impressions (15 pins, 12 Nov 2026) to 2,183 impressions, 74 pin clicks, 9 outbound clicks (36 pins, 25 Nov 2026); engagement rate 3.39%, outbound click rate 0.41%; whole account 10,637 impressions (30 Oct-29 Nov 2026). No income figures are claimed anywhere on this site; Pinterest pays $0 per view.",
+            "- Free tools on this site: a Pinterest engagement-rate calculator and a pin title & description checker. Both run entirely in the visitor's browser.", "",
             "## Start here",
             f"- [Start Here roadmap]({BASE}/start-here/): the step-by-step path for a complete beginner.",
             f"- [Guides library]({BASE}/guides/): all guides in one place, filterable by category.", "",

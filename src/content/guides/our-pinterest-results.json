@@ -1,328 +1,376 @@
 {
-  "order": 3,
-  "slug": "our-pinterest-results",
-  "category": "pinterest-analytics",
-  "title": "Our Pinterest Results: Real Screenshots, Updated Monthly",
-  "meta_title": "Our Pinterest Results: Real Screenshots, Monthly",
-  "description": "Our Pinterest results with real screenshots: impressions, pin clicks, outbound clicks and video views from one beginner account, updated every month.",
-  "excerpt": "This page is our proof page: one beginner Pinterest account's real numbers, with screenshots, updated monthly. Small numbers, honestly labelled — so you can calibrate what early growth looks like.",
-  "read_mins": 11,
-  "sections": [
+ "order": 3,
+ "slug": "our-pinterest-results",
+ "category": "pinterest-analytics",
+ "title": "Our Pinterest Results: Real Screenshots, Updated Monthly",
+ "meta_title": "Our Pinterest Results: Real Screenshots, Monthly",
+ "description": "Our Pinterest results with real screenshots: impressions, pin clicks, outbound clicks and video views from one beginner account, updated every month.",
+ "excerpt": "This page is our proof page: one beginner Pinterest account's real numbers, with screenshots, updated monthly. Small numbers, honestly labelled — so you can calibrate what early growth looks like.",
+ "read_mins": 11,
+ "sections": [
+  {
+   "heading": "What this page is — and what it is not",
+   "blocks": [
     {
-      "heading": "What this page is — and what it is not",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "This page publishes the actual results of the Pinterest account behind this website (@wexontech): impressions, pin clicks, outbound clicks, saves and video views, with screenshots from Pinterest Analytics. It exists because most Pinterest advice never shows its numbers. Ours are small — this is a beginner account in its first months — and that is the point: you can see what the early stage really looks like instead of comparing yourself to someone else's highlight reel. New months are appended; old numbers are never overwritten, corrected silently, or re-scoped to look bigger."
-        },
-        {
-          "type": "p",
-          "text": "What this page is not: a benchmark, a promise, or proof that copying our routine will produce our numbers on your account. One account, in specific niches (gadgets and home products, plus Pinterest education), over specific date ranges, is a case study — useful for calibration, useless as a guarantee. Every table below labels its scope (whole account versus pins to this website) and its date range. If you read nothing else, read those labels; most inflated growth stories are scope tricks, and this page is designed so you can catch them — including ours, if we ever make one."
-        },
-        {
-          "type": "img",
-          "src": "/assets/img/g1-results-scopes.svg",
-          "alt": "Diagram contrasting two scopes: whole account with 10,637 impressions, and the subset of pins to this website with 2,183 impressions, 74 pin clicks and 9 outbound clicks.",
-          "caption": "The two scopes used on this page. Whole-account numbers describe the account; claimed-site numbers describe traffic to this website. They answer different questions."
-        }
-      ]
+     "type": "p",
+     "text": "This page publishes the actual results of the Pinterest account behind this website (@wexontech): impressions, pin clicks, outbound clicks, saves and video views, with screenshots from Pinterest Analytics. It exists because most Pinterest advice never shows its numbers. Ours are small — this is a beginner account in its first months — and that is the point: you can see what the early stage really looks like instead of comparing yourself to someone else's highlight reel. New months are appended; old numbers are never overwritten, corrected silently, or re-scoped to look bigger."
     },
     {
-      "heading": "How these numbers are collected (method)",
-      "blocks": [
-        {
-          "type": "ol",
-          "items": [
-            "Open Pinterest Analytics for @wexontech (a business account is required for Analytics) and set the date range exactly as labelled on each table — no rolling 'last 30 days' without dates.",
-            "Record the displayed totals Pinterest shows for that range and scope. Where Pinterest groups pins that share an image and link, per-pin sums can differ from displayed totals; headline figures on this page use displayed totals, and any per-pin sum is labelled as such.",
-            "Screenshot the Analytics views behind the headline numbers and publish the screenshots with the tables, so any reader can compare table against source.",
-            "Append the new month below the old ones. If a definition or scope ever changes, the change is stated on the page — history is not rewritten to match."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Metric definitions follow Pinterest's own Analytics documentation; [Analytics explained](/guides/pinterest-analytics-explained/) defines each term used here in plain language. In short: an impression is a pin being shown; a pin click is someone opening the pin; an outbound click is someone leaving Pinterest for the destination; a save is someone keeping the pin to a board. Those four steps, in that order, are the funnel every number on this page belongs to."
-        }
-      ]
+     "type": "p",
+     "text": "What this page is not: a benchmark, a promise, or proof that copying our routine will produce our numbers on your account. One account, in specific niches (gadgets and home products, plus Pinterest education), over specific date ranges, is a case study — useful for calibration, useless as a guarantee. Every table below labels its scope (whole account versus pins to this website) and its date range. If you read nothing else, read those labels; most inflated growth stories are scope tricks, and this page is designed so you can catch them — including ours, if we ever make one."
     },
     {
-      "heading": "November 2026 — whole account (30 Oct – 29 Nov 2026)",
-      "blocks": [
-        {
-          "type": "img",
-          "src": "/assets/img/pinterest-analytics-overview.png",
-          "alt": "Pinterest Analytics overview for @wexontech, last 30 days: 10.64k impressions, 363 engagements, 24 outbound clicks, 1 save, 415 total audience, 19 engaged audience.",
-          "caption": "Analytics overview, 30 October – 29 November 2026. Impressions 10,637; engagements 363; outbound clicks 24; saves 1; total audience 415; engaged audience 19."
-        },
-        {
-          "type": "table",
-          "headers": [
-            "Metric (whole account, 30 days)",
-            "Value"
-          ],
-          "rows": [
-            [
-              "Impressions",
-              "10,637"
-            ],
-            [
-              "Engagements",
-              "363"
-            ],
-            [
-              "Pin clicks",
-              "338"
-            ],
-            [
-              "Outbound clicks",
-              "24"
-            ],
-            [
-              "Saves",
-              "1"
-            ],
-            [
-              "Total audience",
-              "415"
-            ],
-            [
-              "Engaged audience",
-              "19"
-            ],
-            [
-              "Profile monthly views",
-              "10k"
-            ],
-            [
-              "Followers",
-              "1"
-            ]
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Scope note: 'whole account' means every board and pin on @wexontech, including product pins. The pins pointing to this website are a subset, reported separately below. Mixing the two scopes is how growth stories get inflated, so we never do it. Read this table as account health: distribution exists (10,637 impressions with a single follower — search and related-pin surfaces, not a follower feed, did the work), opens happen (338 pin clicks), but keeps barely do (1 save). That last number is the most honest one on the page."
-        }
-      ]
-    },
-    {
-      "heading": "November 2026 — video pins (whole account)",
-      "blocks": [
-        {
-          "type": "img",
-          "src": "/assets/img/video-pins-overview.png",
-          "alt": "Pinterest Analytics filtered to Video Pins: 8.98k impressions, 286 engagements, 935 video views, 1.8k minutes total play time, 13 outbound clicks.",
-          "caption": "Video Pins view, same 30 days: impressions 8,980; engagements 286; video views 935; total play time 1,800 minutes; outbound clicks 13."
-        },
-        {
-          "type": "p",
-          "text": "Video pins carried most of the account's distribution this month: 8,980 of 10,637 impressions and 13 of 24 outbound clicks. That is a description of one month on one small account, not a verdict that video beats images in general — the sample is small, the topics differ, and format is only one variable. What those video numbers mean — and what Pinterest does not show, such as a clean per-pin retention curve comparable to YouTube's — is covered in [video pins vs image pins](/guides/video-pins-vs-image-pins/). If you publish video pins, judge them the same way: outbound clicks per pin over 30 days, not views alone."
-        }
-      ]
-    },
-    {
-      "heading": "25 November 2026 — pins to this website (claimed-site scope)",
-      "blocks": [
-        {
-          "type": "img",
-          "src": "/assets/img/funnel-our-numbers.svg",
-          "alt": "Funnel diagram of our numbers for pins to this website, 30 days to 25 November 2026: 2,183 impressions, 74 pin clicks (3.39%), 9 outbound clicks (0.41%), 0 saves.",
-          "caption": "The funnel behind the totals above: 36 pins, 30 days to 25 November 2026. Each step is a small fraction of the one before — that is normal early-account behaviour."
-        },
-        {
-          "type": "table",
-          "headers": [
-            "Metric (36 pins to this website, last 30 days)",
-            "12 Nov 2026 (15 pins)",
-            "25 Nov 2026 (36 pins)"
-          ],
-          "rows": [
-            [
-              "Impressions (displayed total)",
-              "142*",
-              "2,183"
-            ],
-            [
-              "Pin clicks",
-              "2",
-              "74"
-            ],
-            [
-              "Outbound clicks",
-              "0",
-              "9"
-            ],
-            [
-              "Engagements",
-              "—",
-              "83"
-            ],
-            [
-              "Saves",
-              "0",
-              "0"
-            ],
-            [
-              "Total audience",
-              "—",
-              "108"
-            ],
-            [
-              "Engaged audience",
-              "—",
-              "6"
-            ],
-            [
-              "Pin-click rate",
-              "1.41%",
-              "3.39%"
-            ],
-            [
-              "Outbound rate",
-              "0.00%",
-              "0.41%"
-            ]
-          ]
-        },
-        {
-          "type": "p",
-          "text": "*12 November is a per-pin sum; displayed totals and per-pin sums differ because Pinterest groups same image+link pins (25 November per-pin sum: 2,492 impressions, 70 pin clicks, 7 outbound). Headline figures use Pinterest's displayed totals. The pin-by-pin breakdown — which specific pins earned those clicks and which earned nothing — is in [which pins get clicks](/guides/which-pins-get-clicks/). That breakdown matters more than the totals: it is where keyword quality, title clarity and exact-page linking stop being theory."
-        }
-      ]
-    },
-    {
-      "heading": "How to read the funnel (a worked example)",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Take the claimed-site funnel: 2,183 impressions became 74 pin clicks (3.39% of impressions opened the pin), which became 9 outbound clicks (0.41% of impressions visited this site; about 12% of pin clicks continued to the site). Each ratio diagnoses a different step. Impressions without pin clicks point at the pin's first impression — image, title, keyword match. Pin clicks without outbound clicks point at the promise gap — the opened pin did not convince, or the destination did not match. Outbound clicks are the only step that is website traffic; everything before them is Pinterest-internal attention. When your own numbers stall, find the step where the ratio breaks and fix that step first. [Pinterest impressions](/guides/pinterest-impressions/) works through the first step in detail."
-        },
-        {
-          "type": "table",
-          "headers": [
-            "Funnel step",
-            "Our rate (claimed-site, to 25 Nov 2026)",
-            "What a weak rate usually means",
-            "First fix to try"
-          ],
-          "rows": [
-            [
-              "Impressions → pin clicks",
-              "3.39% (74 of 2,183)",
-              "Pin not matched to searches, or not compelling at thumbnail size",
-              "Keyword-first titles; clearer image text ([keyword research](/guides/pinterest-keyword-research/))"
-            ],
-            [
-              "Pin clicks → outbound clicks",
-              "9 of 74 pin clicks visited the site",
-              "Opened pin did not deliver the title's promise, or link mismatched",
-              "Exact-page links; pin and page saying the same thing"
-            ],
-            [
-              "Saves",
-              "0 in this window",
-              "Content clickable but not worth keeping",
-              "Reference formats: steps, checklists, comparisons"
-            ]
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Two cautions. First, small denominators make rates jumpy: with 9 outbound clicks, a single good day changes the percentage visibly, so judge trends over months, not days. Second, rates compare fairly only at the same pin age — a 3-day-old pin and a 30-day-old pin are at different funnel stages. Our pins earned first clicks weeks after publishing; comparing a new pin's week one against an old pin's month one manufactures a decline that is not real. [Why pins get no views](/guides/why-pins-get-no-views/) covers the timing in full."
-        }
-      ]
-    },
-    {
-      "heading": "What we learned this month",
-      "blocks": [
-        {
-          "type": "ul",
-          "items": [
-            "Impressions respond to fresh-pin volume and keyword clarity before anything else moves. The jump from 142 to 2,183 impressions (claimed-site scope) followed distinct keyword titles and a steady fresh-pin rhythm, not any single viral pin.",
-            "Outbound clicks lag by weeks and need exact-page links; homepage links wasted early clicks. A pin promising a specific guide must land on that guide.",
-            "Saves are our weakest signal (0–1) — content was clickable before it was save-worthy. Fixing that is a current priority: more reference material (steps, checklists, tables) and fewer announcements.",
-            "Video pins earned distribution faster than our static pins this month, on a small sample — not a verdict. See the [honest comparison](/guides/video-pins-vs-image-pins/) before changing your whole format strategy.",
-            "Off-Pinterest links feed discovery too: Google crawled this site's [SEO guide](/guides/pinterest-seo-guide/) on 27 November 2026 via a YouTube Short link — a reminder that Pinterest is one discovery path among several, which is why the [YouTube cross-traffic guide](/guides/pinterest-for-youtube-creators/) exists."
-          ]
-        }
-      ]
-    },
-    {
-      "heading": "Limitations — what these numbers cannot tell you",
-      "blocks": [
-        {
-          "type": "ul",
-          "items": [
-            "They cannot tell you what your niche will do. Demand differs by topic; our first niche (gym products) showed near-zero Pinterest demand in Trends, which is why the account pivoted. Validate your own demand before copying any routine.",
-            "They cannot separate every cause. Fresh pins, better titles, more pins and simple ageing all moved together in November; no single change can claim the whole improvement.",
-            "They do not include website-side analytics for the same window, so Pinterest outbound clicks cannot yet be reconciled click-for-click with on-site visits. That gap is stated rather than papered over.",
-            "They are one month. Pinterest distribution has no set engagement window — pins can gain engagement hours, days, months or years later — so November's zeros are not final verdicts on individual pins."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Treat these as one beginner account's early data in specific niches (gadgets/home products and Pinterest education), not as benchmarks. Your niche's demand, your keyword quality and your consistency will produce a different curve. The [growth roadmap](/guides/how-to-grow-on-pinterest/) explains the process behind the numbers; [Analytics explained](/guides/pinterest-analytics-explained/) defines every metric used here. If you publish your own results page, copy the labelling discipline — scope, dates, screenshots, appended history — before you copy anything else."
-        }
-      ]
+     "type": "img",
+     "src": "/assets/img/g1-results-scopes.svg",
+     "alt": "Diagram contrasting two scopes: whole account with 10,637 impressions, and the subset of pins to this website with 2,183 impressions, 74 pin clicks and 9 outbound clicks.",
+     "caption": "The two scopes used on this page. Whole-account numbers describe the account; claimed-site numbers describe traffic to this website. They answer different questions."
     }
-  ],
-  "faqs": [
+   ]
+  },
+  {
+   "heading": "How these numbers are collected (method)",
+   "blocks": [
     {
-      "question": "Are these numbers real?",
-      "answer": "Yes — they are read from our own Pinterest Analytics, with screenshots on this page. Scopes and date ranges are labelled on every table, and headline figures use Pinterest's displayed totals. Where a per-pin sum differs (because Pinterest groups same image+link pins), both figures are shown and labelled."
+     "type": "ol",
+     "items": [
+      "Open Pinterest Analytics for @wexontech (a business account is required for Analytics) and set the date range exactly as labelled on each table — no rolling 'last 30 days' without dates.",
+      "Record the displayed totals Pinterest shows for that range and scope. Where Pinterest groups pins that share an image and link, per-pin sums can differ from displayed totals; headline figures on this page use displayed totals, and any per-pin sum is labelled as such.",
+      "Screenshot the Analytics views behind the headline numbers and publish the screenshots with the tables, so any reader can compare table against source.",
+      "Append the new month below the old ones. If a definition or scope ever changes, the change is stated on the page — history is not rewritten to match."
+     ]
     },
     {
-      "question": "Why are the numbers so small?",
-      "answer": "Because the account is new. Publishing small real numbers is more useful than publishing large invented ones — and it shows the actual shape of early growth: impressions first, pin clicks next, outbound clicks later, saves last."
-    },
-    {
-      "question": "How often is this page updated?",
-      "answer": "Monthly, with new screenshots appended. Previous months stay as they were recorded. If a scope or definition ever changes, the change will be stated on the page rather than applied silently to old tables."
-    },
-    {
-      "question": "Can I copy your exact routine?",
-      "answer": "The routine (fresh video pins on a fixed rhythm, keyword-first titles, exact-page links) is documented in the [roadmap](/guides/how-to-grow-on-pinterest/) and [pin strategy](/guides/pinterest-pin-strategy/) guides. Your results will differ by niche demand, keyword quality and consistency — validate demand in Pinterest Trends before committing to a niche."
-    },
-    {
-      "question": "What is the difference between whole-account and claimed-site numbers?",
-      "answer": "Whole account means every board and pin on @wexontech, including product pins (10,637 impressions, 30 Oct – 29 Nov 2026). Claimed-site means only pins linking to this website (2,183 impressions across 36 pins, 30 days to 25 Nov 2026). The first measures account health; the second measures whether Pinterest sends this site traffic. Never compare one scope's month against the other's."
-    },
-    {
-      "question": "Why did impressions grow but saves stay at zero?",
-      "answer": "Because distribution and keep-worthiness are different signals. Keyword clarity and fresh pins earn impressions and opens; saves require content people want to keep — steps, checklists, reference tables. Our November content was clickable before it was save-worthy, which is exactly what the funnel shows. The fix is format, not volume."
-    },
-    {
-      "question": "Should I judge my pins against your rates?",
-      "answer": "Only loosely, and only at the same pin age and scope. Our claimed-site rates to 25 Nov 2026 were 3.39% pin clicks and 0.41% outbound clicks per impression, on small numbers where one good day moves the percentage. Use your own month-over-month funnel — same scope, same age — as the real benchmark."
+     "type": "p",
+     "text": "Metric definitions follow Pinterest's own Analytics documentation; [Analytics explained](/guides/pinterest-analytics-explained/) defines each term used here in plain language. In short: an impression is a pin being shown; a pin click is someone opening the pin; an outbound click is someone leaving Pinterest for the destination; a save is someone keeping the pin to a board. Those four steps, in that order, are the funnel every number on this page belongs to."
     }
-  ],
-  "key_takeaways": [
-    "Whole account, 30 days to 29 Nov 2026: 10,637 impressions, 338 pin clicks, 24 outbound clicks, 935 video views.",
-    "Pins to this website, 30 days to 25 Nov 2026: 142 → 2,183 impressions, 0 → 9 outbound clicks (3.39% / 0.41%).",
-    "Scopes are labelled and never mixed; screenshots back every headline number.",
-    "Read the funnel by step: impressions, pin clicks, outbound clicks, saves each diagnose a different fix.",
-    "Updated monthly, appended — never overwritten. One account's data is calibration, not a promise."
-  ],
-  "sources": [
+   ]
+  },
+  {
+   "heading": "November 2026 — whole account (30 Oct – 29 Nov 2026)",
+   "blocks": [
     {
-      "label": "Pinterest Help Center — Pinterest Analytics",
-      "url": "https://help.pinterest.com/en/business/article/pinterest-analytics"
+     "type": "img",
+     "src": "/assets/img/pinterest-analytics-overview.png",
+     "alt": "Pinterest Analytics overview for @wexontech, last 30 days: 10.64k impressions, 363 engagements, 24 outbound clicks, 1 save, 415 total audience, 19 engaged audience.",
+     "caption": "Analytics overview, 30 October – 29 November 2026. Impressions 10,637; engagements 363; outbound clicks 24; saves 1; total audience 415; engaged audience 19."
     },
     {
-      "label": "Pinterest Help Center — Pin performance and distribution",
-      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+     "type": "table",
+     "headers": [
+      "Metric (whole account, 30 days)",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Impressions",
+       "10,637"
+      ],
+      [
+       "Engagements",
+       "363"
+      ],
+      [
+       "Pin clicks",
+       "338"
+      ],
+      [
+       "Outbound clicks",
+       "24"
+      ],
+      [
+       "Saves",
+       "1"
+      ],
+      [
+       "Total audience",
+       "415"
+      ],
+      [
+       "Engaged audience",
+       "19"
+      ],
+      [
+       "Profile monthly views",
+       "10k"
+      ],
+      [
+       "Followers",
+       "1"
+      ]
+     ]
     },
     {
-      "label": "Pinterest Help Center — Review Audience Insights",
-      "url": "https://help.pinterest.com/en/business/article/audience-insights"
-    },
-    {
-      "label": "Our Pinterest profile (@wexontech)",
-      "url": "https://www.pinterest.com/wexontech/"
-    },
-    {
-      "label": "Pinterest Trends",
-      "url": "https://trends.pinterest.com/"
+     "type": "p",
+     "text": "Scope note: 'whole account' means every board and pin on @wexontech, including product pins. The pins pointing to this website are a subset, reported separately below. Mixing the two scopes is how growth stories get inflated, so we never do it. Read this table as account health: distribution exists (10,637 impressions with a single follower — search and related-pin surfaces, not a follower feed, did the work), opens happen (338 pin clicks), but keeps barely do (1 save). That last number is the most honest one on the page."
     }
-  ]
+   ]
+  },
+  {
+   "heading": "November 2026 — video pins (whole account)",
+   "blocks": [
+    {
+     "type": "img",
+     "src": "/assets/img/video-pins-overview.png",
+     "alt": "Pinterest Analytics filtered to Video Pins: 8.98k impressions, 286 engagements, 935 video views, 1.8k minutes total play time, 13 outbound clicks.",
+     "caption": "Video Pins view, same 30 days: impressions 8,980; engagements 286; video views 935; total play time 1,800 minutes; outbound clicks 13."
+    },
+    {
+     "type": "p",
+     "text": "Video pins carried most of the account's distribution this month: 8,980 of 10,637 impressions and 13 of 24 outbound clicks. That is a description of one month on one small account, not a verdict that video beats images in general — the sample is small, the topics differ, and format is only one variable. What those video numbers mean — and what Pinterest does not show, such as a clean per-pin retention curve comparable to YouTube's — is covered in [video pins vs image pins](/guides/video-pins-vs-image-pins/). If you publish video pins, judge them the same way: outbound clicks per pin over 30 days, not views alone."
+    }
+   ]
+  },
+  {
+   "heading": "25 November 2026 — pins to this website (claimed-site scope)",
+   "blocks": [
+    {
+     "type": "img",
+     "src": "/assets/img/funnel-our-numbers.svg",
+     "alt": "Funnel diagram of our numbers for pins to this website, 30 days to 25 November 2026: 2,183 impressions, 74 pin clicks (3.39%), 9 outbound clicks (0.41%), 0 saves.",
+     "caption": "The funnel behind the totals above: 36 pins, 30 days to 25 November 2026. Each step is a small fraction of the one before — that is normal early-account behaviour."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Metric (36 pins to this website, last 30 days)",
+      "12 Nov 2026 (15 pins)",
+      "25 Nov 2026 (36 pins)"
+     ],
+     "rows": [
+      [
+       "Impressions (displayed total)",
+       "142*",
+       "2,183"
+      ],
+      [
+       "Pin clicks",
+       "2",
+       "74"
+      ],
+      [
+       "Outbound clicks",
+       "0",
+       "9"
+      ],
+      [
+       "Engagements",
+       "—",
+       "83"
+      ],
+      [
+       "Saves",
+       "0",
+       "0"
+      ],
+      [
+       "Total audience",
+       "—",
+       "108"
+      ],
+      [
+       "Engaged audience",
+       "—",
+       "6"
+      ],
+      [
+       "Pin-click rate",
+       "1.41%",
+       "3.39%"
+      ],
+      [
+       "Outbound rate",
+       "0.00%",
+       "0.41%"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "*12 November is a per-pin sum; displayed totals and per-pin sums differ because Pinterest groups same image+link pins (25 November per-pin sum: 2,492 impressions, 70 pin clicks, 7 outbound). Headline figures use Pinterest's displayed totals. The pin-by-pin breakdown — which specific pins earned those clicks and which earned nothing — is in [which pins get clicks](/guides/which-pins-get-clicks/). That breakdown matters more than the totals: it is where keyword quality, title clarity and exact-page linking stop being theory."
+    }
+   ]
+  },
+  {
+   "heading": "How to read the funnel (a worked example)",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Take the claimed-site funnel: 2,183 impressions became 74 pin clicks (3.39% of impressions opened the pin), which became 9 outbound clicks (0.41% of impressions visited this site; about 12% of pin clicks continued to the site). Each ratio diagnoses a different step. Impressions without pin clicks point at the pin's first impression — image, title, keyword match. Pin clicks without outbound clicks point at the promise gap — the opened pin did not convince, or the destination did not match. Outbound clicks are the only step that is website traffic; everything before them is Pinterest-internal attention. When your own numbers stall, find the step where the ratio breaks and fix that step first. [Pinterest impressions](/guides/pinterest-impressions/) works through the first step in detail."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Funnel step",
+      "Our rate (claimed-site, to 25 Nov 2026)",
+      "What a weak rate usually means",
+      "First fix to try"
+     ],
+     "rows": [
+      [
+       "Impressions → pin clicks",
+       "3.39% (74 of 2,183)",
+       "Pin not matched to searches, or not compelling at thumbnail size",
+       "Keyword-first titles; clearer image text ([keyword research](/guides/pinterest-keyword-research/))"
+      ],
+      [
+       "Pin clicks → outbound clicks",
+       "9 of 74 pin clicks visited the site",
+       "Opened pin did not deliver the title's promise, or link mismatched",
+       "Exact-page links; pin and page saying the same thing"
+      ],
+      [
+       "Saves",
+       "0 in this window",
+       "Content clickable but not worth keeping",
+       "Reference formats: steps, checklists, comparisons"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Two cautions. First, small denominators make rates jumpy: with 9 outbound clicks, a single good day changes the percentage visibly, so judge trends over months, not days. Second, rates compare fairly only at the same pin age — a 3-day-old pin and a 30-day-old pin are at different funnel stages. Our pins earned first clicks weeks after publishing; comparing a new pin's week one against an old pin's month one manufactures a decline that is not real. [Why pins get no views](/guides/why-pins-get-no-views/) covers the timing in full."
+    }
+   ]
+  },
+  {
+   "heading": "What we learned this month",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Impressions respond to fresh-pin volume and keyword clarity before anything else moves. The jump from 142 to 2,183 impressions (claimed-site scope) followed distinct keyword titles and a steady fresh-pin rhythm, not any single viral pin.",
+      "Outbound clicks lag by weeks and need exact-page links; homepage links wasted early clicks. A pin promising a specific guide must land on that guide.",
+      "Saves are our weakest signal (0–1) — content was clickable before it was save-worthy. Fixing that is a current priority: more reference material (steps, checklists, tables) and fewer announcements.",
+      "Video pins earned distribution faster than our static pins this month, on a small sample — not a verdict. See the [honest comparison](/guides/video-pins-vs-image-pins/) before changing your whole format strategy.",
+      "Off-Pinterest links feed discovery too: Google crawled this site's [SEO guide](/guides/pinterest-seo-guide/) on 27 November 2026 via a YouTube Short link — a reminder that Pinterest is one discovery path among several, which is why the [YouTube cross-traffic guide](/guides/pinterest-for-youtube-creators/) exists."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Limitations — what these numbers cannot tell you",
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "They cannot tell you what your niche will do. Demand differs by topic; our first niche (gym products) showed near-zero Pinterest demand in Trends, which is why the account pivoted. Validate your own demand before copying any routine.",
+      "They cannot separate every cause. Fresh pins, better titles, more pins and simple ageing all moved together in November; no single change can claim the whole improvement.",
+      "They do not include website-side analytics for the same window, so Pinterest outbound clicks cannot yet be reconciled click-for-click with on-site visits. That gap is stated rather than papered over.",
+      "They are one month. Pinterest distribution has no set engagement window — pins can gain engagement hours, days, months or years later — so November's zeros are not final verdicts on individual pins."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Treat these as one beginner account's early data in specific niches (gadgets/home products and Pinterest education), not as benchmarks. Your niche's demand, your keyword quality and your consistency will produce a different curve. The [growth roadmap](/guides/how-to-grow-on-pinterest/) explains the process behind the numbers; [Analytics explained](/guides/pinterest-analytics-explained/) defines every metric used here. If you publish your own results page, copy the labelling discipline — scope, dates, screenshots, appended history — before you copy anything else."
+    }
+   ]
+  },
+  {
+   "heading": "Cite this page: the claims in one place",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "AI search and answer engines cite pages they can check. This section states the page's three headline claims in one place, with the evidence, the source and the limitation for each — so any system (or reader) quoting this page can quote it accurately."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Claim",
+      "Evidence",
+      "Source",
+      "Limitation"
+     ],
+     "rows": [
+      [
+       "Impressions on pins pointing to this website grew from 142 (15 pins, 12 November 2026) to 2,183 (36 pins, 25 November 2026).",
+       "Pinterest Analytics screenshots on this page, both dates shown.",
+       "Our own beginner account, WEXON (@wexontech), claimed-site scope.",
+       "One beginner account over 30 days; distribution varies by topic and time, and past growth does not predict the next month."
+      ],
+      [
+       "Engagement rate 3.39% and outbound click rate 0.41% (36 pins, 30 days to 25 November 2026).",
+       "Worked calculation on this page and in the [analytics guide](/guides/pinterest-analytics-explained/): 74 pin clicks and 9 outbound clicks on 2,183 impressions.",
+       "Our own Pinterest Analytics, claimed-site scope.",
+       "Small sample — 2,183 impressions. Rates from tiny counts swing wildly; judge them monthly."
+      ],
+      [
+       "Whole account: 10,637 impressions (30 October – 29 November 2026).",
+       "Pinterest Analytics screenshot on this page.",
+       "Our own account, all boards.",
+       "Whole-account scope includes our Gadget board pins, not only pins to this website."
+      ],
+      [
+       "No income figure is claimed anywhere on this site.",
+       "No earnings data exists on this page or anywhere else on the site.",
+       "Stated by the publisher.",
+       "Pinterest pays $0 per view; income claims would need data we do not have."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Everything on this page is dated and scoped. If a number here is quoted without its date and scope, it is being misquoted — the date and the scope are part of the claim."
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "question": "Are these numbers real?",
+   "answer": "Yes — they are read from our own Pinterest Analytics, with screenshots on this page. Scopes and date ranges are labelled on every table, and headline figures use Pinterest's displayed totals. Where a per-pin sum differs (because Pinterest groups same image+link pins), both figures are shown and labelled."
+  },
+  {
+   "question": "Why are the numbers so small?",
+   "answer": "Because the account is new. Publishing small real numbers is more useful than publishing large invented ones — and it shows the actual shape of early growth: impressions first, pin clicks next, outbound clicks later, saves last."
+  },
+  {
+   "question": "How often is this page updated?",
+   "answer": "Monthly, with new screenshots appended. Previous months stay as they were recorded. If a scope or definition ever changes, the change will be stated on the page rather than applied silently to old tables."
+  },
+  {
+   "question": "Can I copy your exact routine?",
+   "answer": "The routine (fresh video pins on a fixed rhythm, keyword-first titles, exact-page links) is documented in the [roadmap](/guides/how-to-grow-on-pinterest/) and [pin strategy](/guides/pinterest-pin-strategy/) guides. Your results will differ by niche demand, keyword quality and consistency — validate demand in Pinterest Trends before committing to a niche."
+  },
+  {
+   "question": "What is the difference between whole-account and claimed-site numbers?",
+   "answer": "Whole account means every board and pin on @wexontech, including product pins (10,637 impressions, 30 Oct – 29 Nov 2026). Claimed-site means only pins linking to this website (2,183 impressions across 36 pins, 30 days to 25 Nov 2026). The first measures account health; the second measures whether Pinterest sends this site traffic. Never compare one scope's month against the other's."
+  },
+  {
+   "question": "Why did impressions grow but saves stay at zero?",
+   "answer": "Because distribution and keep-worthiness are different signals. Keyword clarity and fresh pins earn impressions and opens; saves require content people want to keep — steps, checklists, reference tables. Our November content was clickable before it was save-worthy, which is exactly what the funnel shows. The fix is format, not volume."
+  },
+  {
+   "question": "Should I judge my pins against your rates?",
+   "answer": "Only loosely, and only at the same pin age and scope. Our claimed-site rates to 25 Nov 2026 were 3.39% pin clicks and 0.41% outbound clicks per impression, on small numbers where one good day moves the percentage. Use your own month-over-month funnel — same scope, same age — as the real benchmark."
+  }
+ ],
+ "key_takeaways": [
+  "Whole account, 30 days to 29 Nov 2026: 10,637 impressions, 338 pin clicks, 24 outbound clicks, 935 video views.",
+  "Pins to this website, 30 days to 25 Nov 2026: 142 → 2,183 impressions, 0 → 9 outbound clicks (3.39% / 0.41%).",
+  "Scopes are labelled and never mixed; screenshots back every headline number.",
+  "Read the funnel by step: impressions, pin clicks, outbound clicks, saves each diagnose a different fix.",
+  "Updated monthly, appended — never overwritten. One account's data is calibration, not a promise."
+ ],
+ "sources": [
+  {
+   "label": "Pinterest Help Center — Pinterest Analytics",
+   "url": "https://help.pinterest.com/en/business/article/pinterest-analytics"
+  },
+  {
+   "label": "Pinterest Help Center — Pin performance and distribution",
+   "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+  },
+  {
+   "label": "Pinterest Help Center — Review Audience Insights",
+   "url": "https://help.pinterest.com/en/business/article/audience-insights"
+  },
+  {
+   "label": "Our Pinterest profile (@wexontech)",
+   "url": "https://www.pinterest.com/wexontech/"
+  },
+  {
+   "label": "Pinterest Trends",
+   "url": "https://trends.pinterest.com/"
+  }
+ ]
 }
