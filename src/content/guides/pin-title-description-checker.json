@@ -1,0 +1,235 @@
+{
+ "order": 10,
+ "slug": "pin-title-description-checker",
+ "category": "pinterest-seo",
+ "title": "Pin Title & Description Checker: Score Your Pin Before You Publish",
+ "meta_title": "Free Pin Title & Description Checker | Pinterest Earning Method",
+ "description": "Free, private pin checker: paste a title and description and get a score out of 100 against Pinterest's published limits — title 100 characters, description 800 — with one fix per point lost. Nothing leaves your browser.",
+ "excerpt": "Paste a pin title and description and get a score out of 100 — checked against Pinterest's real limits, with one fix per point lost. Free, private, nothing uploaded.",
+ "read_mins": 4,
+ "sections": [
+  {
+   "heading": "Quick answer: what good looks like",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "A pin that can be found has three things: a title of 100 characters or fewer with the search phrase first, a description of 800 characters or fewer with the same phrase in its first sentence, and one clear next step for the reader. That is the whole checklist — the tool below scores your draft against exactly those rules, and tells you what to fix, point by point."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Part",
+      "Limit",
+      "Why it matters"
+     ],
+     "rows": [
+      [
+       "Pin title",
+       "100 characters",
+       "Pinterest's published limit; longer titles get truncated in search and feeds"
+      ],
+      [
+       "Pin description",
+       "800 characters",
+       "Pinterest's published limit; the first sentence carries the keyword"
+      ],
+      [
+       "Keyword placement",
+       "First words of the title",
+       "Pinterest matches pins to searches on title, description and board — the title weighs most"
+      ],
+      [
+       "Hashtags",
+       "None needed",
+       "Hashtags no longer affect distribution on Pinterest; the words themselves do the work"
+      ],
+      [
+       "Call to action",
+       "One clear step",
+       "Learn, read, shop, try — the reader should know what happens on click"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "No part of this page asks for your account, your email, or your pins. The checker is a small script that runs in your browser; close the page and your text is gone. There is no score for the image itself — that is a design judgement, not a character count — and no score can predict how Pinterest will distribute a pin."
+    }
+   ]
+  },
+  {
+   "heading": "Check your pin",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<div class=\"calc\" id=\"pinChecker\">\n<h3>Pin title &amp; description checker</h3>\n<div class=\"row\">\n<div><label for=\"pcKeyword\">Focus keyword (optional)</label><input id=\"pcKeyword\" type=\"text\" placeholder=\"e.g. small kitchen storage\" autocomplete=\"off\"></div>\n</div>\n<div class=\"row\">\n<div><label for=\"pcTitle\">Pin title</label><input id=\"pcTitle\" type=\"text\" placeholder=\"Paste your pin title here\" autocomplete=\"off\"><div class=\"sub\" id=\"pcTitleCount\">0 / 100 characters</div></div>\n</div>\n<div class=\"row\">\n<div><label for=\"pcDesc\">Pin description</label><textarea id=\"pcDesc\" rows=\"4\" placeholder=\"Paste your pin description here\" style=\"width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;font:inherit\"></textarea><div class=\"sub\" id=\"pcDescCount\">0 / 800 characters</div></div>\n</div>\n<div class=\"out\">\n<div class=\"res\"><div class=\"lab\">Score</div><div class=\"val\" id=\"pcScore\">—</div><div class=\"sub\" id=\"pcVerdict\">Type a title and description to check them.</div></div>\n</div>\n<ul id=\"pcFixes\"></ul>\n<p class=\"note\">Everything runs in your browser. Nothing you type is sent anywhere, saved, or uploaded. Limits used: title 100 characters, description 800 characters (Pinterest's published pin specs).</p>\n</div>\n<script>\n(function(){\nvar $=function(id){return document.getElementById(id);};\nvar CTA=[\"learn\",\"read\",\"shop\",\"try\",\"see\",\"get\",\"download\",\"find\",\"start\",\"discover\",\"watch\",\"save\"];\nfunction firstSentence(t){var m=t.match(/^[^.!?]+[.!?]?/);return m?m[0]:t;}\nfunction check(){\n  var kw=$(\"pcKeyword\").value.trim().toLowerCase();\n  var title=$(\"pcTitle\").value; var desc=$(\"pcDesc\").value;\n  $(\"pcTitleCount\").textContent=title.length+\" / 100 characters\";\n  $(\"pcDescCount\").textContent=desc.length+\" / 800 characters\";\n  var fixes=[]; var score=100;\n  if(!title){fixes.push(\"Add a title — a pin without one loses 30 points.\");score-=30;}\n  else if(title.length>100){fixes.push(\"Shorten the title to 100 characters or fewer — Pinterest truncates the rest (\"+(title.length-100)+\" over).\");score-=15;}\n  if(kw){\n    var tl=title.toLowerCase();\n    if(tl.indexOf(kw)===0){}\n    else if(tl.indexOf(kw)>0){fixes.push(\"Move your keyword to the start of the title — it is in there, but not first.\");score-=5;}\n    else{fixes.push(\"Put your focus keyword in the title, ideally as the first words.\");score-=10;}\n  }\n  if(!desc){fixes.push(\"Add a description — a pin without one loses 20 points.\");score-=20;}\n  else if(desc.length>800){fixes.push(\"Shorten the description to 800 characters or fewer (\"+(desc.length-800)+\" over).\");score-=10;}\n  if(kw&&desc){\n    if(firstSentence(desc).toLowerCase().indexOf(kw)<0){fixes.push(\"Put your keyword in the description's first sentence, not buried below.\");score-=10;}\n  }\n  var tags=(desc.match(/#[\\w-]+/g)||[]).length;\n  if(tags>0){fixes.push(\"Delete the \"+tags+\" hashtag\"+(tags>1?\"s\":\"\")+\" — hashtags no longer affect distribution on Pinterest; the words themselves do the work.\");score-=Math.min(6,tags*2);}\n  if(desc){\n    var dl=desc.toLowerCase();\n    var hasCta=CTA.some(function(w){return dl.indexOf(w)>=0;});\n    if(!hasCta){fixes.push(\"Add one clear next step (learn, read, shop, try, see) so the reader knows what to do.\");score-=5;}\n  }\n  if(!kw){fixes.push(\"Tip: add a focus keyword above to also check keyword placement.\");}\n  score=Math.max(0,score);\n  var verdict;\n  if(!title&&!desc){verdict=\"Type a title and description to check them.\";}\n  else if(score>=90){verdict=\"Ready to publish — fix the notes above only if you want it perfect.\";}\n  else if(score>=70){verdict=\"Good — fix the points above, then publish.\";}\n  else if(score>=50){verdict=\"Needs work before publishing.\";}\n  else{verdict=\"Rewrite first — the basics are missing.\";}\n  $(\"pcScore\").textContent=(!title&&!desc)?\"—\":score+\" / 100\";\n  $(\"pcVerdict\").textContent=verdict;\n  var ul=$(\"pcFixes\"); ul.innerHTML=\"\";\n  fixes.forEach(function(f){var li=document.createElement(\"li\");li.textContent=f;ul.appendChild(li);});\n  if(!fixes.length&&title&&desc){var li=document.createElement(\"li\");li.textContent=\"Nothing to fix — title, description, keyword and call to action all check out.\";ul.appendChild(li);}\n}\n[\"pcKeyword\",\"pcTitle\",\"pcDesc\"].forEach(function(id){$(id).addEventListener(\"input\",check);});\ncheck();\n})();\n</script>"
+    },
+    {
+     "type": "p",
+     "text": "The score is deliberately strict: a pin can be good and still lose points (our own best-performing pin title scores 85, not 100 — see the examples below). Use the fixes, not the number, as the guide. A 70+ pin with the keyword in the right places beats a 100/100 pin nobody searches for."
+    }
+   ]
+  },
+  {
+   "heading": "How the score works",
+   "blocks": [
+    {
+     "type": "table",
+     "headers": [
+      "Check",
+      "Points lost",
+      "Fix"
+     ],
+     "rows": [
+      [
+       "No title",
+       "30",
+       "Write one — a pin without a title cannot match a search"
+      ],
+      [
+       "Title over 100 characters",
+       "15",
+       "Shorten to 100 or fewer"
+      ],
+      [
+       "Keyword missing from the title",
+       "10",
+       "Put the search phrase in the title, first words if possible"
+      ],
+      [
+       "Keyword in the title but not first",
+       "5",
+       "Move it to the start"
+      ],
+      [
+       "No description",
+       "20",
+       "Write one — it is where the keyword's context lives"
+      ],
+      [
+       "Description over 800 characters",
+       "10",
+       "Shorten to 800 or fewer"
+      ],
+      [
+       "Keyword missing from the first sentence",
+       "10",
+       "Open the description with the phrase"
+      ],
+      [
+       "Each hashtag",
+       "2 (max 6)",
+       "Delete them; use the words in a sentence instead"
+      ],
+      [
+       "No call to action",
+       "5",
+       "Add one clear next step"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The bands: 90–100 is ready to publish, 70–89 is good with the listed fixes, 50–69 needs work first, and below 50 the basics are missing. The checker never invents keyword volumes or predicts impressions — there is no data source behind a number like that, and a tool that showed one would be guessing."
+    }
+   ]
+  },
+  {
+   "heading": "Three pins we scored, honestly",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Each example below shows the full text the checker saw — keyword, title and description — so you can verify the score yourself on this page. Copy any of them into the checker above and it gives the same number."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Example (keyword / title / description)",
+      "Score",
+      "What it lost"
+     ],
+     "rows": [
+      [
+       "Keyword: earn online — Title: Are You a Student? Want to Earn Online? Start Here — Description: A student in Pakistan can start earning online with Pinterest — no blog, no investment, just pins. This guide shows the first steps.",
+       "85",
+       "Keyword in the title but not first (−5); first sentence says 'earning online', not the exact phrase 'earn online' (−10)"
+      ],
+      [
+       "Keyword: Pinterest SEO — Title: Pinterest SEO: How Search Finds Your Pins — Description: Wondering how Pinterest search finds your pins? Learn how titles, descriptions and boards decide what shows up — and what to fix first.",
+       "90",
+       "Description opens with a question instead of the phrase (−10); everything else passes"
+      ],
+      [
+       "Keyword: small kitchen gadgets — Title: Small Kitchen Gadgets That Actually Save Space — Description: Small kitchen gadgets that save space without a remodel — see the ones that earn their drawer. Start with the five that do double duty.",
+       "100",
+       "Nothing — keyword first, description opens with it, one call to action"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The first title is our most-viewed video pin — and it still loses 15 points. That is the point: a good hook and a perfect checklist score are different things, and distribution rewards the hook. Fix the cheap points (keyword placement costs nothing), keep the hook, and publish. Our own numbers behind these examples are on the [results page](/guides/our-pinterest-results/) — 2,183 impressions and 9 outbound clicks in the 30 days to 25 November 2026, from 36 pins."
+    }
+   ]
+  },
+  {
+   "heading": "What this checker cannot do",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "It cannot judge the image — contrast, text size, whether the photo matches the promise. It cannot tell you a keyword's search volume, because there is no free, public source for Pinterest search volumes and this tool does not pretend to have one. And it cannot promise impressions: Pinterest distributes pins over hours, days, months or even years, and a 100/100 score is a well-formed pin, not a popular one. For the numbers behind a pin once it is live, the [analytics guide](/guides/pinterest-analytics-explained/) has our rate calculator — engagement rate and outbound click rate from your own figures, pre-filled with our real 3.39% and 0.41%."
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "question": "Is the checker really free?",
+   "answer": "Yes. There is no account, no email, no payment and no limit on checks. It is a small script on this page."
+  },
+  {
+   "question": "Does anything I type get uploaded or saved?",
+   "answer": "No. The checker runs entirely in your browser. Nothing is sent to us or to Pinterest, and closing the page erases what you typed."
+  },
+  {
+   "question": "Where do the 100 and 800 character limits come from?",
+   "answer": "Pinterest's published pin specs: titles up to 100 characters, descriptions up to 800 characters. The checker uses those two numbers and nothing else it cannot source."
+  },
+  {
+   "question": "Why do hashtags lose points?",
+   "answer": "Pinterest's own guidance is that hashtags no longer affect how a pin is distributed. The words in your title and description do the matching, so a hashtag is wasted characters — the checker deducts 2 points each, up to 6."
+  },
+  {
+   "question": "Does a 100/100 score guarantee impressions?",
+   "answer": "No. It means the pin is well formed: keyword placed, limits respected, one next step. Distribution depends on the topic, the image, the board and time — a score cannot measure those."
+  },
+  {
+   "question": "Can I check pins for my shop or blog, not just this site?",
+   "answer": "Yes. The checker is generic: any title, any description, any focus keyword. The only site-specific part is the worked examples, which use our own pins."
+  }
+ ],
+ "key_takeaways": [
+  "Title 100 characters or fewer, keyword first; description 800 or fewer, keyword in the first sentence.",
+  "Hashtags no longer help on Pinterest — the words themselves do the matching.",
+  "The score is strict on purpose: fix the cheap points (keyword placement costs nothing) and keep the hook.",
+  "No score predicts impressions — a well-formed pin is not the same as a popular one.",
+  "The checker runs entirely in your browser; nothing you type is sent or saved."
+ ],
+ "sources": [
+  {
+   "label": "Pinterest Help Center — Review Pin specs",
+   "url": "https://help.pinterest.com/en/article/review-pin-specs"
+  },
+  {
+   "label": "Pinterest Help Center — Create a Pin from an image or video",
+   "url": "https://help.pinterest.com/en/article/create-a-pin-from-an-image-or-video"
+  },
+  {
+   "label": "Pinterest Help Center — Pin performance and distribution",
+   "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+  },
+  {
+   "label": "Pinterest Business — Best practices",
+   "url": "https://business.pinterest.com/"
+  }
+ ]
+}

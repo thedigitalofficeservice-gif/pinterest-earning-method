@@ -150,6 +150,8 @@ SITEMAP_LASTMOD = {
     "/guides/amazon-associates-pinterest/": "2026-12-06",
     "/guides/which-pins-get-clicks/": "2026-12-06",
     "/guides/claim-website-pinterest-rich-pins/": "2026-12-06",
+    # Tool page (8 Dec 2026): new pin title & description checker guide.
+    "/guides/pin-title-description-checker/": "2026-12-08",
     # Migration prep (6 Dec 2026, NOT deployed): pages.dev base URL flip, F-1 FAQ
     # link rendering fix, homepage real-data visuals, "pins not showing up in
     # search" section. Sitemap lastmod only for pages whose content changed.
