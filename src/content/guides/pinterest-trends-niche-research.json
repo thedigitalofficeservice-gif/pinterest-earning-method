@@ -6,7 +6,7 @@
   "meta_title": "Pinterest Trends: How We Picked Our Niche",
   "description": "How to use Pinterest Trends to pick a niche: our real story of dropping gym products for gadgets after the data showed where the searches actually are.",
   "excerpt": "We started with gym products. Pinterest Trends showed almost no demand there — and clear demand for gadgets. Here is how to read Trends, and the niche decision it changed for us.",
-  "read_mins": 8,
+  "read_mins": 10,
   "sections": [
     {
       "heading": "Quick answer: check demand before you create anything",
@@ -102,24 +102,212 @@
       ]
     },
     {
-      "heading": "Pinterest Predicts 2027: the annual forecast (official list lands 8 December 2026)",
+      "heading": "Pinterest Predicts 2027: the official list is live (published 8 December 2026)",
       "blocks": [
         {
           "type": "p",
-          "text": "Once a year Pinterest publishes Predicts — its own forecast of the trends it expects to grow, built from the searches happening on Pinterest itself. The 2027 edition is scheduled for release on 8 December 2026. We are writing this section before that date on purpose: the method below is ready now, and the actual 2027 list will be added here once Pinterest publishes it. We do not guess trends — a forecast copied from a blog that also hasn't seen the list helps nobody."
+          "text": "Pinterest published the official Pinterest Predicts 2027 list on 8 December 2026 — 21 trends, built from Pinterest Intelligence on more than 80 billion monthly searches, with Pinterest claiming 90% accuracy over the last seven years. The full list is below, with the growth figures exactly as Pinterest published them. The theme Pinterest names for 2027: people choosing what feels authentically theirs, from URL to IRL — real life over scrolling."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Trend",
+            "What it is",
+            "Headline search growth (Pinterest's own figures)"
+          ],
+          "rows": [
+            [
+              "Wing Woman",
+              "Bird-inspired beauty: feather details, pigeon nails and winged liner",
+              "Pigeon nails +100%; pigeon hair +65%; feather heels +35%"
+            ],
+            [
+              "Cyber Grime",
+              "Y3K grunge futurism: smoky shadow, pierced nails, sharp liner",
+              "Thin metal frame glasses +140%; cybersigilism eyeliner +95%; pierced nails +80%"
+            ],
+            [
+              "Back Story",
+              "Waist beads, waist chains and lower-back details",
+              "Waist beads designs +435%; hip accessories +105%"
+            ],
+            [
+              "Moss Boss",
+              "Deep swamp greens: mossy hair, swamp weddings, moody tables",
+              "Mossy green hair +235%; swamp outfit +55%; swamp wedding +30%"
+            ],
+            [
+              "Pixiedusted",
+              "Fairy shimmer: glitter, crystals and whimsy as everyday makeup",
+              "Whimsical fairy aesthetic +315%; duochrome makeup +140%"
+            ],
+            [
+              "Swan Affair",
+              "Pond-side polished parties: swan cakes, place cards, white curves",
+              "Swan wedding +125%; swan cake +120%; swans aesthetic +120%"
+            ],
+            [
+              "Room Service",
+              "Hotel luxury at home: monograms, tassels, bedside carafes",
+              "Door tassel +215%; monogram embroidery +75%; hotel-like bedroom +70%"
+            ],
+            [
+              "Extradressed",
+              "2010s blogger street style: beaded clutches, sequin skirts, chunky rings",
+              "2010s fashion +125%; fashionista outfits +80%"
+            ],
+            [
+              "Royalberry",
+              "Purple paired with deep red, on clothes, makeup and decor",
+              "Purple and red makeup +65%; pop of red interior design +55%"
+            ],
+            [
+              "Slumber Squads",
+              "Grown-up sleepovers: matching PJs, pillow forts, midnight snacks",
+              "Matching PJs for friends +340%; adult sleepover saves +240%"
+            ],
+            [
+              "Palazzo Pop",
+              "Venetian glam at home: jewel-toned glass, lacquered furniture",
+              "Ginori tablescape +215%; fringed velvet pillows saves +290%"
+            ],
+            [
+              "BEANS",
+              "Beans as the main event: recipes from pizza beans to red bean mochi",
+              "Pizza beans recipe +660%; bean dip recipes easy +80%"
+            ],
+            [
+              "Plaidstruck",
+              "Plaid everywhere: nails, hair, jackets, upholstery",
+              "Jelly plaid nails saves +3,570%; plaid hair +220%"
+            ],
+            [
+              "Ancient Abodes",
+              "Lived-in, aged home: patina, raw plaster, exposed stone",
+              "Rust patina +320%; integrated stone sink +85%"
+            ],
+            [
+              "Tang It",
+              "Sour takes sweet's seat: tamarind, yuzu, pickled and tart flavours",
+              "Tomatillo salsa recipe +215%; labneh balls +80%"
+            ],
+            [
+              "Preppy Trekker",
+              "Hiking layers meet prep-school polish: Fair Isle vests, rugby stripes",
+              "Striped rugby shirt outfit +185%; alpine outfit +115%"
+            ],
+            [
+              "DetourCore",
+              "The long way on purpose: roadside stops, small-town diners, car games",
+              "Colour walk +210%; small town diner +55%"
+            ],
+            [
+              "Hard Copy",
+              "Physical media on display: vinyl, magazines, CDs, collectible cards",
+              "Vinyl record turntable outbound clicks +165%; physical media aesthetic +65%"
+            ],
+            [
+              "Apprenticetrips",
+              "Holidays with a syllabus: blacksmithing, cheese-making, surf camps",
+              "Blacksmithing +265%; writing retreat outbound clicks +785%"
+            ],
+            [
+              "Hobby Hangs",
+              "Hobby nights at home: painting, crochet circles, puzzle nights",
+              "Funny presentation night ideas +140%; cosy hobbies aesthetic +130%"
+            ],
+            [
+              "Elixir Era",
+              "Hydration as the main character: fruit, herbs, botanical drinks",
+              "Coconut water aesthetic +65%; sparkling water drinks +60%"
+            ]
+          ]
         },
         {
           "type": "p",
-          "text": "One early signal is already public: on 17 November 2026 Pinterest named its first-ever Creators to Watch for 2027 — 20 creators it says are driving real-life trends across fashion, beauty, home and beyond. That list is not the Predicts forecast, and no 2027 trend list is public before 8 December. Use it the honest way: study what those creators pin in your niche, and treat anything else labelled '2027 trends' before 8 December as a guess."
+          "text": "About those percentages: Pinterest's own footnote says they compare global normalised searches from September 2025 to August 2026 against the same period a year earlier. They show direction and momentum, not raw search counts — a +660% rise on a small base is still a small base. That is why the next step is always the same: check each trend in Pinterest Trends for your own region before you build anything on it."
         },
         {
           "type": "p",
-          "text": "How to use Predicts when it lands: (1) read the official list on Pinterest's own Predicts page; (2) shortlist only the trends that fit your niche and that you can genuinely create for; (3) cross-check each one in Pinterest Trends to see whether searches are already moving; (4) publish well ahead of the moment people act on the trend — Pinterest's creator guidance is to plan seasonal content 45–60 days in advance, and we keep a wider working window for major moments — because Pinterest planning happens weeks before the event. A trend you cannot pin about honestly for a month is not your trend, however exciting the headline."
+          "text": "Not all 21 trends fit every creator. If your niche is make-money-online, home, food or crafts — the niches this site covers — these are the ones with the clearest pin angles for a beginner. The rest are real trends too, but only pick one up if you can genuinely create for it; a beauty or fashion trend you cannot pin about honestly for a month is not your trend."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Trend",
+            "Why it fits a beginner creator",
+            "Pin angles (Pinterest's own search terms)",
+            "When to publish"
+          ],
+          "rows": [
+            [
+              "BEANS",
+              "Food pins are the easiest first pins: one recipe, one photo, one link",
+              "Pizza beans recipe; bean dip recipes easy; creamy miso butter beans",
+              "Start now — evergreen food demand, no season to wait for"
+            ],
+            [
+              "Hobby Hangs",
+              "Crafts overlap our home niche directly, and kits are easy affiliate pins",
+              "Beginner crochet kit; painting party kit; puzzle night; journaling party",
+              "Start now — evergreen; build the board before the trend peaks"
+            ],
+            [
+              "Room Service",
+              "Home decor with clear product pins (monogrammed items, carafes, trays)",
+              "Door tassel; monogram embroidery; hotel-like bedroom; bedside carafe",
+              "Start now — evergreen home demand"
+            ],
+            [
+              "Tang It",
+              "Recipe pins with a fresh angle; sour food is an easy listicle format",
+              "Tomatillo salsa recipe; masala soda; labneh balls",
+              "Start now — evergreen food demand"
+            ],
+            [
+              "Elixir Era",
+              "Drink and hydration pins suit food, wellness and home creators alike",
+              "Coconut water matcha; jasmine tea aesthetic; hydration aesthetic",
+              "Start now — evergreen; strongest as spring and summer approach"
+            ],
+            [
+              "Slumber Squads",
+              "Party and lifestyle pins with product angles (PJs, masks, floor mattresses)",
+              "Matching PJs for friends; how to make a pillow fort; adult sleepover",
+              "6–10 weeks before party season — publish ahead, per our 45–60 day rule"
+            ],
+            [
+              "Swan Affair",
+              "Wedding and party pins; high-intent searches from people planning events",
+              "Swan wedding; swan cake; swan place cards",
+              "6–10 weeks ahead — weddings are planned months out, so early pins win"
+            ],
+            [
+              "Apprenticetrips",
+              "Skill-learning travel suits our audience's interest in learning new income skills",
+              "Blacksmithing; cheese making kit; beginner knitting course",
+              "6–10 weeks ahead of holiday and travel-booking season"
+            ],
+            [
+              "Hard Copy",
+              "Collectibles and vinyl suit gift guides and product round-ups",
+              "Vinyl record turntable; magazine display; collectible card display",
+              "Start now; strongest ahead of gift-giving season"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "How to use Predicts now that it is live: (1) read the official list on Pinterest's own Predicts page — linked below; (2) shortlist only the trends that fit your niche and that you can genuinely create for; (3) cross-check each one in Pinterest Trends to see whether searches are already moving in your region; (4) publish well ahead of the moment people act on the trend — Pinterest's creator guidance is to plan seasonal content 45–60 days in advance, and we keep a wider working window for major moments — because Pinterest planning happens weeks before the event. A trend you cannot pin about honestly for a month is not your trend, however exciting the headline."
+        },
+        {
+          "type": "p",
+          "text": "One early signal was already public before the list landed: on 17 November 2026 Pinterest named its first-ever Creators to Watch for 2027 — 20 creators it says are driving real-life trends across fashion, beauty, home and beyond. That list is not the Predicts forecast. Use it the honest way: study what those creators pin in your niche."
         },
         {
           "type": "callout",
           "title": "Status of this section",
-          "text": "Prepared 3 December 2026. The official Pinterest Predicts 2027 list releases on 8 December 2026; this section will be updated with the real list — and what it means for beginners — after that date. Until then, treat any '2027 trends' list you see elsewhere as speculation."
+          "text": "Updated 9 December 2026 with the official Pinterest Predicts 2027 list, published by Pinterest on 8 December 2026. Trend names and growth figures are Pinterest's own, from its Newsroom and its official Predicts page (linked in Sources). No trend here is guessed, and no income or traffic figure is promised — validate each trend in Pinterest Trends for your region before building on it."
         }
       ]
     },
@@ -189,7 +377,7 @@
   "faqs": [
     {
       "question": "When does Pinterest Predicts 2027 come out?",
-      "answer": "Pinterest's Predicts 2027 report is scheduled for release on 8 December 2026. This guide's Predicts section will be updated with the official list after that date — we don't publish guessed trends. Until then, use Pinterest Trends itself to check whether a topic's searches are already moving."
+      "answer": "It is out. Pinterest published the official Pinterest Predicts 2027 list on 8 December 2026 — 21 trends, listed in full in this guide's Predicts section, with Pinterest's own growth figures. We waited for the official list rather than publishing guesses, and we still recommend validating any trend in Pinterest Trends for your region before building content on it."
     },
     {
       "question": "Is Pinterest Trends free?",
@@ -233,8 +421,12 @@
       "url": "https://help.pinterest.com/"
     },
     {
-      "label": "Pinterest Predicts (official annual trend report)",
-      "url": "https://business.pinterest.com/pinterest-predicts/"
+      "label": "Pinterest Newsroom — Pinterest Predicts 2027 (8 Dec 2026, official list)",
+      "url": "https://newsroom.pinterest.com/en-sg/news/pinterest-predicts-2027/"
+    },
+    {
+      "label": "Pinterest Predicts 2027 (official hub, business.pinterest.com)",
+      "url": "https://business.pinterest.com/pinterest-predicts/2027/"
     },
     {
       "label": "Pinterest Newsroom — Creators to Watch 2027 (17 Nov 2026; Predicts date confirmed)",
