@@ -160,6 +160,14 @@ SITEMAP_LASTMOD = {
     "/": "2026-12-06",
     "/guides/why-pins-get-no-views/": "2026-12-06",
     "/guides/claim-website-pinterest-rich-pins/": "2026-12-06",
+    # AEO/GEO package (12 Dec 2026): Pinterest vs Instagram guide + FAQ hub,
+    # internal links added from four existing guides.
+    "/guides/pinterest-vs-instagram/": "2026-12-12",
+    "/faq/": "2026-12-12",
+    "/guides/how-to-grow-on-pinterest/": "2026-12-12",
+    "/guides/how-to-make-money-on-pinterest/": "2026-12-12",
+    "/guides/start-a-blog-pinterest-traffic/": "2026-12-12",
+    "/guides/why-pins-get-no-views/": "2026-12-12",
 }
 def sitemap_lastmod(path):
     return SITEMAP_LASTMOD.get(path, page_lastmod(path))
@@ -607,7 +615,7 @@ def footer():
     <div><p class="fhead">Growth Topics</p>{cats}</div>
     <div><p class="fhead">Popular Guides</p>{guides}</div>
     <div><p class="fhead">Site</p>
-      <a href="/start-here/">Start Here</a><a href="/guides/">All Guides</a><a href="/resources/">Resources</a>
+      <a href="/start-here/">Start Here</a><a href="/guides/">All Guides</a><a href="/faq/">FAQ</a><a href="/resources/">Resources</a>
       <a href="/about/">About</a><a href="/contact/">Contact</a><a href="/search/">Search</a>
     </div>
     <div><p class="fhead">Follow</p>
@@ -893,13 +901,20 @@ def page_static(slug):
   <button type="submit">Send via your email app</button>
   <p style="font-size:13.5px;color:var(--muted);margin-top:10px">This opens your own email program with the message addressed to us — nothing is stored by this website.</p>
 </form>"""
+    faq_html, faq_ld = "", None
+    if p.get("faqs"):
+        items = "".join(f"<details><summary>{esc(q)}</summary><p>{faq_answer_html(a)}</p></details>" for q, a in p["faqs"])
+        faq_html = f'<div class="faq" style="max-width:760px"><h2 style="font-family:var(--serif);font-size:26px;margin-bottom:14px">Frequently asked questions</h2>{items}</div>'
+        faq_ld = {"@context": "https://schema.org", "@type": "FAQPage",
+                  "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": faq_answer_html(a)}} for q, a in p["faqs"]]}
     body = f"""
 <div class="wrap">
   <p class="crumbs"><a href="/">Home</a> › {esc(p['title'])}</p>
   <div class="page-head"><h1>{esc(p['title'])}</h1><p>{esc(p['description'])}</p></div>
-  <article class="prose" style="padding-bottom:40px">{secs}{extra}</article>
+  <article class="prose" style="padding-bottom:40px">{secs}{extra}{faq_html}</article>
 </div>"""
-    return head(p["meta_title"], p["description"], "/" + slug + "/", extra_jsonld=crumb_ld) + header() + body + footer()
+    extra_ld = [crumb_ld] + ([faq_ld] if faq_ld else [])
+    return head(p["meta_title"], p["description"], "/" + slug + "/", extra_jsonld=extra_ld) + header() + body + footer()
 
 def page_guides_index():
     chips = '<button class="chipbtn on" data-filter="all">All guides</button>' + "".join(
@@ -1025,7 +1040,7 @@ def main():
     write("search/search-index.json", json.dumps(idx, indent=1))
     # NOTE: app.js fetches 'search-index.json' relative to /search/ — matches this path.
     # sitemap + robots
-    paths = ["/", "/start-here/", "/guides/", "/resources/", "/about/", "/contact/",
+    paths = ["/", "/start-here/", "/guides/", "/faq/", "/resources/", "/about/", "/contact/",
              "/privacy-policy/", "/terms/", "/affiliate-disclosure/"]
     paths += [f"/{c['slug']}/" for c in content.CATEGORIES]
     paths += [f"/guides/{g['slug']}/" for g in GUIDES]
@@ -1038,7 +1053,14 @@ def main():
     write("sitemap.xml", "\n".join(sm))
     # Netlify redirects for URLs removed in the reposition (301 to closest live page).
     write("_redirects", "\n".join(f"{old} {new} 301" for old, new in REDIRECTS) + "\n")
-    write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n")
+    write("robots.txt", f"User-agent: *\nAllow: /\n\n"
+          "User-agent: GPTBot\nAllow: /\n\n"
+          "User-agent: OAI-SearchBot\nAllow: /\n\n"
+          "User-agent: ClaudeBot\nAllow: /\n\n"
+          "User-agent: PerplexityBot\nAllow: /\n\n"
+          "User-agent: Google-Extended\nAllow: /\n\n"
+          "User-agent: CCBot\nAllow: /\n\n"
+          f"Sitemap: {BASE}/sitemap.xml\n")
     write("ads.txt", "google.com, pub-8761432561530307, DIRECT, f08c47fec0942fa0\n")
     write("googlef55dbc27ad241704.html", "google-site-verification: googlef55dbc27ad241704.html")
     # llms.txt — GEO: a plain-language map of the site for AI search/answer engines.
@@ -1056,7 +1078,8 @@ def main():
             "- Free tools on this site: a Pinterest engagement-rate calculator and a pin title & description checker. Both run entirely in the visitor's browser.", "",
             "## Start here",
             f"- [Start Here roadmap]({BASE}/start-here/): the step-by-step path for a complete beginner.",
-            f"- [Guides library]({BASE}/guides/): all guides in one place, filterable by category.", "",
+            f"- [Guides library]({BASE}/guides/): all guides in one place, filterable by category.",
+            f"- [Pinterest FAQ]({BASE}/faq/): direct answers to the top beginner questions, each linked to its full guide.", "",
             "## Categories"]
     llms += [f"- [{c['name']}]({BASE}/{c['slug']}/): {c['description']}" for c in content.CATEGORIES]
     llms += ["", "## Guides"]

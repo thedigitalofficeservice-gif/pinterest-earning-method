@@ -102,4 +102,5 @@ for _p in _load_dir("pages"):
         "meta_title": _p["meta_title"],
         "description": _p["description"],
         "sections": _sections(_p.get("sections", [])),
+        "faqs": _faqs(_p.get("faqs", [])),
     }
