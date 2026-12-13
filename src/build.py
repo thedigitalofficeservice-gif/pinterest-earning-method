@@ -334,6 +334,12 @@ p.sub{text-align:center;color:var(--ink-2);max-width:620px;margin:0 auto 38px}
 .step .n{width:36px;height:36px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
 .step h3{font-size:17px;margin-bottom:6px;color:#fff}
 .step p{font-size:14.5px;color:#F5D9C4}
+/* stat cards (light sections — .step is dark-band only) */
+.statgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:28px}
+.stat{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--red);border-radius:16px;padding:26px 24px;box-shadow:var(--shadow);text-align:center}
+.stat .num{display:block;font-family:var(--serif);font-size:clamp(30px,3.6vw,42px);font-weight:700;line-height:1.1;color:var(--red-dark);letter-spacing:-.01em;margin-bottom:8px;overflow-wrap:break-word}
+.stat h3{font-size:17px;margin-bottom:6px;color:var(--ink)}
+.stat p{font-size:14.5px;color:var(--ink-2)}
 /* article */
 .crumbs{font-size:14px;color:var(--muted);padding:26px 0 0}
 .crumbs a{color:var(--ink-2)}
@@ -492,7 +498,7 @@ footer.site .legal{border-top:1px solid rgba(255,255,255,.12);padding:20px 0 26p
   .layout{grid-template-columns:1fr}
   .toc{position:static}
   footer.site .cols{grid-template-columns:1fr 1fr}
-  .steps{grid-template-columns:1fr}
+  .steps,.statgrid{grid-template-columns:1fr}
 }
 @media(max-width:680px){
   .logo{font-size:16px;flex-shrink:0}
@@ -821,10 +827,10 @@ def page_home():
   <p class="kicker">Our first month, in numbers</p>
   <h2 class="title">142 → 2,183 impressions. 0 → 9 website visits.</h2>
   <p class="sub">One beginner account, 30 days, steady fresh pins. Small numbers, honestly labelled — see the full record with screenshots on <a href="/guides/our-pinterest-results/">Our Pinterest Results</a> (updated monthly; figures below are pins linking to this website, 30 days to 25 November 2026).</p>
-  <div class="steps">
-    <div class="step"><span class="n">142 → 2,183</span><h3>Impressions</h3><p>15 pins on 12 November 2026 grew to 36 pins by 25 November. Whole account, same period: 10,637 impressions (30 Oct–29 Nov 2026).</p></div>
-    <div class="step"><span class="n">74</span><h3>Pin clicks</h3><p>People who opened a pin — a 3.39% engagement rate on the 25 November figures. Impressions flatter; pin clicks show real interest.</p></div>
-    <div class="step"><span class="n">9</span><h3>Outbound clicks</h3><p>Actual visits to this website — a 0.41% outbound click rate. This is the number every guide on this site is built to grow.</p></div>
+  <div class="statgrid">
+    <div class="stat"><span class="num">142 → 2,183</span><h3>Impressions</h3><p>15 pins on 12 November 2026 grew to 36 pins by 25 November. Whole account, same period: 10,637 impressions (30 Oct–29 Nov 2026).</p></div>
+    <div class="stat"><span class="num">74</span><h3>Pin clicks</h3><p>People who opened a pin — a 3.39% engagement rate on the 25 November figures. Impressions flatter; pin clicks show real interest.</p></div>
+    <div class="stat"><span class="num">9</span><h3>Outbound clicks</h3><p>Actual visits to this website — a 0.41% outbound click rate. This is the number every guide on this site is built to grow.</p></div>
   </div>
   <p class="sub" style="margin-top:26px">These are our own Pinterest Analytics screens — one beginner account, first month. Small numbers, dated, and updated monthly on <a href="/guides/our-pinterest-results/">Our Pinterest Results</a>.</p>
   <div class="grid c2 proofgrid" style="margin-top:18px">
