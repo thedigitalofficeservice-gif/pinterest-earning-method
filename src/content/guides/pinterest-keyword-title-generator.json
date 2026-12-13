@@ -2,14 +2,14 @@
   "order": 35,
   "slug": "pinterest-keyword-title-generator",
   "category": "pinterest-seo",
-  "title": "Pinterest Keyword & Pin Title Generator (Free)",
-  "meta_title": "Free Pinterest Keyword & Pin Title Generator | Pinterest Earning Method",
-  "description": "Free Pinterest keyword and pin title generator: type your topic and get grouped keyword phrases, keyword-first pin titles within 100 characters, and a description draft. Nothing uploaded.",
-  "excerpt": "Type your topic and get keyword phrases, 8–10 keyword-first pin titles with character counts, and a ready description draft — free and private.",
+  "title": "Free Pinterest Keyword Tool & Pin Title Generator",
+  "meta_title": "Free Pinterest Keyword Tool & Pin Title Generator | Pinterest Earning Method",
+  "description": "Free Pinterest keyword tool and pin title generator: enter a seed keyword to get long-tail keyword ideas, keyword-first pin titles within 100 characters, and a description draft. No sign-up, nothing uploaded.",
+  "excerpt": "Enter a seed keyword and get long-tail keyword ideas, 8–10 keyword-first pin titles with character counts, and a ready description draft — free, no sign-up.",
   "read_mins": 5,
   "sections": [
     {
-      "heading": "Quick answer: keywords first, titles second, demand check always",
+      "heading": "Quick answer: find the keyword first, then write the pin title",
       "blocks": [
         {
           "type": "p",
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "heading": "Generate your keywords and titles",
+      "heading": "Free Pinterest keyword generator: enter your seed keyword",
       "blocks": [
         {
           "type": "html",
@@ -33,7 +33,7 @@
       ]
     },
     {
-      "heading": "How to use the results without fooling yourself",
+      "heading": "How to use these keyword ideas without fooling yourself",
       "blocks": [
         {
           "type": "ol",
@@ -52,7 +52,7 @@
       ]
     },
     {
-      "heading": "What this generator cannot do",
+      "heading": "What this keyword tool cannot do",
       "blocks": [
         {
           "type": "ul",
@@ -69,6 +69,14 @@
     {
       "question": "Is this Pinterest keyword generator really free?",
       "answer": "Yes. No account, no email, no payment and no limit. It is a small script on this page that runs in your browser; nothing you type is uploaded or saved."
+    },
+    {
+      "question": "What is a Pinterest keyword tool?",
+      "answer": "A Pinterest keyword tool helps you find the words and phrases people type into Pinterest search, so your pin titles, descriptions and board names can match those searches. This generator builds long-tail keyword ideas from your seed keyword; it does not show search volume, because Pinterest does not publish search counts — check demand in Pinterest search autocomplete and Pinterest Trends."
+    },
+    {
+      "question": "How do I find Pinterest keywords?",
+      "answer": "Start with a seed keyword — the topic in the words a searcher would type — and expand it into long-tail phrases, which this tool does for you. Then validate the phrases on Pinterest itself: type them into Pinterest search and read the autocomplete suggestions and guided-search tiles, and check seasonality in Pinterest Trends. Pinterest does not publish search volumes, so suggestions and Trends are the honest demand check."
     },
     {
       "question": "Does it show Pinterest search volume?",

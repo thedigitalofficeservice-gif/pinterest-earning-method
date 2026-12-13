@@ -401,8 +401,8 @@ p.sub{text-align:center;color:var(--ink-2);max-width:620px;margin:0 auto 38px}
 .tool-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:11px}
 .tool-chips span{background:rgba(255,255,255,.92);color:#A8001B;font-size:12.5px;font-weight:800;letter-spacing:.02em;padding:5px 12px;border-radius:999px}
 .tool-body{padding:8px 24px 24px}
-.tool-live{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;color:#065F46;margin-top:14px}
-.tool-live i{width:9px;height:9px;border-radius:50%;background:#10B981;flex:0 0 auto}
+.tool-live{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;color:var(--red-dark);margin-top:14px}
+.tool-live i{width:9px;height:9px;border-radius:50%;background:var(--red);flex:0 0 auto}
 .calc h3{margin-top:0}
 .calc .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .calc .row.one{grid-template-columns:1fr}
@@ -419,9 +419,9 @@ p.sub{text-align:center;color:var(--ink-2);max-width:620px;margin:0 auto 38px}
 .calc .res .val{font-size:34px;font-weight:800;line-height:1.15;color:var(--ink);margin:3px 0}
 .calc .res .sub{font-size:13.5px;color:var(--ink-2);line-height:1.5}
 .calc .res.t-rose{background:#FFF1F2;border-color:#FECDD3}.calc .res.t-rose .lab{color:#9F1239}
-.calc .res.t-amber{background:#FFFBEB;border-color:#FDE68A}.calc .res.t-amber .lab{color:#92400E}
-.calc .res.t-green{background:#ECFDF5;border-color:#A7F3D0}.calc .res.t-green .lab{color:#065F46}
-.calc .res.t-sky{background:#EFF6FF;border-color:#BFDBFE}.calc .res.t-sky .lab{color:#1E40AF}
+.calc .res.t-amber{background:var(--cream);border-color:#F6DCC8}.calc .res.t-amber .lab{color:#9A4A12}
+.calc .res.t-green{background:#fff;border-color:#F0A6B4}.calc .res.t-green .lab{color:var(--red-dark)}
+.calc .res.t-sky{background:var(--bg);border-color:var(--line)}.calc .res.t-sky .lab{color:var(--ink-2)}
 .calc .res.big{text-align:center;padding:22px 18px}
 .calc .res.big .val{font-size:46px}
 .tool-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:linear-gradient(120deg,#C40020,#E60023 55%,#FF5A3C);color:#fff;font-weight:800;font-size:16.5px;border:0;border-radius:999px;padding:15px 32px;min-height:54px;cursor:pointer;box-shadow:0 12px 26px rgba(230,0,35,.32);font-family:var(--font)}
@@ -434,16 +434,16 @@ p.sub{text-align:center;color:var(--ink-2);max-width:620px;margin:0 auto 38px}
 .dropzone p{font-size:16px;color:var(--ink-2)}
 .dropzone .sub{font-size:13.5px;color:var(--muted);margin-top:12px;line-height:1.5}
 .calc ul{list-style:none;margin:14px 0 0;padding:0}
-.calc ul li{background:#FFFBEB;border:1.5px solid #FDE68A;border-radius:13px;padding:12px 15px;margin:9px 0;font-size:15px;line-height:1.55;color:#713F12}
+.calc ul li{background:var(--cream);border:1.5px solid #F6DCC8;border-radius:13px;padding:12px 15px;margin:9px 0;font-size:15px;line-height:1.55;color:#5A3220}
 .calc ul:empty{margin:0}
-#bhChecklist li{background:#ECFDF5;border-color:#A7F3D0;color:#064E3B}
+#bhChecklist li{background:#FFF1F2;border-color:#FECDD3;color:#7F1D2D}
 #bhResults>p{background:#FFF9F2;border:1.5px solid var(--line);border-radius:15px;padding:13px 15px;margin:10px 0}
 #bhResults>p:first-child{background:none;border:0;padding:0;margin:18px 0 4px;font-size:16px}
 #bhResults .chipbtn{min-height:46px;font-size:15.5px;border-color:#F3B7C2;color:var(--ink)}
 #bhResults .chipbtn.on{background:linear-gradient(120deg,#C40020,#FF5A3C);border-color:transparent;color:#fff}
 #bhResults .sub{font-size:13.5px;color:var(--muted);font-weight:600}
 .calc .note{font-size:13.5px;color:var(--muted);margin-top:14px;line-height:1.6}
-.tool-privacy{display:flex;gap:10px;align-items:flex-start;background:#ECFDF5;border:1.5px solid #A7F3D0;border-radius:14px;padding:13px 16px;margin-top:18px;font-size:14px;line-height:1.55;color:#064E3B;font-weight:600}
+.tool-privacy{display:flex;gap:10px;align-items:flex-start;background:#FFF5F6;border:1.5px solid #F3B7C2;border-radius:14px;padding:13px 16px;margin-top:18px;font-size:14px;line-height:1.55;color:#7F1D2D;font-weight:600}
 .tool-privacy svg{flex:0 0 auto;margin-top:2px}
 /* tools hub cards */
 .toolgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0 8px}
@@ -459,6 +459,24 @@ p.sub{text-align:center;color:var(--ink-2);max-width:620px;margin:0 auto 38px}
 .faq summary{font-weight:700;cursor:pointer;font-size:16.5px}
 .faq details p{margin-top:10px;color:var(--ink-2)}
 .related{padding:10px 0 60px}
+/* tools hub: big heading, prominent cards */
+.tools-page .page-head{max-width:920px;margin:0 auto;text-align:center;padding:56px 0 4px}
+.tools-page .page-head h1{font-size:clamp(46px,8vw,76px);line-height:1.04;letter-spacing:-.015em;background:linear-gradient(115deg,#A8001B,#E60023 52%,#FF5A3C);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tools-page .page-head p{font-size:19px;max-width:760px;margin:16px auto 0}
+.tools-page .prose{max-width:1080px}
+.tools-page .prose>p,.tools-page .prose h2{max-width:800px}
+.tools-page .toolgrid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin:30px 0 10px}
+.tools-page .toolcard{padding:28px;border-radius:24px;position:relative}
+.tools-page .toolcard.featured{border:2.5px solid #F0A6B4;background:linear-gradient(180deg,#FFF1F2,#fff 55%)}
+.tools-page .toolcard h3{font-size:22px}
+.tools-page .toolcard p{font-size:15.5px}
+.tc-badge{display:inline-block;background:linear-gradient(120deg,#C40020,#FF5A3C);color:#fff;font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:12px}
+.tc-chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}
+.tc-chips i{font-style:normal;background:var(--cream);border:1.5px solid #F3D9C8;color:var(--red-dark);font-weight:800;font-size:12px;padding:4px 11px;border-radius:999px}
+.trust-strip{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 6px}
+.trust-strip span{flex:1 1 240px;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:15px 18px;font-size:14.5px;color:var(--ink-2);box-shadow:var(--shadow)}
+.trust-strip strong{color:var(--ink)}
+@media(max-width:680px){.tools-page .toolgrid{grid-template-columns:1fr}.tools-page .page-head{padding:38px 0 2px}.tools-page .toolcard{padding:23px}}
 /* page (static) */
 .page-head{padding:44px 0 6px;max-width:800px}
 .page-head h1{font-family:var(--serif);font-size:clamp(30px,4.6vw,42px);line-height:1.15}
@@ -817,9 +835,9 @@ def page_home():
   <div class="home-tools">
     <a class="toolcard" href="/guides/pinterest-keyword-title-generator/"><div class="tc-ic" style="background:linear-gradient(135deg,#A8001B,#E60023 55%,#FF5A3C)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><line x1="15.5" y1="15.5" x2="21" y2="21"/><path d="M8 10.5h5M10.5 8v5"/></svg></div><h3>Keyword &amp; Pin Title Generator</h3><p>Topic in — keyword phrases, pin titles and a description out.</p><span class="go">Open tool →</span></a>
     <a class="toolcard" href="/guides/pin-title-description-checker/"><div class="tc-ic" style="background:linear-gradient(135deg,#C40020,#FF5A3C)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg></div><h3>Pin Title &amp; Description Checker</h3><p>Score your pin text out of 100, one fix per point lost.</p><span class="go">Open tool →</span></a>
-    <a class="toolcard" href="/guides/pin-image-size-checker/"><div class="tc-ic" style="background:linear-gradient(135deg,#B45309,#F59E0B)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="9.5" r="1.8"/><path d="M4 18l5-5 3.5 3.5L16 13l4 4"/></svg></div><h3>Pin Image Size Checker</h3><p>Check any pin image and download it at 1000 × 1500.</p><span class="go">Open tool →</span></a>
-    <a class="toolcard" href="/guides/pinterest-board-name-generator/"><div class="tc-ic" style="background:linear-gradient(135deg,#065F46,#10B981)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="17" rx="2.5"/><line x1="9" y1="3.5" x2="9" y2="20.5"/><line x1="15" y1="3.5" x2="15" y2="20.5"/><line x1="3" y1="10" x2="9" y2="10"/><line x1="15" y1="14" x2="21" y2="14"/></svg></div><h3>Board Name Generator</h3><p>Keyword-first board names plus a description draft.</p><span class="go">Open tool →</span></a>
-    <a class="toolcard" href="/guides/pinterest-engagement-calculator/"><div class="tc-ic" style="background:linear-gradient(135deg,#1E40AF,#3B82F6)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><line x1="8.5" y1="7" x2="15.5" y2="7"/><line x1="8.5" y1="18.6" x2="15.5" y2="18.6"/></svg></div><h3>Engagement Calculator</h3><p>Your Pinterest rates, compared with our real numbers.</p><span class="go">Open tool →</span></a>
+    <a class="toolcard" href="/guides/pin-image-size-checker/"><div class="tc-ic" style="background:linear-gradient(135deg,#C40020,#FF7A45)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="9.5" r="1.8"/><path d="M4 18l5-5 3.5 3.5L16 13l4 4"/></svg></div><h3>Pin Image Size Checker</h3><p>Check any pin image and download it at 1000 × 1500.</p><span class="go">Open tool →</span></a>
+    <a class="toolcard" href="/guides/pinterest-board-name-generator/"><div class="tc-ic" style="background:linear-gradient(135deg,#A8001B,#E60023)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="17" rx="2.5"/><line x1="9" y1="3.5" x2="9" y2="20.5"/><line x1="15" y1="3.5" x2="15" y2="20.5"/><line x1="3" y1="10" x2="9" y2="10"/><line x1="15" y1="14" x2="21" y2="14"/></svg></div><h3>Board Name Generator</h3><p>Keyword-first board names plus a description draft.</p><span class="go">Open tool →</span></a>
+    <a class="toolcard" href="/guides/pinterest-engagement-calculator/"><div class="tc-ic" style="background:linear-gradient(135deg,#B8001C,#FF5A3C)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><line x1="8.5" y1="7" x2="15.5" y2="7"/><line x1="8.5" y1="18.6" x2="15.5" y2="18.6"/></svg></div><h3>Engagement Calculator</h3><p>Your Pinterest rates, compared with our real numbers.</p><span class="go">Open tool →</span></a>
   </div>
   <p style="text-align:center;margin-top:20px"><a class="btn ghost" href="/tools/">See all free tools {icon('arrow', 16)}</a></p>
 </div></section>
@@ -1006,8 +1024,9 @@ def page_static(slug):
         faq_html = f'<div class="faq" style="max-width:760px"><h2 style="font-family:var(--serif);font-size:26px;margin-bottom:14px">Frequently asked questions</h2>{items}</div>'
         faq_ld = {"@context": "https://schema.org", "@type": "FAQPage",
                   "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": faq_answer_html(a)}} for q, a in p["faqs"]]}
+    wrap_cls = "wrap tools-page" if slug == "tools" else "wrap"
     body = f"""
-<div class="wrap">
+<div class="{wrap_cls}">
   <p class="crumbs"><a href="/">Home</a> › {esc(p['title'])}</p>
   <div class="page-head"><h1>{esc(p['title'])}</h1><p>{esc(p['description'])}</p></div>
   <article class="prose" style="padding-bottom:40px">{secs}{extra}{faq_html}</article>
