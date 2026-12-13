@@ -133,9 +133,9 @@
       "blocks": [
         {
           "type": "img",
-          "src": "/assets/img/pinterest-analytics-overview.png",
-          "alt": "Pinterest Analytics overview graph showing impressions climbing from near zero in late October to daily peaks above 700 by mid-November 2026.",
-          "caption": "Our whole-account impressions graph, 30 October – 29 November 2026: near-zero at the start, daily peaks above 700 by mid-November. Early growth is spiky, not smooth."
+          "src": "/assets/img/impressions-our-graph.svg",
+          "alt": "Diagram of our impressions growth: 142 impressions from 15 pins on 12 November 2026 to 2,183 impressions from 36 pins on 25 November 2026, with 74 pin clicks, 9 outbound clicks and 0 saves.",
+          "caption": "Our real numbers, drawn as a diagram: pins to this website, last 30 days at each date (12 and 25 November 2026). Low impressions were our starting state too — fresh keyword-first pins moved them."
         },
         {
           "type": "p",

@@ -22,9 +22,9 @@
       "blocks": [
         {
           "type": "img",
-          "src": "/assets/img/funnel-our-numbers.svg",
-          "alt": "Funnel diagram of the 36 pins to this website: 2,183 impressions, 74 pin clicks, 9 outbound clicks, 0 saves (30 days to 25 November 2026).",
-          "caption": "The totals as a funnel: most impressions never became clicks, and most clicks never left Pinterest. The pin-by-pin story below explains why."
+          "src": "/assets/img/which-pins-clicks.svg",
+          "alt": "Diagram of our 36 pins to this website: the top pin had 366 impressions and zero visits, seven pins earned one visit each, 29 pins earned no outbound clicks (30 days to 25 November 2026).",
+          "caption": "The pin-by-pin story as a diagram: clicks arrived one at a time, spread across many pins — not from the most-impressed pin."
         },
         {
           "type": "table",

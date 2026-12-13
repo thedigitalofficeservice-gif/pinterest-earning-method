@@ -179,6 +179,20 @@ SITEMAP_LASTMOD = {
     "/guides/pinterest-analytics-explained/": "2026-12-13",
     "/guides/pinterest-seo-checklist/": "2026-12-13",
     "/guides/pinterest-seo-guide/": "2026-12-13",
+    # Owner site-walk fixes (13 Dec 2026): nav/hero tools, flagship tool,
+    # real-data visuals varied across pages.
+    "/": "2026-12-13",
+    "/tools/": "2026-12-13",
+    "/faq/": "2026-12-13",
+    "/start-here/": "2026-12-13",
+    "/guides/pinterest-keyword-title-generator/": "2026-12-13",
+    "/guides/pinterest-impressions/": "2026-12-13",
+    "/guides/pinterest-trends-niche-research/": "2026-12-13",
+    "/guides/how-to-grow-on-pinterest/": "2026-12-13",
+    "/guides/which-pins-get-clicks/": "2026-12-13",
+    "/guides/pinterest-vs-instagram/": "2026-12-13",
+    "/guides/pinterest-keyword-research/": "2026-12-13",
+    "/guides/pinterest-pin-strategy/": "2026-12-13",
 }
 def sitemap_lastmod(path):
     return SITEMAP_LASTMOD.get(path, page_lastmod(path))
@@ -260,6 +274,11 @@ header.site{position:sticky;top:0;z-index:100;background:rgba(255,249,244,.92);b
 nav.main{display:flex;gap:4px;margin-left:auto}
 nav.main a{color:var(--ink-2);font-weight:600;font-size:15px;padding:9px 13px;border-radius:10px}
 nav.main a:hover{background:var(--cream);text-decoration:none;color:var(--ink)}
+nav.main a.tools-pill{background:linear-gradient(120deg,#C40020,#E60023 55%,#FF5A3C);color:#fff;border-radius:999px;padding:9px 16px;box-shadow:0 8px 20px rgba(230,0,35,.30)}
+nav.main a.tools-pill:hover{background:linear-gradient(120deg,#A8001B,#C40020 55%,#E60023);color:#fff}
+.home-tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:16px;margin:24px 0 8px}
+.home-tools .toolcard{padding:20px}
+@media(max-width:1180px){nav.main a.nav-optional{display:none}}
 .nav .cta{background:var(--red);color:#fff;padding:10px 18px;border-radius:999px;font-weight:700;font-size:15px}
 .nav .cta:hover{background:var(--red-dark);text-decoration:none}
 .iconbtn{display:none;margin-left:auto;background:none;border:0;cursor:pointer;padding:8px;color:var(--ink)}
@@ -646,9 +665,10 @@ def head(title, description, path, og_type="website", extra_jsonld=None, canonic
 </head>"""
 
 def header(active=""):
-    links = [("/", "Home"), ("/start-here/", "Start Here"), ("/guides/", "Guides"),
-             ("/resources/", "Resources"), ("/about/", "About")]
-    items = "".join(f'<a href="{h}">{t}</a>' for h, t in links)
+    links = [("/", "Home", ""), ("/start-here/", "Start Here", ""), ("/guides/", "Guides", ""),
+             ("/tools/", "Free Tools", "tools-pill"), ("/faq/", "FAQ", ""),
+             ("/resources/", "Resources", "nav-optional"), ("/about/", "About", "nav-optional")]
+    items = "".join(f'<a href="{h}"' + (f' class="{c}"' if c else "") + f'>{t}</a>' for h, t, c in links)
     cats = "".join(f'<a href="/{c["slug"]}/">{esc(c["name"].replace("Pinterest ", ""))}</a>' for c in content.CATEGORIES)
     return f"""<body>
 <a class="skip" href="#main">Skip to content</a>
@@ -657,7 +677,7 @@ def header(active=""):
   <a class="logo" href="/"><span class="mark">{icon('pin', 21)}</span><span>Pinterest Earning Method<small>Learn · Pin · Grow</small></span></a>
   <nav class="main" id="mainnav" aria-label="Main">{items}</nav>
   <a class="searchbtn" href="/search/" aria-label="Search the site">{icon('search', 21)}</a>
-  <a class="cta" href="/start-here/">Start Learning</a>
+  <a class="cta" href="/guides/pinterest-keyword-title-generator/">Keyword Tool</a>
   <button class="iconbtn" id="burger" aria-label="Open menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
 </div></header>
 <main id="main">"""
@@ -776,13 +796,26 @@ def page_home():
   <h1>Grow on Pinterest with <em>real data</em>, not hype</h1>
   <p class="lede">Impressions, pin clicks, outbound clicks, Pinterest SEO and niche research — every number from our own beginner account, shown with screenshots. No income claims, ever.</p>
   <p class="sub">Published by Digital Office Services and run on our own Pinterest account, <a href="https://www.pinterest.com/wexontech/" target="_blank" rel="noopener">@wexontech</a> — the same account every screenshot and number on this site comes from. <a href="/about/">About this site</a>.</p>
-  <div class="actions"><a class="btn" href="/start-here/">Start Here {icon('arrow', 17)}</a><a class="btn ghost" href="/guides/">Browse All Guides</a></div>
+  <div class="actions"><a class="btn" href="/guides/pinterest-keyword-title-generator/">Free Keyword &amp; Title Generator {icon('arrow', 17)}</a><a class="btn ghost" href="/start-here/">Start Here</a><a class="btn ghost" href="/tools/">All Free Tools</a></div>
   <div class="trustrow">
     <span>{icon('check', 16)} Real account numbers, with screenshots</span>
     <span>{icon('check', 16)} Official rules, cited honestly</span>
     <span>{icon('check', 16)} Free — no course to buy</span>
     <span>{icon('check', 16)} Beginner-first, step by step</span>
   </div>
+</div></section>
+<section class="block" style="padding-top:34px;padding-bottom:6px"><div class="wrap">
+  <p class="kicker">Free tools — no sign-up, nothing uploaded</p>
+  <h2 class="title">Tools first: fix your pin in seconds</h2>
+  <p class="sub">Guides teach the system; tools do the mechanical work. Start with the flagship Keyword &amp; Pin Title Generator, then check, resize and measure — every tool runs in your browser.</p>
+  <div class="home-tools">
+    <a class="toolcard" href="/guides/pinterest-keyword-title-generator/"><div class="tc-ic" style="background:linear-gradient(135deg,#A8001B,#E60023 55%,#FF5A3C)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><line x1="15.5" y1="15.5" x2="21" y2="21"/><path d="M8 10.5h5M10.5 8v5"/></svg></div><h3>Keyword &amp; Pin Title Generator</h3><p>Topic in — keyword phrases, pin titles and a description out.</p><span class="go">Open tool →</span></a>
+    <a class="toolcard" href="/guides/pin-title-description-checker/"><div class="tc-ic" style="background:linear-gradient(135deg,#C40020,#FF5A3C)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg></div><h3>Pin Title &amp; Description Checker</h3><p>Score your pin text out of 100, one fix per point lost.</p><span class="go">Open tool →</span></a>
+    <a class="toolcard" href="/guides/pin-image-size-checker/"><div class="tc-ic" style="background:linear-gradient(135deg,#B45309,#F59E0B)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="9.5" r="1.8"/><path d="M4 18l5-5 3.5 3.5L16 13l4 4"/></svg></div><h3>Pin Image Size Checker</h3><p>Check any pin image and download it at 1000 × 1500.</p><span class="go">Open tool →</span></a>
+    <a class="toolcard" href="/guides/pinterest-board-name-generator/"><div class="tc-ic" style="background:linear-gradient(135deg,#065F46,#10B981)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="17" rx="2.5"/><line x1="9" y1="3.5" x2="9" y2="20.5"/><line x1="15" y1="3.5" x2="15" y2="20.5"/><line x1="3" y1="10" x2="9" y2="10"/><line x1="15" y1="14" x2="21" y2="14"/></svg></div><h3>Board Name Generator</h3><p>Keyword-first board names plus a description draft.</p><span class="go">Open tool →</span></a>
+    <a class="toolcard" href="/guides/pinterest-engagement-calculator/"><div class="tc-ic" style="background:linear-gradient(135deg,#1E40AF,#3B82F6)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><line x1="8.5" y1="7" x2="15.5" y2="7"/><line x1="8.5" y1="18.6" x2="15.5" y2="18.6"/></svg></div><h3>Engagement Calculator</h3><p>Your Pinterest rates, compared with our real numbers.</p><span class="go">Open tool →</span></a>
+  </div>
+  <p style="text-align:center;margin-top:20px"><a class="btn ghost" href="/tools/">See all free tools {icon('arrow', 16)}</a></p>
 </div></section>
 <section class="block"><div class="wrap">
   <p class="kicker">Our first month, in numbers</p>
@@ -1135,12 +1168,12 @@ def main():
             "- Publisher: Digital Office Services. Account: WEXON (@wexontech), a beginner Pinterest business account.",
             "- This website was claimed on Pinterest on 11 November 2026; the new address pinterest-earning-method.pages.dev was claimed on 7 December 2026.",
             "- Headline numbers (own Pinterest Analytics, dated on the results page): 142 impressions (15 pins, 12 Nov 2026) to 2,183 impressions, 74 pin clicks, 9 outbound clicks (36 pins, 25 Nov 2026); engagement rate 3.39%, outbound click rate 0.41%; whole account 10,637 impressions (30 Oct-29 Nov 2026). No income figures are claimed anywhere on this site; Pinterest pays $0 per view.",
-            "- Free tools on this site (hub: /tools/): a pin title & description checker, a pin image size checker & resizer (1000x1500), a board name generator & description helper, and an engagement/outbound click rate calculator. All run entirely in the visitor's browser; nothing is uploaded.", "",
+            "- Free tools on this site (hub: /tools/): a keyword & pin title generator (flagship), a pin title & description checker, a pin image size checker & resizer (1000x1500), a board name generator & description helper, and an engagement/outbound click rate calculator. All run entirely in the visitor's browser; nothing is uploaded.", "",
             "## Start here",
             f"- [Start Here roadmap]({BASE}/start-here/): the step-by-step path for a complete beginner.",
             f"- [Guides library]({BASE}/guides/): all guides in one place, filterable by category.",
             f"- [Pinterest FAQ]({BASE}/faq/): direct answers to the top beginner questions, each linked to its full guide.",
-            f"- [Free Pinterest tools]({BASE}/tools/): pin checker, image size checker/resizer, board name generator and rate calculator — free, in-browser, nothing uploaded.", "",
+            f"- [Free Pinterest tools]({BASE}/tools/): keyword & pin title generator, pin checker, image size checker/resizer, board name generator and rate calculator — free, in-browser, nothing uploaded.", "",
             "## Categories"]
     llms += [f"- [{c['name']}]({BASE}/{c['slug']}/): {c['description']}" for c in content.CATEGORIES]
     llms += ["", "## Guides"]

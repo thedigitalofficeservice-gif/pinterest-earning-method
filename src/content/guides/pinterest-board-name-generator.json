@@ -43,6 +43,12 @@
         {
           "type": "p",
           "text": "That limits note matters, so it is stated plainly: unlike pin titles (100 characters) and pin descriptions (800), which Pinterest publishes in its pin specs, board limits are not in Pinterest's official help. The counts in this tool use the commonly reported app limits — 50 for names, 500 for descriptions — and if the app stops you earlier, the app wins. Nothing you type is uploaded or saved."
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/tool-board-flow.svg",
+          "alt": "Diagram: board topic and keyword become keyword-first name options and a description draft you copy into Pinterest.",
+          "caption": "How the board generator works, from topic to ready board name."
         }
       ]
     },

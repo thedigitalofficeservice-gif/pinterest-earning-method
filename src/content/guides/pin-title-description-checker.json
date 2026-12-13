@@ -53,6 +53,12 @@
         {
           "type": "p",
           "text": "No part of this page asks for your account, your email, or your pins. The checker is a small script that runs in your browser; close the page and your text is gone. There is no score for the image itself — that is a design judgement, not a character count — and no score can predict how Pinterest will distribute a pin."
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/tool-checker-flow.svg",
+          "alt": "Diagram: paste a pin title and description, get a score out of 100 against Pinterest published limits, fix one point at a time, then publish.",
+          "caption": "How the checker works: score first, then one fix per point lost."
         }
       ]
     },

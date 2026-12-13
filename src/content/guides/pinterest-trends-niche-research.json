@@ -360,6 +360,25 @@
       ]
     },
     {
+      "heading": "Our dated worked example: trend checked, pins made, impressions followed",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Here is the whole method on our own account, with dates. We started with gym products; Pinterest Trends showed almost no search demand there, and clear demand for gadgets, so we changed niche before building anything serious. Then we published fresh, keyword-first pins to this website and judged monthly, not daily: by 12 November 2026, 15 pins had earned 142 impressions (last 30 days); by 25 November 2026, 36 pins had earned 2,183 impressions, 74 pin clicks, 9 outbound clicks and 0 saves (last 30 days). Whole account, 30 October to 29 November 2026: 10,637 impressions."
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/trends-worked-example.svg",
+          "alt": "Diagram of our dated Trends example: gym products showed almost no demand, gadgets showed clear demand, then pins to this website grew from 15 pins and 142 impressions on 12 November 2026 to 36 pins and 2,183 impressions on 25 November 2026.",
+          "caption": "Our Trends decision with real dated numbers. Diagram drawn from our Pinterest Analytics totals — pins to this website, last 30 days at each date."
+        },
+        {
+          "type": "p",
+          "text": "Read it honestly: Trends did not create the impressions by itself. It told us where demand existed; fresh pins with searchable titles did the rest, slowly. That is exactly how to use the tool — pick a topic people already search for, publish consistently, and let Analytics, not hope, tell you if it worked."
+        }
+      ]
+    },
+    {
       "heading": "Limits of the tool — honestly",
       "blocks": [
         {

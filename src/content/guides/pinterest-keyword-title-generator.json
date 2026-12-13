@@ -1,0 +1,115 @@
+{
+  "order": 35,
+  "slug": "pinterest-keyword-title-generator",
+  "category": "pinterest-seo",
+  "title": "Pinterest Keyword & Pin Title Generator (Free)",
+  "meta_title": "Free Pinterest Keyword & Pin Title Generator | Pinterest Earning Method",
+  "description": "Free Pinterest keyword and pin title generator: type your topic and get grouped keyword phrases, keyword-first pin titles within 100 characters, and a description draft. Nothing uploaded.",
+  "excerpt": "Type your topic and get keyword phrases, 8–10 keyword-first pin titles with character counts, and a ready description draft — free and private.",
+  "read_mins": 5,
+  "sections": [
+    {
+      "heading": "Quick answer: keywords first, titles second, demand check always",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A pin gets found when its title starts with the words people actually search for. This free generator turns your topic into grouped keyword phrases (core, how-to, ideas, and for-your-audience), 8–10 keyword-first pin title options that each fit Pinterest's 100-character title limit, and a description draft within the 800-character limit. One honest limit: it builds phrases from your words — it cannot measure search volume, because Pinterest does not publish it. Check every phrase in Pinterest search and Trends before you commit, exactly as our [keyword research guide](/guides/pinterest-keyword-research/) shows."
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/tool-keyword-flow.svg",
+          "alt": "Diagram: your topic becomes grouped keyword phrases, then keyword-first pin titles, then a demand check in Pinterest search and Trends.",
+          "caption": "How the generator works — and where your own demand check still matters."
+        }
+      ]
+    },
+    {
+      "heading": "Generate your keywords and titles",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<div class=\"calc tool\" id=\"kwTool\">\n<div class=\"tool-head\"><div class=\"tool-ic\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><line x1=\"15.5\" y1=\"15.5\" x2=\"21\" y2=\"21\"/><path d=\"M8 10.5h5M10.5 8v5\"/></svg></div><div><div class=\"tool-name\">Keyword &amp; Pin Title Generator</div><p class=\"tool-what\">Type your topic — get keyword phrases, pin titles and a description, ready to copy.</p><div class=\"tool-chips\"><span>FREE</span><span>Nothing uploaded</span><span>No sign-up</span></div></div></div><div class=\"tool-body\">\n<div class=\"row\">\n<div><label for=\"kwTopic\">Your topic / niche</label><input id=\"kwTopic\" type=\"text\" placeholder=\"e.g. small kitchen storage\" autocomplete=\"off\"></div>\n<div><label for=\"kwAudience\">Who is it for? (optional)</label><input id=\"kwAudience\" type=\"text\" placeholder=\"e.g. renters in tiny apartments\" autocomplete=\"off\"></div>\n</div>\n<div class=\"row one\">\n<div><label for=\"kwGoal\">Your goal</label><select id=\"kwGoal\"><option value=\"traffic\" selected>Traffic — clicks to my website</option><option value=\"saves\">Saves — people keep the pin for later</option><option value=\"sales\">Sales — product or affiliate clicks</option></select></div>\n</div>\n<p style=\"margin-top:18px\"><button type=\"button\" id=\"kwGenerate\" class=\"tool-btn\">Generate keywords &amp; titles</button> <span class=\"sub\" id=\"kwMsg\" aria-live=\"polite\"></span></p>\n<div id=\"kwResults\" style=\"display:none\">\n<div id=\"kwKeywords\" aria-live=\"polite\"></div>\n<div id=\"kwTitles\" aria-live=\"polite\"></div>\n<div class=\"row one\">\n<div><label for=\"kwDesc\">Pin description draft (edit it freely)</label>\n<textarea id=\"kwDesc\" rows=\"5\"></textarea>\n<div class=\"count\" id=\"kwDescCount\">0 / 800 characters</div></div>\n</div>\n<p><button type=\"button\" id=\"kwCopyDesc\" class=\"tool-btn-ghost\">Copy description</button> <span class=\"sub\" id=\"kwCopyDescMsg\" aria-live=\"polite\"></span></p>\n</div>\n<ul>\n<li><strong>Before you publish:</strong> check each phrase in Pinterest search and Trends — this tool builds phrases from your words, it cannot measure search volume, and no honest free tool can.</li>\n<li>Keyword first in the title, one clear promise, then score it with our <a href=\"/guides/pin-title-description-checker/\">Pin Title &amp; Description Checker</a>.</li>\n<li>Use a 1000 × 1500 image — check and resize it free with the <a href=\"/guides/pin-image-size-checker/\">Pin Image Size Checker</a>.</li>\n</ul>\n<p class=\"note\">Everything runs in your browser; nothing you type is sent or saved. Title limit 100 characters and description limit 800 characters are Pinterest's published pin specs. Keyword demand is not published anywhere free — validate it in Pinterest search and Trends, as our <a href=\"/guides/pinterest-keyword-research/\">keyword research guide</a> shows.</p>\n<div class=\"tool-privacy\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" aria-hidden=\"true\"><rect x=\"4\" y=\"10\" width=\"16\" height=\"10\" rx=\"2\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/></svg><span>Private by design: your topic and titles never leave this device.</span></div>\n</div></div>\n<script>\nvar KWGEN=(function(){\nfunction clean(s){return (s||\"\").toLowerCase().replace(/\\s+/g,\" \").trim();}\nfunction cap(s){return s.replace(/\\b[a-z]/g,function(c){return c.toUpperCase();});}\nfunction uniq(a){var seen={},out=[];a.forEach(function(x){var k=x.toLowerCase();if(x&&!seen[k]){seen[k]=1;out.push(x);}});return out;}\nfunction fitTitle(t){t=t.replace(/\\s+/g,\" \").trim();if(t.length<=100)return t;var cut=t.slice(0,100);var sp=cut.lastIndexOf(\" \");if(sp>60)cut=cut.slice(0,sp);return cut.replace(/[\\s|:\\-]+$/,\"\");}\nfunction keywords(topic,audience){\n  var t=clean(topic),a=clean(audience);\n  var core=uniq([t,t+\" ideas\",t+\" tips\",t+\" for beginners\",\"best \"+t,t+\" inspiration\"]);\n  var howto=uniq([\"how to \"+t,\"how to start \"+t,t+\" step by step\",t+\" guide\",t+\" tutorial\"]);\n  var ideas=uniq([t+\" ideas for small spaces\",t+\" on a budget\",\"easy \"+t+\" ideas\",\"simple \"+t+\" ideas\",t+\" hacks\"]);\n  var aud=a?uniq([t+\" for \"+a,t+\" ideas for \"+a,\"best \"+t+\" for \"+a]):[];\n  return {core:core,howto:howto,ideas:ideas,audience:aud};\n}\nfunction titles(topic,audience,goal){\n  var t=cap(clean(topic).split(\" \").slice(0,6).join(\" \")),a=clean(audience).split(\" \").slice(0,5).join(\" \");\n  var cta={traffic:\"Read the Full Guide\",saves:\"Save This for Later\",sales:\"See the Full List\"}[goal]||\"Read the Full Guide\";\n  var list=[\n    t+\" Ideas: Simple Tips That Actually Work\",\n    \"How to Start \"+t+\" (Beginner Guide)\",\n    t+\" for Beginners: \"+cta,\n    \"Best \"+t+\" Ideas on a Budget\",\n    t+\": Easy Ideas You Can Try Today\",\n    t+\" Tips Nobody Tells Beginners\",\n    \"Simple \"+t+\" Ideas for Small Spaces\",\n    t+\" Step by Step: \"+cta,\n    t+\" Hacks That Save Time and Money\",\n    t+\" Inspiration: \"+cta\n  ];\n  if(a){list.splice(2,0,t+\" for \"+cap(a)+\": Ideas That Work\");\n         list.splice(6,0,\"Best \"+t+\" for \"+cap(a));}\n  return uniq(list.map(fitTitle)).slice(0,10);\n}\nfunction description(topic,audience,goal){\n  var t=clean(topic),a=clean(audience);\n  var who=a?\" Made for \"+a+\".\":\"\";\n  var act={traffic:\"Tap through for the full step-by-step guide.\",saves:\"Save this pin so you can find it when you need it.\",sales:\"Tap through to see the full list and prices.\"}[goal]||\"Tap through for the full guide.\";\n  var d=\"Looking for \"+t+\" ideas that actually work? This pin collects simple, beginner-friendly \"+t+\" tips you can use today — no expensive tools and no guesswork.\"+who+\" Inside: the best \"+t+\" ideas, common mistakes to avoid, and a simple order to follow. \"+act+\" Follow for more \"+t+\" ideas, tips and inspiration every week.\";\n  if(d.length>800)d=d.slice(0,797).replace(/\\s+\\S*$/,\"\")+\"...\";\n  return d;\n}\nreturn {keywords:keywords,titles:titles,description:description,fitTitle:fitTitle};\n})();\nif(typeof module!==\"undefined\"&&module.exports){module.exports=KWGEN;}\nif(typeof document!==\"undefined\"){\n(function(){\nvar $=function(id){return document.getElementById(id);};\nfunction esc(s){return s.replace(/&/g,\"&amp;\").replace(/</g,\"&lt;\");}\nfunction copyText(txt,msgEl){\n  function done(){if(msgEl)msgEl.textContent=\"Copied.\";}\n  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){fallback();});}\n  else fallback();\n  function fallback(){var ta=document.createElement(\"textarea\");ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand(\"copy\");done();}catch(e){if(msgEl)msgEl.textContent=\"Copy failed — select and copy manually.\";}document.body.removeChild(ta);}\n}\n$(\"kwGenerate\").addEventListener(\"click\",function(){\n  var topic=$(\"kwTopic\").value.trim(),aud=$(\"kwAudience\").value.trim(),goal=$(\"kwGoal\").value;\n  var msg=$(\"kwMsg\");\n  if(!topic){msg.textContent=\"Type your topic first — for example: small kitchen storage.\";$(\"kwTopic\").focus();return;}\n  msg.textContent=\"\";\n  var kw=KWGEN.keywords(topic,aud),tt=KWGEN.titles(topic,aud,goal),desc=KWGEN.description(topic,aud,goal);\n  var groups=[[\"Core keywords\",kw.core],[\"How-to keywords\",kw.howto],[\"Ideas keywords\",kw.ideas]];\n  if(kw.audience.length)groups.push([\"For your audience\",kw.audience]);\n  var allKw=[];\n  var kh=\"<p><strong>Keyword phrases</strong> — built from your words. Check real demand in Pinterest search and Trends before you commit.</p>\";\n  groups.forEach(function(g){\n    kh+=\"<p style=\\\"margin:14px 0 6px\\\"><strong>\"+g[0]+\"</strong></p><p style=\\\"margin:0\\\">\";\n    g[1].forEach(function(k){allKw.push(k);kh+=\"<span style=\\\"display:inline-block;background:#FFF1F2;border:1.5px solid #FECDD3;color:#881337;font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px;margin:0 6px 8px 0\\\">\"+esc(k)+\"</span>\";});\n    kh+=\"</p>\";\n  });\n  kh+=\"<p><button type=\\\"button\\\" class=\\\"tool-btn-ghost\\\" id=\\\"kwCopyKw\\\">Copy all keywords</button> <span class=\\\"sub\\\" id=\\\"kwCopyKwMsg\\\" aria-live=\\\"polite\\\"></span></p>\";\n  $(\"kwKeywords\").innerHTML=kh;\n  var th=\"<p><strong>Pin title options</strong> — keyword first, each within Pinterest's 100-character title limit.</p>\";\n  tt.forEach(function(t,i){\n    th+=\"<p style=\\\"display:flex;gap:10px;align-items:center;flex-wrap:wrap\\\"><span style=\\\"flex:1;min-width:220px\\\"><strong>\"+esc(t)+\"</strong> <span class=\\\"sub\\\">(\"+t.length+\"/100)</span></span><button type=\\\"button\\\" class=\\\"tool-btn-ghost kw-copy-title\\\" data-i=\\\"\"+i+\"\\\">Copy</button></p>\";\n  });\n  $(\"kwTitles\").innerHTML=th;\n  $(\"kwDesc\").value=desc;\n  $(\"kwDescCount\").textContent=desc.length+\" / 800 characters\";\n  $(\"kwResults\").style.display=\"block\";\n  $(\"kwCopyKw\").addEventListener(\"click\",function(){copyText(allKw.join(\", \"),$(\"kwCopyKwMsg\"));});\n  Array.prototype.forEach.call(document.querySelectorAll(\".kw-copy-title\"),function(btn){\n    btn.addEventListener(\"click\",function(){copyText(tt[+btn.getAttribute(\"data-i\")],$(\"kwMsg\"));});\n  });\n});\n$(\"kwCopyDesc\").addEventListener(\"click\",function(){copyText($(\"kwDesc\").value,$(\"kwCopyDescMsg\"));});\n$(\"kwDesc\").addEventListener(\"input\",function(){$(\"kwDescCount\").textContent=$(\"kwDesc\").value.length+\" / 800 characters\";});\n})();\n}\n</script>\n"
+        }
+      ]
+    },
+    {
+      "heading": "How to use the results without fooling yourself",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Pick 3–5 phrases and type each into Pinterest search. If Pinterest suggests it back and shows relevant pins, real people search it. If nothing relevant appears, drop the phrase.",
+            "Open Pinterest Trends for your strongest phrase. Rising or steady demand beats a phrase nobody is looking for this season.",
+            "Choose one title per pin. Keyword first, one clear promise — never stack three keywords into one title.",
+            "Edit the description draft so it sounds like you, keep the main phrase in the first sentence, then score the pair in our [Pin Title & Description Checker](/guides/pin-title-description-checker/).",
+            "Publish fresh pins consistently and judge monthly in Analytics — our own pins to this website went from 142 impressions (15 pins, 12 November 2026) to 2,183 impressions and 9 outbound clicks (36 pins, 25 November 2026) on keyword-first titles and fresh pins."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "That last point is the whole system: phrases tell Pinterest what your pin is about, fresh pins give it new chances to match searches, and Analytics tells you which phrases earned clicks. A generator speeds up the first step; it cannot replace the other two."
+        }
+      ]
+    },
+    {
+      "heading": "What this generator cannot do",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "It cannot tell you search volume, ranking difficulty, or whether a phrase will bring traffic — Pinterest publishes none of that for free.",
+            "It cannot judge your image. Use a clear 1000 × 1500 design and check it with our [Pin Image Size Checker](/guides/pin-image-size-checker/).",
+            "It cannot write your page. A keyword-first title earns the click only if the page delivers the promise."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is this Pinterest keyword generator really free?",
+      "answer": "Yes. No account, no email, no payment and no limit. It is a small script on this page that runs in your browser; nothing you type is uploaded or saved."
+    },
+    {
+      "question": "Does it show Pinterest search volume?",
+      "answer": "No, and be careful with any free tool that claims to. Pinterest does not publish keyword search volume. This generator builds long-tail phrases from your topic; you validate demand yourself in Pinterest search suggestions and Pinterest Trends, which takes two minutes and uses Pinterest's own data."
+    },
+    {
+      "question": "How long should a Pinterest pin title be?",
+      "answer": "Pinterest's published pin specs allow up to 100 characters for a title. Every title this generator produces fits that limit and shows its character count. Put the main search phrase first, because the opening words carry the clearest topic signal."
+    },
+    {
+      "question": "How many keywords should one pin target?",
+      "answer": "One main phrase per pin. The grouped list is for choosing and for planning several fresh pins, not for stuffing every phrase into one title or description. Related phrases can appear naturally in the description, which allows up to 800 characters."
+    },
+    {
+      "question": "What is the difference between core, how-to and ideas keywords?",
+      "answer": "Core phrases name the topic itself, how-to phrases match people looking for instructions, and ideas phrases match people browsing for inspiration. Pinterest searchers use all three; a healthy pin plan mixes them across different fresh pins."
+    },
+    {
+      "question": "Can generated titles guarantee impressions or clicks?",
+      "answer": "No. Titles help Pinterest match your pin to searches, but distribution also depends on real demand for the topic, your image, and whether the page delivers the promise. Our own account earned 2,183 impressions and 9 outbound clicks from 36 pins in the 30 days to 25 November 2026 — steady, honest growth, not a guarantee."
+    }
+  ],
+  "key_takeaways": [
+    "Keyword first in every pin title; one main phrase per pin, never stuffed.",
+    "Titles must fit 100 characters and descriptions 800 — Pinterest's published limits, counted for you here.",
+    "No free tool can measure Pinterest search volume; validate phrases in Pinterest search and Trends.",
+    "Mix core, how-to and ideas phrases across fresh pins, then judge monthly in Analytics.",
+    "The generator runs entirely in your browser; nothing you type is uploaded."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Help Center — Review Pin specs",
+      "url": "https://help.pinterest.com/en/article/review-pin-specs"
+    },
+    {
+      "label": "Pinterest Trends",
+      "url": "https://trends.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Business — Pinterest SEO basics",
+      "url": "https://business.pinterest.com/en-gb/creative-best-practices/"
+    }
+  ]
+}

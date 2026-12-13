@@ -48,6 +48,12 @@
         {
           "type": "p",
           "text": "One honest note on sources: Pinterest publishes the 2:3 recommendation and the file limits, but its specs page does not print \"1000 × 1500\" as an exact required size. 1000 × 1500 is the standard size that matches the recommended ratio, and it is what this tool checks against and produces. Nothing here asks for your account or email, and your image is never uploaded — the checker reads it on your device."
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/tool-image-flow.svg",
+          "alt": "Diagram: drop an image, check its size and ratio against 2:3, choose a crop position, download a 1000 by 1500 copy.",
+          "caption": "How the image checker works — the image never leaves your browser."
         }
       ]
     },

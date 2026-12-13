@@ -44,6 +44,12 @@
               "Promise match: the page delivering what the pin promised"
             ]
           ]
+        },
+        {
+          "type": "img",
+          "src": "/assets/img/tool-calculator-flow.svg",
+          "alt": "Diagram: impressions, pin clicks, saves and outbound clicks become four rates, compared with our dated benchmark of 3.39 percent engagement and 0.41 percent outbound, 25 November 2026.",
+          "caption": "How the calculator works — compared only with our own dated numbers."
         }
       ]
     },
