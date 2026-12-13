@@ -243,6 +243,10 @@
         {
           "type": "p",
           "text": "Boards are ranking assets, not folders. Name each board for a search people actually make, keep the count focused (a handful of sharp boards beats thirty vague ones), and save each new pin to its single most relevant board first. Board names carry keywords just like titles do — 'Gadget' worked for our product board because it matches searches; a cute name would not have. Review boards quarterly: merge near-duplicates, rename anything that doesn't read like a search. The full board setup — how many boards, naming, sections, covers and the quarterly tidy — is in the [board strategy guide](/guides/pinterest-board-strategy/); this page covers the pin rhythm that fills them."
+        },
+        {
+          "type": "p",
+          "text": "Before a batch of fresh pins goes out, run the mechanical checks: image shape with the [Pin Image Size Checker & Resizer](/guides/pin-image-size-checker/) (2:3, 1000 × 1500), title and description with the [Pin Title & Description Checker](/guides/pin-title-description-checker/). Both are free, run in your browser, and are listed with our other tools on the [free tools page](/tools/)."
         }
       ]
     },

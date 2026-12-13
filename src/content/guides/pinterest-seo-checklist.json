@@ -184,6 +184,10 @@
               "[Which pins get clicks](/guides/which-pins-get-clicks/)"
             ]
           ]
+        },
+        {
+          "type": "p",
+          "text": "Two of these pre-publish checks are automated on this site: the [Pin Image Size Checker & Resizer](/guides/pin-image-size-checker/) verifies the 2:3 shape and produces a 1000 × 1500 copy, and the [Pin Title & Description Checker](/guides/pin-title-description-checker/) scores title and description against Pinterest's published limits. Both are free and private; see the [free tools page](/tools/) for the full set."
         }
       ]
     },

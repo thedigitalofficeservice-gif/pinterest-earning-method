@@ -1,0 +1,85 @@
+{
+  "order": 8,
+  "slug": "tools",
+  "title": "Free Pinterest Tools: Checkers and Calculators, No Sign-Up",
+  "meta_title": "Free Pinterest Tools — Pin Checker, Image Resizer, Board Helper, Rate Calculator",
+  "description": "Four free Pinterest tools that run entirely in your browser: pin title & description checker, pin image size checker and resizer, board name generator, and engagement/outbound click rate calculator. No account, nothing uploaded.",
+  "sections": [
+    {
+      "heading": "Four tools, one rule: nothing leaves your browser",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Every tool on this page is free, needs no account or email, and runs entirely on your device — text you paste and images you open are never uploaded or saved. They exist because the beginner questions we get are mechanical ones (is this title too long, is this image the right shape, what does this rate mean) and a tool answers them faster and more honestly than a paragraph. Where a tool uses a limit or a benchmark, the page states where it came from: Pinterest's published specs where they exist, clearly labelled reported figures where they do not, and our own dated account numbers — never an invented average."
+        },
+        {
+          "type": "html",
+          "html": "<div class=\"toolgrid\"><a class=\"toolcard\" href=\"/guides/pin-title-description-checker/\"><div class=\"tc-ic\" style=\"background:linear-gradient(135deg,#C40020,#FF5A3C)\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M8 12.5l2.7 2.7L16.5 9\"/></svg></div><h3>Pin Title &amp; Description Checker</h3><p>Score your pin text out of 100 against Pinterest's published limits, with one fix per point lost.</p><span class=\"go\">Open tool →</span></a><a class=\"toolcard\" href=\"/guides/pin-image-size-checker/\"><div class=\"tc-ic\" style=\"background:linear-gradient(135deg,#B45309,#F59E0B)\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2.5\"/><circle cx=\"9\" cy=\"9.5\" r=\"1.8\"/><path d=\"M4 18l5-5 3.5 3.5L16 13l4 4\"/></svg></div><h3>Pin Image Size Checker &amp; Resizer</h3><p>Check any pin image and download it at the perfect 1000 × 1500 size.</p><span class=\"go\">Open tool →</span></a><a class=\"toolcard\" href=\"/guides/pinterest-board-name-generator/\"><div class=\"tc-ic\" style=\"background:linear-gradient(135deg,#065F46,#10B981)\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"3.5\" width=\"18\" height=\"17\" rx=\"2.5\"/><line x1=\"9\" y1=\"3.5\" x2=\"9\" y2=\"20.5\"/><line x1=\"15\" y1=\"3.5\" x2=\"15\" y2=\"20.5\"/><line x1=\"3\" y1=\"10\" x2=\"9\" y2=\"10\"/><line x1=\"15\" y1=\"14\" x2=\"21\" y2=\"14\"/></svg></div><h3>Board Name Generator</h3><p>Keyword-first board names plus a ready-to-edit board description draft.</p><span class=\"go\">Open tool →</span></a><a class=\"toolcard\" href=\"/guides/pinterest-engagement-calculator/\"><div class=\"tc-ic\" style=\"background:linear-gradient(135deg,#1E40AF,#3B82F6)\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"2.5\" width=\"14\" height=\"19\" rx=\"2.5\"/><line x1=\"8.5\" y1=\"7\" x2=\"15.5\" y2=\"7\"/><circle cx=\"8.7\" cy=\"11.5\" r=\".6\" fill=\"#fff\"/><circle cx=\"12\" cy=\"11.5\" r=\".6\" fill=\"#fff\"/><circle cx=\"15.3\" cy=\"11.5\" r=\".6\" fill=\"#fff\"/><circle cx=\"8.7\" cy=\"15\" r=\".6\" fill=\"#fff\"/><circle cx=\"12\" cy=\"15\" r=\".6\" fill=\"#fff\"/><circle cx=\"15.3\" cy=\"15\" r=\".6\" fill=\"#fff\"/><line x1=\"8.5\" y1=\"18.6\" x2=\"15.5\" y2=\"18.6\"/></svg></div><h3>Engagement &amp; Outbound Click Calculator</h3><p>Your Pinterest rates in seconds, compared with our real dated numbers.</p><span class=\"go\">Open tool →</span></a></div>"
+        }
+      ]
+    },
+    {
+      "heading": "Pin Title & Description Checker",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Paste a pin title and description and get a score out of 100 against Pinterest's published limits — title 100 characters, description 800 — with one concrete fix for every point lost: keyword placement, hashtags, missing call to action. Our own most-viewed pin title scores 85, not 100, and the page shows its working. [Open the Pin Title & Description Checker](/guides/pin-title-description-checker/)."
+        }
+      ]
+    },
+    {
+      "heading": "Pin Image Size Checker & Resizer",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Drop in a pin image to see its pixel dimensions, aspect ratio and file size, checked against the recommended 2:3 pin shape (1000 × 1500), then download a resized 1000 × 1500 copy with a top/center/bottom crop choice. It warns honestly when your original is smaller than the target, because upscaling cannot invent detail. [Open the Pin Image Size Checker & Resizer](/guides/pin-image-size-checker/)."
+        }
+      ]
+    },
+    {
+      "heading": "Pinterest Board Name Generator & Description Helper",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Turn a board topic and keyword into keyword-first board name options with character counts, plus an editable board description draft, copy buttons and a no-stuffing checklist. Board character limits are not published in Pinterest's help, so the tool labels the commonly reported app limits (50 and 500) as exactly that. [Open the Board Name Generator](/guides/pinterest-board-name-generator/)."
+        }
+      ]
+    },
+    {
+      "heading": "Pinterest Engagement & Outbound Click Rate Calculator",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Enter impressions, pin clicks, saves and outbound clicks to get your engagement rate, save rate, outbound click rate and pin-click-to-visit rate — compared only against our own dated beginner figures (engagement 3.39%, saves 0%, outbound 0.41%, 25 November 2026), because Pinterest publishes no industry average and we will not invent one. [Open the Rate Calculator](/guides/pinterest-engagement-calculator/)."
+        }
+      ]
+    },
+    {
+      "heading": "Tools first, then the guides behind them",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A tool fixes the mechanical problem; the guides explain the system around it. Start with the [Start Here roadmap](/start-here/) if you are new, the [Pinterest SEO guide](/guides/pinterest-seo-guide/) for how pins get found, [board strategy](/guides/pinterest-board-strategy/) for naming boards, and [Pinterest Analytics explained](/guides/pinterest-analytics-explained/) for reading your numbers. Quick answers to the most common beginner questions live on the [FAQ page](/faq/)."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Are these Pinterest tools really free?",
+      "answer": "Yes — no account, no email, no payment and no limit on use. Each tool is a small script on its page that runs in your browser."
+    },
+    {
+      "question": "Is anything I type or open uploaded?",
+      "answer": "No. Text and images are processed on your device only. Nothing is sent to this website or anywhere else, and closing the page clears everything."
+    },
+    {
+      "question": "Where do the limits and benchmarks in these tools come from?",
+      "answer": "Pin title (100 characters), pin description (800) and image file limits come from Pinterest's published pin specs. Board name and description limits are not published in Pinterest's help, so the board tool labels the commonly reported app limits (50 and 500) as reported, not official. Rate benchmarks are our own dated account numbers, labelled with their scope — never an invented industry average."
+    },
+    {
+      "question": "Can a tool guarantee my pins will perform?",
+      "answer": "No. Tools fix mechanical problems — length, shape, naming, arithmetic. Distribution still depends on demand for your topic, keyword match, and whether your page delivers what the pin promises. Any tool promising guaranteed impressions is selling something."
+    }
+  ]
+}

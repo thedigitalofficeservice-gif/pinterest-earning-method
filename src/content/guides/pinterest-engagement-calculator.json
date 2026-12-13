@@ -1,0 +1,143 @@
+{
+  "order": 34,
+  "slug": "pinterest-engagement-calculator",
+  "category": "pinterest-analytics",
+  "title": "Pinterest Engagement & Outbound Click Rate Calculator (Free)",
+  "meta_title": "Free Pinterest Engagement & Outbound Click Rate Calculator | Pinterest Earning Method",
+  "description": "Enter impressions, pin clicks, saves and outbound clicks to get your engagement rate, save rate and outbound click rate — compared only against our own dated beginner numbers, no invented averages.",
+  "excerpt": "Turn four Pinterest Analytics numbers into engagement, save and outbound click rates, benchmarked honestly against our real 25 Nov 2026 figures.",
+  "read_mins": 4,
+  "sections": [
+    {
+      "heading": "Quick answer: the three rates that describe your funnel",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest Analytics gives you counts; rates tell you what the counts mean. Engagement rate is (pin clicks + saves) ÷ impressions — how often a shown pin made someone act. Save rate is saves ÷ impressions — how often the pin was worth keeping. Outbound click rate is outbound clicks ÷ impressions — how often a shown pin became a website visit, which is the traffic number every earning route depends on. Enter your four numbers below and the calculator does the rest, including how your rates compare with our own beginner account's dated figures."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Rate",
+            "Formula",
+            "What it diagnoses"
+          ],
+          "rows": [
+            [
+              "Engagement rate",
+              "(pin clicks + saves) ÷ impressions",
+              "Packaging: image, text and title earning an action"
+            ],
+            [
+              "Save rate",
+              "saves ÷ impressions",
+              "Keep-worthiness: reference value people return to"
+            ],
+            [
+              "Outbound click rate",
+              "outbound clicks ÷ impressions",
+              "Traffic: shown pins becoming website visits"
+            ],
+            [
+              "Pin click → visit",
+              "outbound clicks ÷ pin clicks",
+              "Promise match: the page delivering what the pin promised"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Calculate your rates",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<div class=\"calc tool\" id=\"rateCalc\">\n<div class=\"tool-head\"><div class=\"tool-ic\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"2.5\" width=\"14\" height=\"19\" rx=\"2.5\"/><line x1=\"8.5\" y1=\"7\" x2=\"15.5\" y2=\"7\"/><circle cx=\"8.7\" cy=\"11.5\" r=\".6\" fill=\"#fff\"/><circle cx=\"12\" cy=\"11.5\" r=\".6\" fill=\"#fff\"/><circle cx=\"15.3\" cy=\"11.5\" r=\".6\" fill=\"#fff\"/><circle cx=\"8.7\" cy=\"15\" r=\".6\" fill=\"#fff\"/><circle cx=\"12\" cy=\"15\" r=\".6\" fill=\"#fff\"/><circle cx=\"15.3\" cy=\"15\" r=\".6\" fill=\"#fff\"/><line x1=\"8.5\" y1=\"18.6\" x2=\"15.5\" y2=\"18.6\"/></svg></div><div><div class=\"tool-name\">Engagement &amp; Outbound Click Calculator</div><p class=\"tool-what\">Type your Pinterest numbers — your rates appear instantly, compared with our real account.</p><div class=\"tool-chips\"><span>FREE</span><span>Nothing uploaded</span><span>No sign-up</span></div></div></div><div class=\"tool-body\">\n<p class=\"tool-live\"><i></i>Results update as you type — no button to press.</p>\n<div class=\"row\">\n<div><label for=\"rcImp\">Impressions</label><input id=\"rcImp\" type=\"number\" min=\"0\" inputmode=\"numeric\" value=\"2183\"></div>\n<div><label for=\"rcPinClicks\">Pin clicks</label><input id=\"rcPinClicks\" type=\"number\" min=\"0\" inputmode=\"numeric\" value=\"74\"></div>\n</div>\n<div class=\"row\">\n<div><label for=\"rcSaves\">Saves</label><input id=\"rcSaves\" type=\"number\" min=\"0\" inputmode=\"numeric\" value=\"0\"></div>\n<div><label for=\"rcOut\">Outbound clicks</label><input id=\"rcOut\" type=\"number\" min=\"0\" inputmode=\"numeric\" value=\"9\"></div>\n</div>\n<div class=\"out\">\n<div class=\"res t-rose\"><div class=\"lab\">Engagement rate</div><div class=\"val\" id=\"rcEngRate\">—</div><div class=\"sub\" id=\"rcEngSub\"></div></div>\n<div class=\"res t-amber\"><div class=\"lab\">Save rate</div><div class=\"val\" id=\"rcSaveRate\">—</div><div class=\"sub\" id=\"rcSaveSub\"></div></div>\n<div class=\"res t-green\"><div class=\"lab\">Outbound click rate</div><div class=\"val\" id=\"rcOutRate\">—</div><div class=\"sub\" id=\"rcOutSub\"></div></div>\n<div class=\"res t-sky\"><div class=\"lab\">Pin click → visit</div><div class=\"val\" id=\"rcConvRate\">—</div><div class=\"sub\" id=\"rcConvSub\"></div></div>\n</div>\n<ul id=\"rcNotes\" aria-live=\"polite\"></ul>\n<p class=\"note\"><strong>Pre-filled with our real numbers:</strong> pins to this website, 30 days to 25 November 2026 — 2,183 impressions, 74 pin clicks, 0 saves, 9 outbound clicks (engagement 3.39%, outbound 0.41%). Replace them with your own 30-day totals from Pinterest Analytics. Everything runs in your browser; nothing is sent or saved.</p>\n<div class=\"tool-privacy\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#065F46\" stroke-width=\"2.4\" stroke-linecap=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"10.5\" width=\"14\" height=\"9.5\" rx=\"2\"/><path d=\"M8 10.5V8a4 4 0 0 1 8 0v2.5\"/></svg><span>Private by design: your numbers never leave this device — nothing is sent, saved or uploaded.</span></div></div>\n</div>\n<script>\n(function(){\n\"use strict\";\nvar BENCH={imp:2183,pinClicks:74,saves:0,out:9,engRate:74/2183,saveRate:0,outRate:9/2183};\nfunction pct(x){return (x*100).toFixed(2)+\"%\";}\nfunction rates(imp,pinClicks,saves,out){\n  var warnings=[];\n  [imp,pinClicks,saves,out].forEach(function(v){\n    if(v<0&&warnings.indexOf(\"neg\")<0)warnings.push(\"neg\");\n  });\n  if(imp<=0)return {ok:false,warnings:warnings.concat([\"no-impressions\"])};\n  if(pinClicks>imp)warnings.push(\"pin-clicks-over\");\n  if(saves>imp)warnings.push(\"saves-over\");\n  if(out>imp)warnings.push(\"out-over\");\n  if(out>pinClicks&&pinClicks>0)warnings.push(\"out-over-pin-clicks\");\n  var eng=pinClicks+saves;\n  return {\n    ok:true,\n    engRate:eng/imp,\n    saveRate:saves/imp,\n    outRate:out/imp,\n    convRate:pinClicks>0?out/pinClicks:null,\n    warnings:warnings\n  };\n}\nfunction compare(rate,bench){\n  if(bench===0)return rate===0?\"same as ours (both zero)\":\"above ours — ours was zero\";\n  var ratio=rate/bench;\n  if(ratio>=0.9&&ratio<=1.1)return \"about the same as ours\";\n  if(ratio>1.1)return ratio.toFixed(1)+\"× ours\";\n  return \"below ours (\"+Math.round(ratio*100)+\"% of our rate)\";\n}\nif(typeof module!==\"undefined\"&&module.exports){\n  module.exports={rates:rates,compare:compare,pct:pct,BENCH:BENCH};\n}\nif(typeof document===\"undefined\")return;\nvar $=function(id){return document.getElementById(id);};\nif(!$(\"rateCalc\"))return;\nfunction num(id){\n  var v=parseFloat($(id).value);\n  return isNaN(v)?0:v;\n}\nfunction run(){\n  var imp=num(\"rcImp\"), pc=num(\"rcPinClicks\"), sv=num(\"rcSaves\"), out=num(\"rcOut\");\n  var r=rates(imp,pc,sv,out);\n  var notes=[];\n  function set(id,subId,val,sub){$(id).textContent=val;$(subId).textContent=sub;}\n  if(!r.ok){\n    set(\"rcEngRate\",\"rcEngSub\",\"—\",\"Enter impressions above 0 — rates need a denominator.\");\n    set(\"rcSaveRate\",\"rcSaveSub\",\"—\",\"\");\n    set(\"rcOutRate\",\"rcOutSub\",\"—\",\"\");\n    set(\"rcConvRate\",\"rcConvSub\",\"—\",\"\");\n    if(r.warnings.indexOf(\"neg\")>=0)notes.push(\"Negative numbers do not exist in Pinterest Analytics — check the figures you copied.\");\n    renderNotes(notes);\n    return;\n  }\n  set(\"rcEngRate\",\"rcEngSub\",pct(r.engRate),\n    (pc+sv).toLocaleString()+\" engagements (pin clicks + saves) ÷ \"+imp.toLocaleString()+\" impressions — \"+compare(r.engRate,BENCH.engRate)+\" (ours: 3.39%, 25 Nov 2026).\");\n  set(\"rcSaveRate\",\"rcSaveSub\",pct(r.saveRate),\n    sv.toLocaleString()+\" saves ÷ \"+imp.toLocaleString()+\" impressions — \"+compare(r.saveRate,BENCH.saveRate)+\". Saves are the keep-signal: people saving a pin to use later.\");\n  set(\"rcOutRate\",\"rcOutSub\",pct(r.outRate),\n    out.toLocaleString()+\" outbound clicks ÷ \"+imp.toLocaleString()+\" impressions — \"+compare(r.outRate,BENCH.outRate)+\" (ours: 0.41%, 25 Nov 2026). This is the traffic number.\");\n  if(r.convRate===null){\n    set(\"rcConvRate\",\"rcConvSub\",\"—\",\"No pin clicks yet, so there is no open-to-visit rate to calculate.\");\n  }else{\n    set(\"rcConvRate\",\"rcConvSub\",pct(r.convRate),\n      out.toLocaleString()+\" visits from \"+pc.toLocaleString()+\" pin opens. Low here usually means the pin promised more than the page delivered.\");\n  }\n  if(r.warnings.indexOf(\"neg\")>=0)notes.push(\"Negative numbers do not exist in Pinterest Analytics — check the figures you copied.\");\n  if(r.warnings.indexOf(\"pin-clicks-over\")>=0)notes.push(\"Pin clicks are higher than impressions. That can happen when figures come from different date ranges — make sure all four numbers cover the same period.\");\n  if(r.warnings.indexOf(\"saves-over\")>=0)notes.push(\"Saves are higher than impressions — check that all four numbers cover the same date range.\");\n  if(r.warnings.indexOf(\"out-over\")>=0)notes.push(\"Outbound clicks are higher than impressions — check that all four numbers cover the same date range.\");\n  if(r.warnings.indexOf(\"out-over-pin-clicks\")>=0)notes.push(\"Outbound clicks exceed pin clicks. People can click through without a counted pin open in some views, but a big gap usually means mixed date ranges.\");\n  if(imp<500)notes.push(\"Under 500 impressions, rates swing wildly — one click moves the percentage a lot. Judge on 30-day totals, not single pins or single days.\");\n  if(sv===0&&imp>=500)notes.push(\"Zero saves at this volume is the signal we know well — it was our number too. Clickable is not save-worthy: checklists, templates and comparisons are what people keep.\");\n  renderNotes(notes);\n}\nfunction renderNotes(notes){\n  var ul=$(\"rcNotes\"); ul.innerHTML=\"\";\n  notes.forEach(function(t){var li=document.createElement(\"li\");li.textContent=t;ul.appendChild(li);});\n}\n[\"rcImp\",\"rcPinClicks\",\"rcSaves\",\"rcOut\"].forEach(function(id){$(id).addEventListener(\"input\",run);});\nrun();\n})();\n</script>"
+        },
+        {
+          "type": "p",
+          "text": "Use one consistent scope for all four numbers — the same date range, the same set of pins. Our pre-filled figures are pins linking to this website over the 30 days to 25 November 2026: 2,183 impressions, 74 pin clicks, 0 saves, 9 outbound clicks. That scope is stated because a rate without its scope is meaningless: whole-account numbers, a single pin, and pins-to-one-website all tell different stories. [Pinterest Analytics explained](/guides/pinterest-analytics-explained/) covers where each number lives in the dashboard."
+        }
+      ]
+    },
+    {
+      "heading": "The only benchmark here is ours, labelled",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "You will not find an \"industry average\" on this page, because we do not have one we can verify — Pinterest does not publish average engagement or outbound rates, and the figures quoted around the internet rarely state their scope or date. What we can offer is one real beginner account, dated: engagement 3.39%, save rate 0%, outbound 0.41% (pins to this website, 30 days to 25 November 2026, from 36 pins). Treat it as a calibration point for an account in its first month, not a standard to beat — a different niche, account age or pin count will produce different rates, and the comparison in the calculator says \"ours\" precisely so it is never mistaken for a universal benchmark."
+        },
+        {
+          "type": "p",
+          "text": "Read your own funnel in order. Impressions without pin clicks means distribution without packaging — the pin is shown but not opened, so fix the image, text and title first ([why pins get no views](/guides/why-pins-get-no-views/) works through the causes). Pin clicks without outbound clicks means the pin promised more than the page delivered. Outbound clicks with zero saves — our exact position in November — means clickable but not keep-worthy, which is why save-worthy formats like checklists and templates matter. [Our Pinterest results](/guides/our-pinterest-results/) publishes the underlying screenshots so you can check every number used here."
+        }
+      ]
+    },
+    {
+      "heading": "How to use rates without fooling yourself",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Judge monthly on 30-day totals. Under a few hundred impressions, a single click swings the rate so much that daily comparisons are noise.",
+            "Compare like with like: same scope, same date-range length, month over month. A rate jump after changing scope is arithmetic, not growth.",
+            "Watch the funnel step that breaks, not the headline rate. Each rate above points at a different fix.",
+            "Zero is a real answer. Our save rate was 0% — publishing it is what makes the other numbers believable.",
+            "Rates describe; they do not predict. A good outbound rate on 200 impressions does not guarantee the same rate at 20,000."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "One definition note: this calculator counts engagement as pin clicks + saves, the two actions every account can read in Analytics. Pinterest's own engagement figures can also include comments and other interactions; our November benchmark had 0 comments, so the comparison holds for the numbers shown. If your account gets meaningful comments, your true engagement is slightly higher than this tool reports — stated here rather than hidden. All our free tools are listed on the [free tools page](/tools/)."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How is Pinterest engagement rate calculated here?",
+      "answer": "Engagement rate = (pin clicks + saves) ÷ impressions. Outbound click rate = outbound clicks ÷ impressions, and save rate = saves ÷ impressions. The calculator also shows pin click → visit (outbound clicks ÷ pin clicks). Comments are not included; our benchmark period had 0 comments, so the comparison is exact for the figures shown."
+    },
+    {
+      "question": "What is a good Pinterest engagement or outbound click rate?",
+      "answer": "We do not quote an industry average, because Pinterest does not publish one and unverifiable averages mislead. The only benchmark on this page is our own beginner account: engagement 3.39%, saves 0%, outbound 0.41% (pins to this website, 30 days to 25 November 2026). Use it to calibrate a new account, not as a standard."
+    },
+    {
+      "question": "Where do I find the four numbers?",
+      "answer": "In Pinterest Analytics on your business account: impressions, pin clicks, saves and outbound clicks, for a date range you choose. Use the same range and the same scope (whole account, or pins to your website) for all four, ideally a 30-day total."
+    },
+    {
+      "question": "My pin clicks are higher than my impressions. Is that possible?",
+      "answer": "The calculator warns when that happens. The usual cause is mixing date ranges or scopes between the four numbers. Re-copy all four from the same Analytics view and period; if the gap remains small, it can reflect how different surfaces count actions."
+    },
+    {
+      "question": "Why is my save rate zero?",
+      "answer": "It was ours too — 0 saves on 2,183 impressions in November 2026. Saves need reference value: checklists, templates, comparisons and step-by-step formats people keep for later. A pin can be clickable without being save-worthy; the fix is format, not volume."
+    },
+    {
+      "question": "Is anything I enter uploaded or saved?",
+      "answer": "No. The calculator runs entirely in your browser. Your numbers are never sent anywhere, and closing the page clears them."
+    }
+  ],
+  "key_takeaways": [
+    "Engagement rate = (pin clicks + saves) ÷ impressions; outbound rate = outbound clicks ÷ impressions.",
+    "The only benchmark here is our dated beginner data: 3.39% engagement, 0% saves, 0.41% outbound (25 Nov 2026).",
+    "No invented industry averages — Pinterest does not publish them, so neither do we.",
+    "Judge rates monthly on 30-day totals with one consistent scope; small samples swing wildly.",
+    "Read the funnel in order: impressions → pin clicks → saves/outbound; fix the step that breaks."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Help Center — Pinterest Analytics",
+      "url": "https://help.pinterest.com/en/business/article/pinterest-analytics"
+    },
+    {
+      "label": "Pinterest Help Center — Pin performance and distribution",
+      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+    },
+    {
+      "label": "Our Pinterest profile (@wexontech)",
+      "url": "https://www.pinterest.com/wexontech/"
+    }
+  ]
+}

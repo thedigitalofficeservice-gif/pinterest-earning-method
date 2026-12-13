@@ -1,0 +1,142 @@
+{
+  "order": 33,
+  "slug": "pinterest-board-name-generator",
+  "category": "pinterest-seo",
+  "title": "Pinterest Board Name Generator & Description Helper (Free)",
+  "meta_title": "Free Pinterest Board Name Generator + Description Helper | Pinterest Earning Method",
+  "description": "Turn a board topic and keyword into keyword-first Pinterest board name options with character counts, plus an editable board description draft and checklist. Free, private, nothing uploaded.",
+  "excerpt": "Generate keyword-first board names with character counts and a board description draft you can edit and copy. Free and private.",
+  "read_mins": 4,
+  "sections": [
+    {
+      "heading": "Quick answer: name boards the way people search",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A board name is a search surface, not a label for you. Pinterest reads board names and descriptions as context for every pin saved to the board, so the name should start with the phrase people actually type — \"Small Kitchen Storage Ideas\", not \"My Favourite Things\". One board, one phrase family: if two board names could swap pins without anyone noticing, they are one board. The full reasoning is in our [board strategy guide](/guides/pinterest-board-strategy/); this tool turns your topic and keyword into name options and a description draft in seconds."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Part",
+            "What good looks like",
+            "Honest note on limits"
+          ],
+          "rows": [
+            [
+              "Board name",
+              "Keyword first, one clear topic",
+              "Pinterest's help pages publish no board-name limit; 50 characters is the limit the app is commonly reported to enforce"
+            ],
+            [
+              "Board description",
+              "Keyword in the first sentence, related phrases used naturally",
+              "No published limit in Pinterest help either; 500 characters is the commonly reported app limit"
+            ],
+            [
+              "Keyword use",
+              "Once in the name, once or twice in the description",
+              "Repeating the phrase over and over reads as stuffing and helps nobody"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "That limits note matters, so it is stated plainly: unlike pin titles (100 characters) and pin descriptions (800), which Pinterest publishes in its pin specs, board limits are not in Pinterest's official help. The counts in this tool use the commonly reported app limits — 50 for names, 500 for descriptions — and if the app stops you earlier, the app wins. Nothing you type is uploaded or saved."
+        }
+      ]
+    },
+    {
+      "heading": "Generate your board name and description",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<div class=\"calc tool\" id=\"boardHelper\">\n<div class=\"tool-head\"><div class=\"tool-ic\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"3.5\" width=\"18\" height=\"17\" rx=\"2.5\"/><line x1=\"9\" y1=\"3.5\" x2=\"9\" y2=\"20.5\"/><line x1=\"15\" y1=\"3.5\" x2=\"15\" y2=\"20.5\"/><line x1=\"3\" y1=\"10\" x2=\"9\" y2=\"10\"/><line x1=\"15\" y1=\"14\" x2=\"21\" y2=\"14\"/></svg></div><div><div class=\"tool-name\">Board Name Generator</div><p class=\"tool-what\">Turn your topic into keyword-first board names and a ready description.</p><div class=\"tool-chips\"><span>FREE</span><span>Nothing uploaded</span><span>No sign-up</span></div></div></div><div class=\"tool-body\">\n<div class=\"row\">\n<div><label for=\"bhTopic\">Board topic</label><input id=\"bhTopic\" type=\"text\" placeholder=\"e.g. small kitchen storage\" autocomplete=\"off\"></div>\n<div><label for=\"bhKeyword\">Main keyword (the search phrase)</label><input id=\"bhKeyword\" type=\"text\" placeholder=\"e.g. small kitchen storage ideas\" autocomplete=\"off\"></div>\n</div>\n<div class=\"row\">\n<div><label for=\"bhAudience\">Who is it for? (optional)</label><input id=\"bhAudience\" type=\"text\" placeholder=\"e.g. renters in tiny apartments\" autocomplete=\"off\"></div>\n<div><label for=\"bhRelated\">Related keywords (optional, comma separated)</label><input id=\"bhRelated\" type=\"text\" placeholder=\"e.g. pantry organisation, cabinet storage\" autocomplete=\"off\"></div>\n</div>\n<p style=\"margin-top:16px\"><button type=\"button\" id=\"bhGenerate\" class=\"tool-btn\">Generate board names</button></p>\n<div id=\"bhResults\" aria-live=\"polite\"></div>\n<div class=\"row one\">\n<div><label for=\"bhDesc\">Board description draft (edit it freely)</label>\n<textarea id=\"bhDesc\" rows=\"4\" placeholder=\"Generate names above and a description draft will appear here.\" ></textarea>\n<div class=\"count\" id=\"bhDescCount\">0 characters</div></div>\n</div>\n<p><button type=\"button\" id=\"bhCopyDesc\" class=\"tool-btn-ghost\">Copy description</button> <span class=\"sub\" id=\"bhCopyMsg\" aria-live=\"polite\"></span></p>\n<ul id=\"bhChecklist\"></ul>\n<p class=\"note\">Everything runs in your browser; nothing you type is sent or saved. Pinterest's help pages do not publish board name or description character limits — the counts below use the limits the Pinterest app is commonly reported to enforce (board name 50 characters, description 500). If the app stops you earlier, the app wins. This tool cannot tell you a keyword's search volume; check demand in Pinterest search and Trends first.</p>\n<div class=\"tool-privacy\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#065F46\" stroke-width=\"2.4\" stroke-linecap=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"10.5\" width=\"14\" height=\"9.5\" rx=\"2\"/><path d=\"M8 10.5V8a4 4 0 0 1 8 0v2.5\"/></svg><span>Private by design: nothing you type is sent or saved — it all happens in your browser.</span></div></div>\n</div>\n<script>\n(function(){\n\"use strict\";\nvar NAME_LIMIT=50, DESC_LIMIT=500;\nfunction clean(s){return (s||\"\").replace(/\\s+/g,\" \").trim();}\nfunction titleCase(s){\n  return clean(s).split(\" \").map(function(w){\n    if(!w)return w;\n    var lower=w.toLowerCase();\n    if([\"a\",\"an\",\"the\",\"for\",\"and\",\"of\",\"to\",\"in\",\"on\",\"with\"].indexOf(lower)>=0)return lower;\n    return lower.charAt(0).toUpperCase()+lower.slice(1);\n  }).join(\" \").replace(/^./,function(c){return c.toUpperCase();});\n}\nfunction generateNames(topic,keyword,audience,related){\n  topic=clean(topic); keyword=clean(keyword); audience=clean(audience);\n  related=(related||[]).map(clean).filter(Boolean);\n  var base=keyword||topic;\n  if(!base)return [];\n  var names=[], seen={};\n  function add(n){\n    n=clean(n);\n    if(!n)return;\n    var key=n.toLowerCase();\n    if(seen[key])return;\n    seen[key]=true;\n    names.push({name:n,chars:n.length,fits:n.length<=NAME_LIMIT});\n  }\n  add(titleCase(base));\n  if(topic&&keyword&&topic.toLowerCase()!==keyword.toLowerCase())add(titleCase(keyword)+\" | \"+titleCase(topic));\n  add(titleCase(base)+\" Ideas\");\n  add(titleCase(base)+\" Tips\");\n  if(audience)add(titleCase(base)+\" for \"+titleCase(audience));\n  related.slice(0,3).forEach(function(r){add(titleCase(base)+\" & \"+titleCase(r));});\n  add(\"Best \"+titleCase(base));\n  add(titleCase(base)+\" Inspiration\");\n  return names;\n}\nfunction generateDescription(topic,keyword,audience,related){\n  topic=clean(topic); keyword=clean(keyword); audience=clean(audience);\n  related=(related||[]).map(clean).filter(Boolean);\n  var base=keyword||topic;\n  if(!base)return \"\";\n  var parts=[];\n  parts.push(titleCase(base)+(audience?\" for \"+audience:\"\")+\".\");\n  if(topic&&keyword&&topic.toLowerCase()!==keyword.toLowerCase()){\n    parts.push(\"Pins about \"+topic+\" — practical ideas you can save and come back to.\");\n  }else{\n    parts.push(\"Practical ideas, examples and step-by-step pins you can save and come back to.\");\n  }\n  if(related.length)parts.push(\"Also covering \"+related.slice(0,3).join(\", \")+\".\");\n  parts.push(\"New pins added regularly — follow the board to keep up.\");\n  return parts.join(\" \");\n}\nfunction checklist(name,keyword,description){\n  var items=[];\n  var kw=clean(keyword).toLowerCase();\n  items.push({ok:!!name&&name.length<=NAME_LIMIT,text:name?(\"Board name is \"+name.length+\" characters\"+(name.length<=NAME_LIMIT?\" — inside the commonly reported 50-character app limit.\":\" — over the commonly reported 50-character app limit; shorten it.\")):\"Pick or write a board name first.\"});\n  if(kw){\n    var inName=name.toLowerCase().indexOf(kw)===0;\n    items.push({ok:inName,text:inName?\"Main keyword starts the board name — named the way people search.\":\"Main keyword does not start the board name. Keyword-first names match searches better.\"});\n    var occurrences=description.toLowerCase().split(kw).length-1;\n    items.push({ok:occurrences>=1&&occurrences<=2,text:occurrences===0?\"Main keyword is missing from the description — work it into the first sentence.\":occurrences<=2?\"Main keyword appears naturally in the description (\"+occurrences+\" time\"+(occurrences>1?\"s\":\"\")+\").\":\"Main keyword repeats \"+occurrences+\" times in the description — that reads as stuffing; cut it back.\"});\n  }\n  items.push({ok:description.length>0&&description.length<=DESC_LIMIT,text:description?(\"Description is \"+description.length+\" characters\"+(description.length<=DESC_LIMIT?\" — inside the commonly reported 500-character app limit.\":\" — over the commonly reported 500-character app limit; trim it.\")):\"Write a description — it gives Pinterest context about the whole board.\"});\n  items.push({ok:!/\\b(best|top|ultimate|amazing|viral)\\b.*\\b(best|top|ultimate|amazing|viral)\\b/i.test(name),text:\"Name promises one clear topic, not a pile of superlatives.\"});\n  return items;\n}\nif(typeof module!==\"undefined\"&&module.exports){\n  module.exports={generateNames:generateNames,generateDescription:generateDescription,checklist:checklist,titleCase:titleCase,NAME_LIMIT:NAME_LIMIT,DESC_LIMIT:DESC_LIMIT};\n}\nif(typeof document===\"undefined\")return;\nvar $=function(id){return document.getElementById(id);};\nif(!$(\"boardHelper\"))return;\nvar chosenName=\"\";\nfunction relatedList(){return $(\"bhRelated\").value.split(\",\");}\nfunction renderChecklist(){\n  var items=checklist(chosenName,$(\"bhKeyword\").value,$(\"bhDesc\").value);\n  var ul=$(\"bhChecklist\"); ul.innerHTML=\"\";\n  items.forEach(function(it){\n    var li=document.createElement(\"li\");\n    li.textContent=(it.ok?\"✓ \":\"• \")+it.text;\n    ul.appendChild(li);\n  });\n  $(\"bhDescCount\").textContent=$(\"bhDesc\").value.length+\" characters (commonly reported app limit: 500)\";\n}\nfunction copyText(text,msgEl){\n  function done(ok){if(msgEl)msgEl.textContent=ok?\"Copied.\":\"Copy failed — select the text and copy it manually.\";}\n  if(navigator.clipboard&&navigator.clipboard.writeText){\n    navigator.clipboard.writeText(text).then(function(){done(true);},function(){done(false);});\n  }else{\n    var ta=document.createElement(\"textarea\");\n    ta.value=text; document.body.appendChild(ta); ta.select();\n    var ok=false; try{ok=document.execCommand(\"copy\");}catch(e){}\n    ta.remove(); done(ok);\n  }\n}\n$(\"bhGenerate\").addEventListener(\"click\",function(){\n  var names=generateNames($(\"bhTopic\").value,$(\"bhKeyword\").value,$(\"bhAudience\").value,relatedList());\n  var box=$(\"bhResults\"); box.innerHTML=\"\";\n  if(!names.length){\n    box.innerHTML=\"<p class=\\\"note\\\">Enter at least a board topic or a main keyword first — the names are built from the words people search for.</p>\";\n    return;\n  }\n  var h=document.createElement(\"p\");\n  h.innerHTML=\"<strong>Board name options</strong> — click one to select it, then copy it into Pinterest.\";\n  box.appendChild(h);\n  names.forEach(function(n){\n    var row=document.createElement(\"p\");\n    row.style.margin=\"8px 0\";\n    var btn=document.createElement(\"button\");\n    btn.type=\"button\"; btn.className=\"chipbtn\"; btn.textContent=n.name;\n    btn.addEventListener(\"click\",function(){\n      chosenName=n.name;\n      var chips=box.querySelectorAll(\".chipbtn\");\n      chips.forEach(function(c){c.classList.remove(\"on\");});\n      btn.classList.add(\"on\");\n      renderChecklist();\n    });\n    var meta=document.createElement(\"span\");\n    meta.className=\"sub\";\n    meta.textContent=\" \"+n.chars+\" characters\"+(n.fits?\"\":\" — over the commonly reported 50 limit\");\n    var copy=document.createElement(\"button\");\n    copy.type=\"button\"; copy.className=\"chipbtn\"; copy.textContent=\"Copy\";\n    copy.style.marginLeft=\"8px\";\n    copy.addEventListener(\"click\",function(){copyText(n.name,$(\"bhCopyMsg\"));});\n    row.appendChild(btn); row.appendChild(meta); row.appendChild(copy);\n    box.appendChild(row);\n  });\n  chosenName=names[0].name;\n  var first=box.querySelector(\".chipbtn\"); if(first)first.classList.add(\"on\");\n  $(\"bhDesc\").value=generateDescription($(\"bhTopic\").value,$(\"bhKeyword\").value,$(\"bhAudience\").value,relatedList());\n  renderChecklist();\n});\n$(\"bhDesc\").addEventListener(\"input\",renderChecklist);\n$(\"bhCopyDesc\").addEventListener(\"click\",function(){\n  if(!$(\"bhDesc\").value){$(\"bhCopyMsg\").textContent=\"Generate a draft first, or write your own description above.\";return;}\n  copyText($(\"bhDesc\").value,$(\"bhCopyMsg\"));\n});\nrenderChecklist();\n})();\n</script>"
+        },
+        {
+          "type": "p",
+          "text": "Start from demand, not from the name. The main keyword should be a phrase you have already seen people search for — in Pinterest's search bar suggestions or Pinterest Trends — using the free workflow in our [keyword research guide](/guides/pinterest-keyword-research/). This generator arranges your words; it cannot tell you whether anyone searches for them, and any tool that claims a search volume for a Pinterest phrase without a data source is guessing."
+        }
+      ]
+    },
+    {
+      "heading": "How to choose between the options",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Pick the name whose first words are the exact search phrase — that is the part Pinterest matches and the part visitors read in a board grid.",
+            "Shorter beats clever: a name that fits comfortably inside the limit displays in full on your profile; a long one gets cut off where people browse.",
+            "Add the audience only when it is part of how people search (\"for renters\", \"for beginners\") — otherwise it dilutes the phrase.",
+            "Use related keywords in the description, not crammed into the name. The description is where supporting phrases belong.",
+            "Read the description out loud. If it sounds like a list of keywords instead of a sentence a human would write, rewrite it — the checklist flags keyword repetition, but your ear is the final check."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Our own boards follow the same rule: the growth board is named \"Vision Board Ideas 2027\" because that is the search phrase itself, not because it sounds like a brand. Board title, board description and pin titles all pointing at the same query is the whole system — the [Pinterest SEO guide](/guides/pinterest-seo-guide/) shows how the pieces fit together, and the [Pin Title & Description Checker](/guides/pin-title-description-checker/) scores the pin-level text once your boards are named."
+        }
+      ]
+    },
+    {
+      "heading": "What this tool cannot do",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "It cannot research demand, estimate search volume, or promise that a well-named board will rank — naming is context, not a guarantee, and pins still have to earn their distribution. It also cannot create the board for you: copy the name and description into Pinterest (profile → Boards → create or edit board), where Pinterest's own editor is the final word on what fits. All our free tools are listed on the [free tools page](/tools/)."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the Pinterest board name character limit?",
+      "answer": "Pinterest's help pages do not publish a board name limit. The limit the Pinterest app is commonly reported to enforce is 50 characters, and 500 for board descriptions — those are the figures this tool counts against, labelled as reported rather than official. If the app stops you earlier, the app's limit wins."
+    },
+    {
+      "question": "Should my board name start with a keyword?",
+      "answer": "Yes. Board names are context Pinterest uses for the pins inside, and visitors read them in your profile grid. A name that starts with the search phrase — \"Small Kitchen Storage Ideas\" — matches searches and explains itself; a cute or brand-style name does neither."
+    },
+    {
+      "question": "How many keywords should a board description contain?",
+      "answer": "The main keyword once in the first sentence, plus a few related phrases used naturally. Repeating the same phrase many times is keyword stuffing: it reads badly and there is no evidence it helps. The checklist in this tool flags repetition so you can trim it."
+    },
+    {
+      "question": "Does this tool know which keywords get searched?",
+      "answer": "No, and it does not pretend to. There is no free, official source of Pinterest search volumes. Validate your phrase first with Pinterest's own search suggestions and Pinterest Trends — our keyword research guide shows the free workflow — then use this tool to turn the phrase into a name and description."
+    },
+    {
+      "question": "Is anything I type uploaded or saved?",
+      "answer": "No. Names and the description draft are generated in your browser from the words you type. Nothing is sent anywhere, and closing the page clears it."
+    },
+    {
+      "question": "Can I rename an existing board instead of making a new one?",
+      "answer": "Yes — Pinterest lets you edit a board's name and description at any time from the board's edit screen. Renaming an off-topic or vaguely named board to a search phrase is usually better than starting again, because the pins already saved there keep their history."
+    }
+  ],
+  "key_takeaways": [
+    "Name boards the way people search: main keyword first, one clear topic per board.",
+    "Board limits are not published in Pinterest help; 50 (name) and 500 (description) are the commonly reported app limits.",
+    "Keyword once in the name, once or twice naturally in the description — no stuffing.",
+    "Validate demand in Pinterest search and Trends first; no tool can honestly give you search volume.",
+    "The generator runs entirely in your browser; nothing you type is uploaded."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Help Center — Create a board",
+      "url": "https://help.pinterest.com/en/article/create-a-board"
+    },
+    {
+      "label": "Pinterest Help Center — Edit a board",
+      "url": "https://help.pinterest.com/en/article/edit-a-board"
+    },
+    {
+      "label": "Pinterest Help Center — Review Pin specs",
+      "url": "https://help.pinterest.com/en/article/review-pin-specs"
+    },
+    {
+      "label": "Pinterest Trends",
+      "url": "https://trends.pinterest.com/"
+    }
+  ]
+}

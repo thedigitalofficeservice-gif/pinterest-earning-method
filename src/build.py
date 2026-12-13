@@ -168,6 +168,17 @@ SITEMAP_LASTMOD = {
     "/guides/how-to-make-money-on-pinterest/": "2026-12-12",
     "/guides/start-a-blog-pinterest-traffic/": "2026-12-12",
     "/guides/why-pins-get-no-views/": "2026-12-12",
+    # Free tools series (13 Dec 2026): 3 new tool guides + /tools/ hub,
+    # internal links added from five existing guides.
+    "/tools/": "2026-12-13",
+    "/guides/pin-image-size-checker/": "2026-12-13",
+    "/guides/pinterest-board-name-generator/": "2026-12-13",
+    "/guides/pinterest-engagement-calculator/": "2026-12-13",
+    "/guides/pinterest-pin-strategy/": "2026-12-13",
+    "/guides/pinterest-board-strategy/": "2026-12-13",
+    "/guides/pinterest-analytics-explained/": "2026-12-13",
+    "/guides/pinterest-seo-checklist/": "2026-12-13",
+    "/guides/pinterest-seo-guide/": "2026-12-13",
 }
 def sitemap_lastmod(path):
     return SITEMAP_LASTMOD.get(path, page_lastmod(path))
@@ -355,20 +366,69 @@ p.sub{text-align:center;color:var(--ink-2);max-width:620px;margin:0 auto 38px}
 .videoembed button.vplay .vt{font-weight:700;font-size:16px;line-height:1.4}
 .videoembed button.vplay .vs{font-size:13px;color:#D8C7BC}
 .videoembed figcaption{font-size:14px;color:var(--muted);margin-top:9px;line-height:1.5}
-/* calculator */
-.calc{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:24px;margin:26px 0;box-shadow:var(--shadow)}
+/* calculator + free-tool design system */
+.calc{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:24px;margin:26px 0;box-shadow:0 18px 44px rgba(120,30,20,.13)}
+.calc.tool{padding:0;overflow:hidden}
+.tool-head{display:flex;gap:16px;align-items:center;background:linear-gradient(120deg,#A8001B 0%,#E60023 52%,#FF5A3C 100%);color:#fff;padding:22px 24px}
+.tool-ic{flex:0 0 auto;width:58px;height:58px;border-radius:17px;background:rgba(255,255,255,.18);border:1.5px solid rgba(255,255,255,.45);display:flex;align-items:center;justify-content:center}
+.tool-name{font-size:23px;font-weight:800;line-height:1.2;letter-spacing:-.01em}
+.tool-what{font-size:15px;line-height:1.45;color:#FFE9E4;margin-top:4px}
+.tool-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:11px}
+.tool-chips span{background:rgba(255,255,255,.92);color:#A8001B;font-size:12.5px;font-weight:800;letter-spacing:.02em;padding:5px 12px;border-radius:999px}
+.tool-body{padding:8px 24px 24px}
+.tool-live{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;color:#065F46;margin-top:14px}
+.tool-live i{width:9px;height:9px;border-radius:50%;background:#10B981;flex:0 0 auto}
 .calc h3{margin-top:0}
 .calc .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.calc label{display:block;font-weight:700;font-size:14.5px;margin:12px 0 6px}
-.calc input{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;font-family:var(--font);font-size:16px;background:var(--bg)}
-.calc input:focus{outline:2px solid var(--red);border-color:transparent}
-.calc .out{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
-.calc .res{background:var(--cream);border-radius:12px;padding:16px 18px}
+.calc .row.one{grid-template-columns:1fr}
+.calc label{display:block;font-weight:800;font-size:15px;margin:16px 0 7px;color:var(--ink)}
+.calc input,.calc select,.calc textarea{width:100%;padding:14px 16px;border:2px solid #F3D9C8;border-radius:14px;font-family:var(--font);font-size:16px;background:#FFF9F2;color:var(--ink);min-height:52px}
+.calc textarea{line-height:1.55;resize:vertical}
+.calc input[type=number]{text-align:center;font-size:22px;font-weight:800;padding:14px 8px}
+.calc input:focus,.calc select:focus,.calc textarea:focus{outline:3px solid rgba(230,0,35,.35);border-color:var(--red);background:#fff}
+.calc .count{font-size:13px;color:var(--muted);margin-top:6px;text-align:right;font-weight:600}
+.calc .out{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.calc .out.one{grid-template-columns:1fr}
+.calc .res{background:var(--cream);border:1.5px solid #F6DCC8;border-radius:16px;padding:17px 18px}
 .calc .res .lab{font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--red-dark)}
-.calc .res .val{font-family:var(--serif);font-size:30px;line-height:1.2;color:var(--ink)}
-.calc .res .sub{font-size:13.5px;color:var(--ink-2)}
-.calc .note{font-size:13.5px;color:var(--muted);margin-top:14px}
-@media(max-width:680px){.calc .row,.calc .out{grid-template-columns:1fr}}
+.calc .res .val{font-size:34px;font-weight:800;line-height:1.15;color:var(--ink);margin:3px 0}
+.calc .res .sub{font-size:13.5px;color:var(--ink-2);line-height:1.5}
+.calc .res.t-rose{background:#FFF1F2;border-color:#FECDD3}.calc .res.t-rose .lab{color:#9F1239}
+.calc .res.t-amber{background:#FFFBEB;border-color:#FDE68A}.calc .res.t-amber .lab{color:#92400E}
+.calc .res.t-green{background:#ECFDF5;border-color:#A7F3D0}.calc .res.t-green .lab{color:#065F46}
+.calc .res.t-sky{background:#EFF6FF;border-color:#BFDBFE}.calc .res.t-sky .lab{color:#1E40AF}
+.calc .res.big{text-align:center;padding:22px 18px}
+.calc .res.big .val{font-size:46px}
+.tool-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:linear-gradient(120deg,#C40020,#E60023 55%,#FF5A3C);color:#fff;font-weight:800;font-size:16.5px;border:0;border-radius:999px;padding:15px 32px;min-height:54px;cursor:pointer;box-shadow:0 12px 26px rgba(230,0,35,.32);font-family:var(--font)}
+.tool-btn:hover{filter:brightness(1.07)}
+.tool-btn:disabled{background:#D8D2CC;box-shadow:none;cursor:not-allowed}
+.tool-btn-ghost{display:inline-flex;align-items:center;justify-content:center;background:#fff;color:var(--red-dark);font-weight:800;font-size:15.5px;border:2px solid #F3B7C2;border-radius:999px;padding:12px 26px;min-height:50px;cursor:pointer;font-family:var(--font)}
+.tool-btn-ghost:hover{border-color:var(--red);background:#FFF5F6}
+.dropzone{border:2.5px dashed #F0A6B4;border-radius:18px;padding:30px 20px;text-align:center;background:#FFF5F6;margin-top:18px}
+.dropzone .dz-ic{width:64px;height:64px;margin:0 auto 12px;border-radius:50%;background:linear-gradient(135deg,#E60023,#FF5A3C);display:flex;align-items:center;justify-content:center;box-shadow:0 12px 26px rgba(230,0,35,.3)}
+.dropzone p{font-size:16px;color:var(--ink-2)}
+.dropzone .sub{font-size:13.5px;color:var(--muted);margin-top:12px;line-height:1.5}
+.calc ul{list-style:none;margin:14px 0 0;padding:0}
+.calc ul li{background:#FFFBEB;border:1.5px solid #FDE68A;border-radius:13px;padding:12px 15px;margin:9px 0;font-size:15px;line-height:1.55;color:#713F12}
+.calc ul:empty{margin:0}
+#bhChecklist li{background:#ECFDF5;border-color:#A7F3D0;color:#064E3B}
+#bhResults>p{background:#FFF9F2;border:1.5px solid var(--line);border-radius:15px;padding:13px 15px;margin:10px 0}
+#bhResults>p:first-child{background:none;border:0;padding:0;margin:18px 0 4px;font-size:16px}
+#bhResults .chipbtn{min-height:46px;font-size:15.5px;border-color:#F3B7C2;color:var(--ink)}
+#bhResults .chipbtn.on{background:linear-gradient(120deg,#C40020,#FF5A3C);border-color:transparent;color:#fff}
+#bhResults .sub{font-size:13.5px;color:var(--muted);font-weight:600}
+.calc .note{font-size:13.5px;color:var(--muted);margin-top:14px;line-height:1.6}
+.tool-privacy{display:flex;gap:10px;align-items:flex-start;background:#ECFDF5;border:1.5px solid #A7F3D0;border-radius:14px;padding:13px 16px;margin-top:18px;font-size:14px;line-height:1.55;color:#064E3B;font-weight:600}
+.tool-privacy svg{flex:0 0 auto;margin-top:2px}
+/* tools hub cards */
+.toolgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0 8px}
+.toolcard{display:block;background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 14px 34px rgba(120,30,20,.10)}
+.toolcard:hover{text-decoration:none;transform:translateY(-3px);border-color:#F0A6B4}
+.toolcard .tc-ic{width:56px;height:56px;border-radius:16px;display:flex;align-items:center;justify-content:center;margin-bottom:14px;box-shadow:0 10px 22px rgba(120,30,20,.22)}
+.toolcard h3{font-size:19px;color:var(--ink);margin:0 0 7px;line-height:1.3}
+.toolcard p{font-size:14.5px;color:var(--ink-2);line-height:1.55;margin:0}
+.toolcard .go{display:inline-block;margin-top:14px;background:linear-gradient(120deg,#C40020,#FF5A3C);color:#fff;font-weight:800;font-size:14.5px;padding:10px 20px;border-radius:999px}
+@media(max-width:680px){.calc .row,.calc .out,.toolgrid{grid-template-columns:1fr}.tool-head{padding:20px}.tool-body{padding:6px 18px 20px}.tool-btn{width:100%}.tool-name{font-size:21px}}
 .faq{margin:34px 0}
 .faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:10px}
 .faq summary{font-weight:700;cursor:pointer;font-size:16.5px}
@@ -615,7 +675,7 @@ def footer():
     <div><p class="fhead">Growth Topics</p>{cats}</div>
     <div><p class="fhead">Popular Guides</p>{guides}</div>
     <div><p class="fhead">Site</p>
-      <a href="/start-here/">Start Here</a><a href="/guides/">All Guides</a><a href="/faq/">FAQ</a><a href="/resources/">Resources</a>
+      <a href="/start-here/">Start Here</a><a href="/guides/">All Guides</a><a href="/tools/">Free Tools</a><a href="/faq/">FAQ</a><a href="/resources/">Resources</a>
       <a href="/about/">About</a><a href="/contact/">Contact</a><a href="/search/">Search</a>
     </div>
     <div><p class="fhead">Follow</p>
@@ -1040,7 +1100,7 @@ def main():
     write("search/search-index.json", json.dumps(idx, indent=1))
     # NOTE: app.js fetches 'search-index.json' relative to /search/ — matches this path.
     # sitemap + robots
-    paths = ["/", "/start-here/", "/guides/", "/faq/", "/resources/", "/about/", "/contact/",
+    paths = ["/", "/start-here/", "/guides/", "/tools/", "/faq/", "/resources/", "/about/", "/contact/",
              "/privacy-policy/", "/terms/", "/affiliate-disclosure/"]
     paths += [f"/{c['slug']}/" for c in content.CATEGORIES]
     paths += [f"/guides/{g['slug']}/" for g in GUIDES]
@@ -1075,11 +1135,12 @@ def main():
             "- Publisher: Digital Office Services. Account: WEXON (@wexontech), a beginner Pinterest business account.",
             "- This website was claimed on Pinterest on 11 November 2026; the new address pinterest-earning-method.pages.dev was claimed on 7 December 2026.",
             "- Headline numbers (own Pinterest Analytics, dated on the results page): 142 impressions (15 pins, 12 Nov 2026) to 2,183 impressions, 74 pin clicks, 9 outbound clicks (36 pins, 25 Nov 2026); engagement rate 3.39%, outbound click rate 0.41%; whole account 10,637 impressions (30 Oct-29 Nov 2026). No income figures are claimed anywhere on this site; Pinterest pays $0 per view.",
-            "- Free tools on this site: a Pinterest engagement-rate calculator and a pin title & description checker. Both run entirely in the visitor's browser.", "",
+            "- Free tools on this site (hub: /tools/): a pin title & description checker, a pin image size checker & resizer (1000x1500), a board name generator & description helper, and an engagement/outbound click rate calculator. All run entirely in the visitor's browser; nothing is uploaded.", "",
             "## Start here",
             f"- [Start Here roadmap]({BASE}/start-here/): the step-by-step path for a complete beginner.",
             f"- [Guides library]({BASE}/guides/): all guides in one place, filterable by category.",
-            f"- [Pinterest FAQ]({BASE}/faq/): direct answers to the top beginner questions, each linked to its full guide.", "",
+            f"- [Pinterest FAQ]({BASE}/faq/): direct answers to the top beginner questions, each linked to its full guide.",
+            f"- [Free Pinterest tools]({BASE}/tools/): pin checker, image size checker/resizer, board name generator and rate calculator — free, in-browser, nothing uploaded.", "",
             "## Categories"]
     llms += [f"- [{c['name']}]({BASE}/{c['slug']}/): {c['description']}" for c in content.CATEGORIES]
     llms += ["", "## Guides"]

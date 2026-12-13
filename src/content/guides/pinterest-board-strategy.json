@@ -85,6 +85,10 @@
         {
           "type": "p",
           "text": "Write a short description for every board: one or two natural sentences naming the topic and who it helps, using the same phrase family as the name plus close relatives. Example shape: 'Pinterest SEO tips for beginners: keyword-first pin titles, board names and fresh-pin routines that get pins found in search.' Descriptions support matching for longer, specific searches and tell a profile visitor in seconds whether the board is for them. Keep them readable \u2014 a description is not a keyword dump, and stuffing it reads as spam to humans even where it might fool a matcher. Descriptions are edited in the same Edit board screen as the name, so improving one costs nothing. If a board has no description, that is the first fix in your next tidy."
+        },
+        {
+          "type": "p",
+          "text": "If you want name options generated from your topic and keyword \u2014 with character counts and a description draft \u2014 the free [Board Name Generator & Description Helper](/guides/pinterest-board-name-generator/) on this site does it in your browser. It applies the same keyword-first rule taught here and labels the board character limits honestly, since Pinterest does not publish them."
         }
       ]
     },

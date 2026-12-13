@@ -1,0 +1,176 @@
+{
+  "order": 32,
+  "slug": "pin-image-size-checker",
+  "category": "pinterest-seo",
+  "title": "Pin Image Size Checker & Resizer: Is Your Image 1000 × 1500?",
+  "meta_title": "Free Pin Image Size Checker & Resizer (1000×1500) | Pinterest Earning Method",
+  "description": "Drop in a pin image and instantly see its pixel size, aspect ratio and file size, checked against the recommended 2:3 pin shape (1000 × 1500). Download a resized copy free — nothing is uploaded.",
+  "excerpt": "Check any image against the recommended 2:3 pin size (1000 × 1500) and download a resized copy. Free, private, nothing uploaded.",
+  "read_mins": 4,
+  "sections": [
+    {
+      "heading": "Quick answer: the size a pin image should be",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest recommends a 2:3 aspect ratio for image pins, and 1000 × 1500 pixels is the standard size at that ratio. Vertical pins take more room in the feed than square or landscape images, which is why the shape matters as much as the words. Pinterest's published pin specs also list the file types it accepts for image pins — BMP, JPEG, PNG, TIFF and WebP — and a 20 MB maximum file size for web uploads."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Check",
+            "What good looks like",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "Aspect ratio",
+              "2:3 (vertical)",
+              "Pinterest's recommended shape for image pins; vertical pins get more feed space"
+            ],
+            [
+              "Pixel size",
+              "1000 × 1500",
+              "The standard 2:3 size — big enough to stay sharp, small enough to upload fast"
+            ],
+            [
+              "File type",
+              "JPEG, PNG or WebP in practice",
+              "Pinterest lists BMP, JPEG, PNG, TIFF and WebP for image pins"
+            ],
+            [
+              "File size",
+              "Under 20 MB on web",
+              "Pinterest's published maximum for web uploads"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "One honest note on sources: Pinterest publishes the 2:3 recommendation and the file limits, but its specs page does not print \"1000 × 1500\" as an exact required size. 1000 × 1500 is the standard size that matches the recommended ratio, and it is what this tool checks against and produces. Nothing here asks for your account or email, and your image is never uploaded — the checker reads it on your device."
+        }
+      ]
+    },
+    {
+      "heading": "Check and resize your pin image",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<div class=\"calc tool\" id=\"pinImageTool\">\n<div class=\"tool-head\"><div class=\"tool-ic\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2.5\"/><circle cx=\"9\" cy=\"9.5\" r=\"1.8\"/><path d=\"M4 18l5-5 3.5 3.5L16 13l4 4\"/></svg></div><div><div class=\"tool-name\">Pin Image Size Checker &amp; Resizer</div><p class=\"tool-what\">Check any pin image and download it at the perfect 1000 × 1500 size.</p><div class=\"tool-chips\"><span>FREE</span><span>Nothing uploaded</span><span>No sign-up</span></div></div></div><div class=\"tool-body\">\n<div id=\"piDrop\" class=\"dropzone\">\n<div class=\"dz-ic\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2.5\"/><circle cx=\"9\" cy=\"9.5\" r=\"1.8\"/><path d=\"M4 18l5-5 3.5 3.5L16 13l4 4\"/></svg></div>\n<p style=\"margin:0 0 10px\"><strong>Drop your pin image here</strong>, or choose a file. It is read on this device only — nothing is uploaded.</p>\n<label for=\"piFile\" class=\"tool-btn\" style=\"margin:4px 0 2px\">Choose image</label>\n<input id=\"piFile\" type=\"file\" accept=\"image/*\" style=\"position:absolute;width:1px;height:1px;opacity:0;overflow:hidden\">\n<div class=\"sub\" id=\"piFileName\" aria-live=\"polite\">No image chosen yet. JPEG, PNG, WebP, BMP and TIFF are the file types Pinterest lists for image pins.</div>\n</div>\n<div class=\"out\">\n<div class=\"res t-sky\"><div class=\"lab\">Your image</div><div class=\"val\" id=\"piDims\">—</div><div class=\"sub\" id=\"piMeta\">Choose an image to see its size, ratio and file size.</div></div>\n<div class=\"res t-green\"><div class=\"lab\">Verdict</div><div class=\"val\" id=\"piVerdict\" style=\"font-size:25px\">—</div><div class=\"sub\" id=\"piVerdictSub\"></div></div>\n</div>\n<ul id=\"piNotes\"></ul>\n<div class=\"row\">\n<div><label for=\"piCrop\">If cropping is needed, keep which part?</label>\n<select id=\"piCrop\" >\n<option value=\"center\" selected>Center</option>\n<option value=\"top\">Top</option>\n<option value=\"bottom\">Bottom</option>\n</select></div>\n<div><label for=\"piFormat\">Download format</label>\n<select id=\"piFormat\" >\n<option value=\"image/jpeg\" selected>JPEG (smaller file)</option>\n<option value=\"image/png\">PNG (sharper text, bigger file)</option>\n</select></div>\n</div>\n<p style=\"margin-top:16px\"><button type=\"button\" id=\"piDownload\" class=\"tool-btn\" disabled>Download 1000 × 1500 version</button></p>\n<p class=\"note\">Everything runs in your browser; your image never leaves this device. Pinterest recommends a 2:3 aspect ratio for image pins — 1000 × 1500 is the standard size at that ratio, and the size this tool produces. Pinterest's published pin specs list file types (BMP, JPEG, PNG, TIFF, WebP) and a 20 MB maximum file size for web uploads.</p>\n<div class=\"tool-privacy\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#065F46\" stroke-width=\"2.4\" stroke-linecap=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"10.5\" width=\"14\" height=\"9.5\" rx=\"2\"/><path d=\"M8 10.5V8a4 4 0 0 1 8 0v2.5\"/></svg><span>Private by design: your image is read and resized on this device only — it never leaves your browser.</span></div></div>\n</div>\n<script>\n(function(){\n\"use strict\";\nvar TARGET_W=1000, TARGET_H=1500, TARGET_RATIO=2/3, MAX_WEB_MB=20;\nfunction gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b){var t=a%b;a=b;b=t;}return a||1;}\nfunction ratioLabel(w,h){\n  if(!w||!h)return \"—\";\n  var g=gcd(w,h), rw=w/g, rh=h/g;\n  if(rw<=20&&rh<=20)return rw+\":\"+rh;\n  return (w/h).toFixed(2)+\":1\";\n}\nfunction formatBytes(n){\n  if(n<1024)return n+\" B\";\n  if(n<1024*1024)return (n/1024).toFixed(0)+\" KB\";\n  return (n/(1024*1024)).toFixed(2)+\" MB\";\n}\nfunction verdict(w,h,sizeBytes){\n  var notes=[], level, headline;\n  var ratio=w/h, diff=Math.abs(ratio-TARGET_RATIO)/TARGET_RATIO;\n  if(w===TARGET_W&&h===TARGET_H){\n    level=\"ready\"; headline=\"Ready to publish\";\n    notes.push(\"Exactly 1000 × 1500 (2:3) — no resizing needed. You can still download a copy below if you want one.\");\n  }else if(diff<=0.02){\n    level=\"ready\"; headline=\"Right shape (2:3)\";\n    if(w<TARGET_W||h<TARGET_H){\n      notes.push(\"The ratio is right, but the image is smaller than 1000 × 1500. Resizing up to 1000 × 1500 will stretch the pixels you have — expect some softness or blur, especially in text. A bigger original is the real fix.\");\n    }else{\n      notes.push(\"The ratio is right and the image is bigger than 1000 × 1500, so resizing down to 1000 × 1500 loses nothing you can see and usually shrinks the file.\");\n    }\n  }else if(ratio>TARGET_RATIO){\n    level=\"fix\"; headline=\"Too wide for a pin\";\n    notes.push(\"Your image is wider than 2:3\"+(ratio>=1?\" (landscape or square)\":\"\")+\". Vertical pins take more screen in the feed; a wide image gives that space away. The download below cover-crops it to 1000 × 1500 — check that nothing important sits at the left or right edge.\");\n    if(w<TARGET_W)notes.push(\"It is also narrower than 1000 px, so the resized version will be upscaled and may look soft.\");\n  }else{\n    level=\"fix\"; headline=\"Taller than 2:3\";\n    notes.push(\"Your image is taller than the recommended 2:3. The download below cover-crops it to 1000 × 1500 — use the crop-position choice above to keep the top, center or bottom.\");\n    if(h<TARGET_H)notes.push(\"It is also shorter than 1500 px, so the resized version will be upscaled and may look soft.\");\n  }\n  if(sizeBytes>MAX_WEB_MB*1024*1024){\n    level=\"fix\";\n    notes.push(\"File size is \"+formatBytes(sizeBytes)+\" — over the 20 MB maximum Pinterest lists for web uploads. The resized download should bring it well under.\");\n  }\n  return {level:level, headline:headline, notes:notes};\n}\nfunction cropRect(w,h,position){\n  var ratio=w/h, sw,sh,sx,sy;\n  if(ratio>TARGET_RATIO){ sh=h; sw=Math.round(h*TARGET_RATIO); sy=0; sx=Math.round((w-sw)/2); }\n  else { sw=w; sh=Math.round(w/TARGET_RATIO); sx=0;\n    sy = position===\"top\"?0 : position===\"bottom\"?(h-sh) : Math.round((h-sh)/2); }\n  return {sx:sx,sy:sy,sw:sw,sh:sh};\n}\nif(typeof module!==\"undefined\"&&module.exports){\n  module.exports={verdict:verdict,ratioLabel:ratioLabel,formatBytes:formatBytes,cropRect:cropRect};\n}\nif(typeof document===\"undefined\")return;\nvar $=function(id){return document.getElementById(id);};\nvar drop=$(\"piDrop\"); if(!drop)return;\nvar current=null; // {img, name, size}\nfunction setNotes(list){\n  var ul=$(\"piNotes\"); ul.innerHTML=\"\";\n  list.forEach(function(t){var li=document.createElement(\"li\");li.textContent=t;ul.appendChild(li);});\n}\nfunction fail(msg){\n  current=null;\n  $(\"piDims\").textContent=\"—\";\n  $(\"piMeta\").textContent=msg;\n  $(\"piVerdict\").textContent=\"—\"; $(\"piVerdictSub\").textContent=\"\";\n  setNotes([]);\n  $(\"piDownload\").disabled=true;\n}\nfunction handleFile(file){\n  if(!file)return;\n  if(file.type&&file.type.indexOf(\"image/\")!==0){\n    $(\"piFileName\").textContent=file.name;\n    fail(\"That file is not an image (\"+(file.type||\"unknown type\")+\"). Choose a JPEG, PNG or WebP pin image.\");\n    return;\n  }\n  if(file.size>60*1024*1024){\n    $(\"piFileName\").textContent=file.name+\" · \"+formatBytes(file.size);\n    fail(\"That file is very large (\"+formatBytes(file.size)+\"). Browsers can struggle to open images this size — export a smaller copy first (Pinterest's own web limit is 20 MB).\");\n    return;\n  }\n  $(\"piFileName\").textContent=file.name+\" · \"+formatBytes(file.size);\n  var url=URL.createObjectURL(file);\n  var img=new Image();\n  img.onload=function(){\n    current={img:img,name:file.name,size:file.size};\n    var w=img.naturalWidth,h=img.naturalHeight;\n    $(\"piDims\").textContent=w+\" × \"+h;\n    $(\"piMeta\").textContent=\"Aspect ratio \"+ratioLabel(w,h)+\" · file size \"+formatBytes(file.size)+\" · target 1000 × 1500 (2:3)\";\n    var v=verdict(w,h,file.size);\n    $(\"piVerdict\").textContent=v.headline;\n    $(\"piVerdictSub\").textContent=v.level===\"ready\"?\"This image is pin-shaped.\":\"Resize or crop before publishing — the button below does it.\";\n    setNotes(v.notes);\n    $(\"piDownload\").disabled=false;\n  };\n  img.onerror=function(){\n    URL.revokeObjectURL(url);\n    fail(\"Your browser could not open that image. Some formats (for example TIFF) do not display in every browser — export it as JPEG or PNG and try again.\");\n  };\n  img.src=url;\n}\n$(\"piFile\").addEventListener(\"change\",function(e){handleFile(e.target.files&&e.target.files[0]);});\n[\"dragenter\",\"dragover\"].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();drop.style.borderColor=\"var(--red)\";});});\n[\"dragleave\",\"drop\"].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();drop.style.borderColor=\"var(--line)\";});});\ndrop.addEventListener(\"drop\",function(e){\n  var f=e.dataTransfer&&e.dataTransfer.files&&e.dataTransfer.files[0];\n  handleFile(f);\n});\n$(\"piDownload\").addEventListener(\"click\",function(){\n  if(!current)return;\n  var img=current.img, w=img.naturalWidth, h=img.naturalHeight;\n  var r=cropRect(w,h,$(\"piCrop\").value);\n  var canvas=document.createElement(\"canvas\");\n  canvas.width=TARGET_W; canvas.height=TARGET_H;\n  var ctx=canvas.getContext(\"2d\");\n  ctx.fillStyle=\"#ffffff\"; ctx.fillRect(0,0,TARGET_W,TARGET_H);\n  ctx.imageSmoothingEnabled=true; ctx.imageSmoothingQuality=\"high\";\n  ctx.drawImage(img,r.sx,r.sy,r.sw,r.sh,0,0,TARGET_W,TARGET_H);\n  var type=$(\"piFormat\").value;\n  var ext=type===\"image/png\"?\"png\":\"jpg\";\n  var base=current.name.replace(/\\.[^.]+$/,\"\")||\"pin\";\n  function save(blob){\n    if(!blob){setNotes([\"Your browser could not create the resized file. Try the other download format.\"]);return;}\n    var a=document.createElement(\"a\");\n    a.href=URL.createObjectURL(blob);\n    a.download=base+\"-1000x1500.\"+ext;\n    document.body.appendChild(a); a.click(); a.remove();\n    setTimeout(function(){URL.revokeObjectURL(a.href);},4000);\n  }\n  if(canvas.toBlob){canvas.toBlob(save,type,0.92);}\n  else{\n    var a=document.createElement(\"a\");\n    a.href=canvas.toDataURL(type,0.92);\n    a.download=base+\"-1000x1500.\"+ext;\n    document.body.appendChild(a); a.click(); a.remove();\n  }\n});\n})();\n</script>"
+        },
+        {
+          "type": "p",
+          "text": "The download cover-crops your image to exactly 1000 × 1500: it fills the frame and trims the overflow rather than squashing the picture. If your image is wider than 2:3, the sides are trimmed; if it is taller, choose whether the crop keeps the top, center or bottom. Always glance at the result before publishing — a crop can cut off text that sat near an edge."
+        }
+      ]
+    },
+    {
+      "heading": "What the verdicts mean",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Verdict",
+            "Meaning",
+            "What to do"
+          ],
+          "rows": [
+            [
+              "Ready to publish",
+              "Already 1000 × 1500",
+              "Publish it; spend your time on the title instead — our [Pin Title & Description Checker](/guides/pin-title-description-checker/) scores that"
+            ],
+            [
+              "Right shape (2:3)",
+              "Correct ratio, different pixel size",
+              "Bigger than 1000 × 1500: resize down freely. Smaller: resizing up will soften it — find a bigger original if you can"
+            ],
+            [
+              "Too wide for a pin",
+              "Landscape, square, or wider than 2:3",
+              "Crop to vertical, or redesign — wide images give away feed space"
+            ],
+            [
+              "Taller than 2:3",
+              "Longer than the recommended ratio",
+              "Crop with the position choice, keeping your headline and subject inside the frame"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The small-image warning is the one to take seriously. Resizing cannot invent detail: a 500 × 750 image stretched to 1000 × 1500 has the same information spread over four times the pixels, and text is where the blur shows first. Pinterest's own guidance favours high-quality, undistorted images, and blurry pins are harder for people to read at thumbnail size. If your only copy is small, publishing it at its true size beats publishing an upscaled blur — the ratio being right matters more than hitting exactly 1000 pixels wide."
+        }
+      ]
+    },
+    {
+      "heading": "Size is the floor, not the ceiling",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A correctly sized image with unreadable text still fails. The pins that earned clicks on our own account paired the vertical shape with one clear promise in large text and a keyword-first title — packaging, not pixels, was the difference between our most-impressed pin (which sent zero website visits) and the pins that actually sent people to this site. [Which pins get clicks](/guides/which-pins-get-clicks/) shows that breakdown honestly, and the [Pinterest SEO guide](/guides/pinterest-seo-guide/) covers the words that make a pin findable."
+        },
+        {
+          "type": "p",
+          "text": "So use this tool as a two-minute gate before publishing: right shape, big enough, file under the limit. Then put the real effort into the title, the description and the page the pin links to — those are what turn an impression into a visit. All our free tools are listed together on the [free tools page](/tools/)."
+        }
+      ]
+    },
+    {
+      "heading": "What this tool cannot do",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "It cannot judge your design — contrast, text size, whether the photo matches the promise in your title. It cannot add detail to a small image, remove text baked into a picture, or tell you whether the pin will perform; no size checker can. And it only handles still images: video pins live under different specs (Pinterest recommends 9:16, 1080 × 1920, for full-screen video). What it does do, it does privately: your image is read by your browser, resized on your device, and gone when you close the page."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What size should a Pinterest pin image be?",
+      "answer": "Pinterest recommends a 2:3 aspect ratio for image pins; 1000 × 1500 pixels is the standard size at that ratio. Pinterest's published specs list file types (BMP, JPEG, PNG, TIFF, WebP) and a 20 MB maximum for web uploads, but do not print 1000 × 1500 as an exact requirement — it is the size that matches the recommended ratio."
+    },
+    {
+      "question": "Is my image uploaded anywhere?",
+      "answer": "No. The checker reads and resizes your image entirely in your browser, on your device. Nothing is sent to this website or anywhere else, and there is no account, email or limit on checks."
+    },
+    {
+      "question": "My image is smaller than 1000 × 1500. Should I upscale it?",
+      "answer": "Usually not. Upscaling stretches the pixels you have and softens the image, especially text. If the ratio is already 2:3, publishing at the true size is often sharper than an upscaled copy. The real fix is a bigger original; this tool warns you when your image is smaller than the target so you can decide."
+    },
+    {
+      "question": "Will cropping cut off part of my image?",
+      "answer": "Cover-cropping trims the overflow: sides on a wide image, top and/or bottom on a tall one. Use the crop-position choice (top, center, bottom) for tall images, and check the downloaded result before publishing — keep headlines and subjects away from the edges."
+    },
+    {
+      "question": "JPEG or PNG for the download?",
+      "answer": "JPEG gives a much smaller file and is fine for photos. PNG keeps text and flat graphics sharper but produces a bigger file. Both are file types Pinterest accepts; if your pin is mostly a photo, JPEG is the sensible default."
+    },
+    {
+      "question": "Does the right size guarantee impressions?",
+      "answer": "No. Size is a floor, not a promise: a correctly shaped pin still needs a keyword-first title, a description that matches a real search, and a page that delivers what the pin promises. Our own most-impressed pin sent zero website visits — packaging and relevance decide clicks, not pixels."
+    }
+  ],
+  "key_takeaways": [
+    "Pinterest recommends 2:3 for image pins; 1000 × 1500 is the standard size at that ratio.",
+    "Pinterest's published specs: BMP/JPEG/PNG/TIFF/WebP file types, 20 MB maximum on web uploads.",
+    "Resizing down is free; resizing up cannot invent detail — a small original stays soft.",
+    "Cover-crop trims overflow instead of squashing; check edges and text before publishing.",
+    "The tool runs entirely in your browser — your image is never uploaded."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Help Center — Review Pin specs",
+      "url": "https://help.pinterest.com/en/article/review-pin-specs"
+    },
+    {
+      "label": "Pinterest Help Center — Create a Pin from an image or video",
+      "url": "https://help.pinterest.com/en/article/create-a-pin-from-an-image-or-video"
+    },
+    {
+      "label": "Pinterest Business — Best practices",
+      "url": "https://business.pinterest.com/"
+    }
+  ]
+}

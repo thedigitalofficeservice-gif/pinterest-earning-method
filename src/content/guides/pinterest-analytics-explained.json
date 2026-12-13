@@ -185,6 +185,10 @@
         {
           "type": "p",
           "text": "How to use the rates: if impressions grow but engagement rate falls, your new pins are reaching people who don't care — tighten keywords and promises. If engagement holds but outbound rate falls, people open pins and don't click through — the page behind the pin isn't keeping the promise. Track both monthly alongside the raw counts, per the routine below."
+        },
+        {
+          "type": "p",
+          "text": "A fuller standalone version now lives on its own page: the [Engagement & Outbound Click Rate Calculator](/guides/pinterest-engagement-calculator/) adds save rate and pin-click-to-visit rate, warns about mixed date ranges, and compares your rates only against our dated November 2026 figures — no invented industry average."
         }
       ]
     },
