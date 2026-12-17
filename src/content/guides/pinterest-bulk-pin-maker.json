@@ -1,0 +1,131 @@
+{
+ "order": 43,
+ "slug": "pinterest-bulk-pin-maker",
+ "category": "pinterest-seo",
+ "title": "Bulk Pin Maker: Make 50 Pinterest Pins at Once, Free",
+ "meta_title": "Bulk Pin Maker — Create Pinterest Pins in Bulk (1000 × 1500) | Pinterest Earning Method",
+ "description": "Free bulk pin maker: paste a list of headlines, pick one style, and download up to 50 matching 1000 × 1500 Pinterest pins. No sign-up, no watermark, nothing uploaded.",
+ "excerpt": "Paste headlines, pick a style, download a batch of matching 1000 × 1500 pins in one sitting.",
+ "read_mins": 5,
+ "sections": [
+  {
+   "heading": "Quick answer",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Paste one headline per line, choose a layout and colours (or add background photos that rotate pin by pin), and download up to 50 matching 1000 × 1500 pins. Making pins one at a time is the slowest part of Pinterest work; a batch turns a list of posts or products into a month of fresh pins in one sitting."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Setting",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Pin size",
+       "1000 × 1500 px (2:3)"
+      ],
+      [
+       "Batch size",
+       "Up to 50 pins"
+      ],
+      [
+       "Layouts",
+       "Headline Top, Bottom Banner, Center Card"
+      ],
+      [
+       "Photos",
+       "Optional, rotate through pins"
+      ],
+      [
+       "Price",
+       "Free, no sign-up, no watermark"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Use the free tool",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<div class=\"calc tool\" id=\"bulk-tool\">\n<div class=\"tool-head\"><div class=\"tool-ic\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"13\" height=\"18\" rx=\"2\"/><path d=\"M8 21h11a2 2 0 0 0 2-2V8\"/></svg></div><div><div class=\"tool-name\">Bulk Pin Maker</div><div style=\"opacity:.92;font-size:14.5px\">Paste your headlines, get a whole batch of 1000 × 1500 pins — free, no sign-up</div></div></div>\n<div style=\"padding:22px\">\n<style>\n#bulk-tool .t-wrap{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:22px}\n@media(max-width:820px){#bulk-tool .t-wrap{grid-template-columns:1fr}}\n#bulk-tool canvas.main{width:100%;height:auto;border-radius:16px;border:1.5px solid #F0E4D8;box-shadow:0 14px 34px rgba(120,30,20,.16);background:#FFF9F4}\n#bulk-tool .t-chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}\n#bulk-tool .t-chip{border:2px solid #F3D9C8;background:#FFF9F2;color:#1C1B1A;border-radius:999px;padding:10px 15px;font-weight:800;font-size:14.5px;cursor:pointer;min-height:46px}\n#bulk-tool .t-chip.on{background:linear-gradient(120deg,#C40020,#FF5A3C);color:#fff;border-color:transparent}\n#bulk-tool input[type=range]{padding:0;min-height:46px;accent-color:#E60023}\n#bulk-tool .t-btn{display:block;width:100%;border:0;border-radius:14px;padding:16px;font-weight:800;font-size:17px;cursor:pointer;min-height:56px;margin-top:12px}\n#bulk-tool .t-dl{background:linear-gradient(120deg,#C40020,#FF5A3C);color:#fff}\n#bulk-tool .t-ghost{background:#FFF1F2;color:#B8001C;border:2px solid #F0A6B4}\n.t-note{color:#6b6259;font-size:14px;line-height:1.55}\n#bulk-tool .t-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px;margin-top:12px}\n#bulk-tool .t-grid figure{margin:0}\n#bulk-tool .t-grid canvas{width:100%;height:auto;border-radius:10px;border:1.5px solid #F0E4D8;cursor:pointer}\n#bulk-tool .t-grid figcaption{font-size:12px;color:#6b6259;text-align:center;margin-top:4px}\n</style>\n<div class=\"t-wrap\">\n<div>\n<canvas class=\"main\" id=\"bulk-canvas\" width=\"1000\" height=\"1500\" aria-label=\"First pin preview\"></canvas>\n<p class=\"t-note\" style=\"text-align:center\">Preview of pin 1 · every pin exports at 1000 × 1500 PNG</p>\n<div class=\"t-grid\" id=\"bulk-grid\"></div>\n</div>\n<div>\n<label for=\"bulk-list\">Headlines — one pin per line (add a subtitle after | if you want)</label>\n<textarea id=\"bulk-list\" rows=\"7\">10 Small Kitchen Storage Ideas | Budget fixes for tiny kitchens\n7 Morning Habits That Save an Hour\nSmall Balcony Garden Ideas for Beginners\n5 Pantry Labels That Stay Put\nCheap Entryway Makeover in One Weekend</textarea>\n<label for=\"bulk-brand\">Website / brand name (bottom of every pin)</label>\n<input id=\"bulk-brand\" type=\"text\" value=\"yourwebsite.com\">\n<label>Layout</label>\n<div class=\"t-chips\" id=\"bulk-layouts\">\n<button type=\"button\" class=\"t-chip on\" data-v=\"top\">Headline Top</button>\n<button type=\"button\" class=\"t-chip\" data-v=\"banner\">Bottom Banner</button>\n<button type=\"button\" class=\"t-chip\" data-v=\"card\">Center Card</button>\n</div>\n<label>Background</label>\n<div class=\"t-chips\" id=\"bulk-bgs\">\n<button type=\"button\" class=\"t-chip on\" data-v=\"rotate\">Rotate colours</button>\n<button type=\"button\" class=\"t-chip\" data-v=\"0\">Red</button>\n<button type=\"button\" class=\"t-chip\" data-v=\"1\">Cream</button>\n<button type=\"button\" class=\"t-chip\" data-v=\"2\">Charcoal</button>\n</div>\n<label for=\"bulk-photos\">…or add background photos (optional, they rotate pin by pin; photos stay on your device)</label>\n<input id=\"bulk-photos\" type=\"file\" accept=\"image/*\" multiple>\n<button type=\"button\" class=\"t-btn t-dl\" id=\"bulk-all\">Download all pins (PNG)</button>\n<p class=\"t-note\" id=\"bulk-status\">Up to 50 pins per batch. Downloads come one file at a time — your browser may ask you to allow multiple downloads; tap Allow. Click any thumbnail to download just that pin.</p>\n</div>\n</div>\n</div>\n<script>\n(function(){\n\nfunction wrapText(x,text,maxW){var words=String(text).split(/\\s+/).filter(Boolean),lines=[],cur='';for(var i=0;i<words.length;i++){var t=cur?cur+' '+words[i]:words[i];if(x.measureText(t).width>maxW&&cur){lines.push(cur);cur=words[i];}else cur=t;}if(cur)lines.push(cur);return lines;}\nfunction slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,60)||'pin';}\nfunction dl(canvas,name){var a=document.createElement('a');a.download=name;a.href=canvas.toDataURL('image/png');a.click();}\nvar GRADS=[['#B8001C','#FF5A3C','#ffffff'],['#FFF9F4','#FDEEE3','#1C1B1A'],['#232323','#454545','#ffffff'],['#7c2d12','#ea580c','#ffffff'],['#134e4a','#0d9488','#ffffff'],['#1e3a5f','#2563eb','#ffffff']];\nfunction bgFill(x,W,H,i){var g=GRADS[i%GRADS.length],gr=x.createLinearGradient(0,0,0,H);gr.addColorStop(0,g[0]);gr.addColorStop(1,g[1]);x.fillStyle=gr;x.fillRect(0,0,W,H);return g[2];}\nfunction cover(x,img,dx,dy,dw,dh){var s=Math.max(dw/img.width,dh/img.height),w=img.width*s,h=img.height*s;x.save();x.beginPath();x.rect(dx,dy,dw,dh);x.clip();x.drawImage(img,dx+(dw-w)/2,dy+(dh-h)/2,w,h);x.restore();}\nfunction loadFiles(input,cb){var files=[].slice.call(input.files||[]),imgs=[],left=files.length;if(!left){cb([]);return;}files.forEach(function(f,i){var img=new Image();img.onload=function(){imgs[i]=img;if(--left===0)cb(imgs.filter(Boolean));};img.onerror=function(){if(--left===0)cb(imgs.filter(Boolean));};img.src=URL.createObjectURL(f);});}\n\nvar layout='top',bgMode='rotate',photos=[],pins=[];\nfunction parseList(){return document.getElementById('bulk-list').value.split(/\\n/).map(function(l){var p=l.split('|');return{title:(p[0]||'').trim(),sub:(p[1]||'').trim()};}).filter(function(p){return p.title;}).slice(0,50);}\nfunction drawPin(cv,pin,i){var x=cv.getContext('2d'),W=1000,H=1500,brand=document.getElementById('bulk-brand').value.trim();\nvar fg;if(photos.length){cover(x,photos[i%photos.length],0,0,W,H);fg='#ffffff';}else{fg=bgFill(x,W,H,bgMode==='rotate'?i:parseInt(bgMode,10));}\nx.textAlign='center';\nfunction headline(cy,size,color){x.fillStyle=color;x.font='800 '+size+'px system-ui,sans-serif';var lines=wrapText(x,pin.title,840);lines.forEach(function(ln,j){x.fillText(ln,500,cy+j*size*1.15);});return cy+lines.length*size*1.15;}\nfunction subtitle(y,color){if(!pin.sub)return;x.fillStyle=color;x.font='600 46px system-ui,sans-serif';wrapText(x,pin.sub,800).forEach(function(ln,j){x.fillText(ln,500,y+j*56);});}\nif(layout==='top'){if(photos.length){var gr=x.createLinearGradient(0,0,0,700);gr.addColorStop(0,'rgba(0,0,0,.55)');gr.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=gr;x.fillRect(0,0,W,700);}var y=headline(210,92,fg);subtitle(y+30,fg);}\nelse if(layout==='banner'){x.fillStyle='rgba(0,0,0,.62)';x.fillRect(0,960,W,540);var y2=headline(1110,88,'#ffffff');subtitle(y2+26,'#ffffff');}\nelse{x.fillStyle='#ffffff';x.beginPath();if(x.roundRect)x.roundRect(80,420,840,660,36);else x.rect(80,420,840,660);x.fill();var y3=headline(620,88,'#1C1B1A');subtitle(y3+26,'#6b6259');}\nif(brand){x.fillStyle=layout==='card'?'#B8001C':fg;x.font='700 42px system-ui,sans-serif';x.fillText(brand,500,1435);}}\nfunction render(){pins=parseList();var main=document.getElementById('bulk-canvas');if(pins.length)drawPin(main,pins[0],0);\nvar grid=document.getElementById('bulk-grid');grid.innerHTML='';\npins.forEach(function(pin,i){var fig=document.createElement('figure'),cv=document.createElement('canvas');cv.width=1000;cv.height=1500;drawPin(cv,pin,i);cv.title='Download this pin';cv.addEventListener('click',function(){dl(cv,String(i+1).padStart(2,'0')+'-'+slug(pin.title)+'.png');});var cap=document.createElement('figcaption');cap.textContent=(i+1)+'. '+pin.title.slice(0,34);fig.appendChild(cv);fig.appendChild(cap);grid.appendChild(fig);});\ndocument.getElementById('bulk-status').textContent=pins.length+' pin'+(pins.length===1?'':'s')+' ready. Downloads come one file at a time — your browser may ask you to allow multiple downloads; tap Allow. Click any thumbnail to download just that pin.';}\nfunction chips(id,fn){document.getElementById(id).addEventListener('click',function(e){if(!e.target.dataset||e.target.dataset.v===undefined)return;[].forEach.call(this.children,function(b){b.classList.toggle('on',b===e.target);});fn(e.target.dataset.v);render();});}\nchips('bulk-layouts',function(v){layout=v;});chips('bulk-bgs',function(v){bgMode=v;});\n['bulk-list','bulk-brand'].forEach(function(id){document.getElementById(id).addEventListener('input',render);});\ndocument.getElementById('bulk-photos').addEventListener('change',function(){loadFiles(this,function(imgs){photos=imgs;render();});});\ndocument.getElementById('bulk-all').addEventListener('click',function(){var cvs=document.querySelectorAll('#bulk-grid canvas');cvs.forEach(function(cv,i){setTimeout(function(){dl(cv,String(i+1).padStart(2,'0')+'-'+slug(pins[i].title)+'.png');},i*450);});});\nrender();\n})();\n</script>\n</div>"
+    },
+    {
+     "type": "p",
+     "text": "Everything runs in your browser: no sign-up, no watermark, and your photos are never uploaded. Independent site, not affiliated with Pinterest."
+    }
+   ]
+  },
+  {
+   "heading": "How to use it well",
+   "blocks": [
+    {
+     "type": "ol",
+     "items": [
+      "Write headlines keyword-first, one per line; add a subtitle after | where it helps. Use the [Pinterest Keyword Tool](/guides/pinterest-keyword-title-generator/) to find the phrases people search.",
+      "Make 3–5 headline angles for each post or product instead of one — fresh variations are what Pinterest distributes.",
+      "Add 3–6 background photos so the batch does not look identical, or rotate colours for a tidy branded set.",
+      "Check the thumbnails, fix any headline that wraps badly, then download all. Your browser may ask to allow multiple downloads — tap Allow.",
+      "Upload to Pinterest yourself (desktop lets you select several images at once), add keyword titles and descriptions, and use the [UTM Link Builder](/guides/pinterest-utm-link-builder/) so clicks show up in Analytics as Pinterest traffic.",
+      "For a single carefully designed pin, use the [Pin Maker](/guides/pinterest-pin-maker/); for several photos in one pin, the [Collage Maker](/guides/pinterest-collage-maker/)."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Honest limits",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "This tool makes the images only — it never connects to your Pinterest account, so posting and scheduling stay with you. Downloads arrive one file at a time (no ZIP), because everything is self-contained in your browser with no external libraries; large batches with big photos can take a moment on older phones. Fonts are your device fonts. A batch of pins does not guarantee impressions: on our own account (25 Nov 2026) 36 pins brought 2,183 impressions and 9 outbound clicks, so headline quality and keywords still decide the result."
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "question": "How many pins can I make at once?",
+   "answer": "Up to 50 per batch. Split longer lists into several batches — rendering happens in your browser, so very large batches with big photos are slower on older phones."
+  },
+  {
+   "question": "Is the bulk pin maker really free?",
+   "answer": "Yes. Every layout, colour and download is free, with no sign-up and no watermark. The only branding on your pins is the website name you type."
+  },
+  {
+   "question": "Are my photos uploaded?",
+   "answer": "No. Photos are drawn into the pins inside your browser tab and never sent to a server."
+  },
+  {
+   "question": "Why do downloads come one at a time instead of a ZIP?",
+   "answer": "The tool is fully self-contained with no external libraries, so it saves each PNG separately. Your browser may ask once to allow multiple downloads — tap Allow and the whole batch saves."
+  },
+  {
+   "question": "What size are the pins?",
+   "answer": "Every pin is 1000 × 1500 pixels, the standard 2:3 shape. Much taller pins can be cut off in the feed."
+  },
+  {
+   "question": "Can it post the pins to Pinterest for me?",
+   "answer": "No, and that is deliberate: it never touches your account or password. Download the images and upload them on Pinterest yourself."
+  }
+ ],
+ "key_takeaways": [
+  "Paste headlines, pick one style, download up to 50 matching 1000 × 1500 pins in one sitting.",
+  "Three to five headline angles per post beat one perfect pin.",
+  "Photos rotate through the batch; colours can rotate instead for a branded set.",
+  "Free, no sign-up, no watermark, nothing uploaded; downloads are one PNG at a time.",
+  "Images are half the job — keyword titles, descriptions and tracked links decide clicks."
+ ],
+ "sources": [
+  {
+   "label": "Pinterest Help Center — Pin performance and distribution",
+   "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+  },
+  {
+   "label": "Pinterest Help Center — Pinterest Analytics",
+   "url": "https://help.pinterest.com/en/business/article/pinterest-analytics"
+  }
+ ]
+}

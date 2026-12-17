@@ -1,0 +1,129 @@
+{
+ "order": 45,
+ "slug": "pinterest-board-cover-maker",
+ "category": "pinterest-seo",
+ "title": "Pinterest Board Cover Maker: Matching Covers, Free",
+ "meta_title": "Board Cover Maker — Matching Pinterest Board Covers (1000 × 1000) | Pinterest Earning Method",
+ "description": "Free Pinterest board cover maker: type your board names and download a matching set of 1000 × 1000 covers. No sign-up, no watermark, nothing uploaded.",
+ "excerpt": "Type your board names, download a matching set of square board covers in one sitting.",
+ "read_mins": 5,
+ "sections": [
+  {
+   "heading": "Quick answer",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Type one board name per line (up to 12), pick colours or one background photo, and download a matching set of 1000 × 1000 board covers. Pinterest publishes no official board-cover size; covers are shown as a square crop of a Pin on the board, so a square 1000 × 1000 design keeps the board name readable in the small tile."
+    },
+    {
+     "type": "table",
+     "headers": [
+      "Setting",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Cover size",
+       "1000 × 1000 px (1:1 square)"
+      ],
+      [
+       "Official size",
+       "None published by Pinterest — square is the working convention"
+      ],
+      [
+       "Set size",
+       "Up to 12 covers at once"
+      ],
+      [
+       "How it is set",
+       "Save as a Pin on the board, then Edit board → pick that Pin"
+      ],
+      [
+       "Price",
+       "Free, no sign-up, no watermark"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Use the free tool",
+   "blocks": [
+    {
+     "type": "html",
+     "html": "<div class=\"calc tool\" id=\"bc-tool\">\n<div class=\"tool-head\"><div class=\"tool-ic\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"3\"/><path d=\"M3 15l5-5 4 4 3-3 6 6\"/></svg></div><div><div class=\"tool-name\">Board Cover Maker</div><div style=\"opacity:.92;font-size:14.5px\">Matching 1000 × 1000 board covers for your whole profile — free, no sign-up</div></div></div>\n<div style=\"padding:22px\">\n<style>\n#bc-tool .t-wrap{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:22px}\n@media(max-width:820px){#bc-tool .t-wrap{grid-template-columns:1fr}}\n#bc-tool canvas.main{width:100%;height:auto;border-radius:16px;border:1.5px solid #F0E4D8;box-shadow:0 14px 34px rgba(120,30,20,.16);background:#FFF9F4}\n#bc-tool .t-chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}\n#bc-tool .t-chip{border:2px solid #F3D9C8;background:#FFF9F2;color:#1C1B1A;border-radius:999px;padding:10px 15px;font-weight:800;font-size:14.5px;cursor:pointer;min-height:46px}\n#bc-tool .t-chip.on{background:linear-gradient(120deg,#C40020,#FF5A3C);color:#fff;border-color:transparent}\n#bc-tool input[type=range]{padding:0;min-height:46px;accent-color:#E60023}\n#bc-tool .t-btn{display:block;width:100%;border:0;border-radius:14px;padding:16px;font-weight:800;font-size:17px;cursor:pointer;min-height:56px;margin-top:12px}\n#bc-tool .t-dl{background:linear-gradient(120deg,#C40020,#FF5A3C);color:#fff}\n#bc-tool .t-ghost{background:#FFF1F2;color:#B8001C;border:2px solid #F0A6B4}\n.t-note{color:#6b6259;font-size:14px;line-height:1.55}\n#bc-tool .t-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px;margin-top:12px}\n#bc-tool .t-grid figure{margin:0}\n#bc-tool .t-grid canvas{width:100%;height:auto;border-radius:10px;border:1.5px solid #F0E4D8;cursor:pointer}\n#bc-tool .t-grid figcaption{font-size:12px;color:#6b6259;text-align:center;margin-top:4px}\n</style>\n<div class=\"t-wrap\">\n<div>\n<canvas class=\"main\" id=\"bc-canvas\" width=\"1000\" height=\"1000\" aria-label=\"First board cover preview\"></canvas>\n<p class=\"t-note\" style=\"text-align:center\">Preview of cover 1 · each cover exports at 1000 × 1000 PNG</p>\n<div class=\"t-grid\" id=\"bc-grid\"></div>\n</div>\n<div>\n<label for=\"bc-list\">Board names — one per line (up to 12)</label>\n<textarea id=\"bc-list\" rows=\"6\">Kitchen Ideas\nHome Storage\nBudget Recipes\nSmall Space Living\nDIY Projects\nCleaning Tips</textarea>\n<label for=\"bc-brand\">Handle / website (small line on every cover, optional)</label>\n<input id=\"bc-brand\" type=\"text\" value=\"@yourhandle\">\n<label>Colours</label>\n<div class=\"t-chips\" id=\"bc-bgs\">\n<button type=\"button\" class=\"t-chip on\" data-v=\"rotate\">Rotate colours</button>\n<button type=\"button\" class=\"t-chip\" data-v=\"0\">Red</button>\n<button type=\"button\" class=\"t-chip\" data-v=\"1\">Cream</button>\n<button type=\"button\" class=\"t-chip\" data-v=\"2\">Charcoal</button>\n</div>\n<label for=\"bc-photo\">…or one background photo for all covers (stays on your device)</label>\n<input id=\"bc-photo\" type=\"file\" accept=\"image/*\">\n<button type=\"button\" class=\"t-btn t-dl\" id=\"bc-all\">Download all covers (PNG)</button>\n<p class=\"t-note\" id=\"bc-status\">Then on Pinterest: save each cover as a Pin on its board, open the board, Edit board, and pick that Pin as the cover.</p>\n</div>\n</div>\n</div>\n<script>\n(function(){\n\nfunction wrapText(x,text,maxW){var words=String(text).split(/\\s+/).filter(Boolean),lines=[],cur='';for(var i=0;i<words.length;i++){var t=cur?cur+' '+words[i]:words[i];if(x.measureText(t).width>maxW&&cur){lines.push(cur);cur=words[i];}else cur=t;}if(cur)lines.push(cur);return lines;}\nfunction slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,60)||'pin';}\nfunction dl(canvas,name){var a=document.createElement('a');a.download=name;a.href=canvas.toDataURL('image/png');a.click();}\nvar GRADS=[['#B8001C','#FF5A3C','#ffffff'],['#FFF9F4','#FDEEE3','#1C1B1A'],['#232323','#454545','#ffffff'],['#7c2d12','#ea580c','#ffffff'],['#134e4a','#0d9488','#ffffff'],['#1e3a5f','#2563eb','#ffffff']];\nfunction bgFill(x,W,H,i){var g=GRADS[i%GRADS.length],gr=x.createLinearGradient(0,0,0,H);gr.addColorStop(0,g[0]);gr.addColorStop(1,g[1]);x.fillStyle=gr;x.fillRect(0,0,W,H);return g[2];}\nfunction cover(x,img,dx,dy,dw,dh){var s=Math.max(dw/img.width,dh/img.height),w=img.width*s,h=img.height*s;x.save();x.beginPath();x.rect(dx,dy,dw,dh);x.clip();x.drawImage(img,dx+(dw-w)/2,dy+(dh-h)/2,w,h);x.restore();}\nfunction loadFiles(input,cb){var files=[].slice.call(input.files||[]),imgs=[],left=files.length;if(!left){cb([]);return;}files.forEach(function(f,i){var img=new Image();img.onload=function(){imgs[i]=img;if(--left===0)cb(imgs.filter(Boolean));};img.onerror=function(){if(--left===0)cb(imgs.filter(Boolean));};img.src=URL.createObjectURL(f);});}\n\nvar bgMode='rotate',photo=null,names=[];\nfunction drawCover(cv,name,i){var x=cv.getContext('2d'),W=1000,H=1000,brand=document.getElementById('bc-brand').value.trim(),fg;\nif(photo){cover(x,photo,0,0,W,H);x.fillStyle='rgba(0,0,0,.45)';x.fillRect(0,0,W,H);fg='#ffffff';}\nelse fg=bgFill(x,W,H,bgMode==='rotate'?i:parseInt(bgMode,10));\nx.strokeStyle=fg;x.globalAlpha=.55;x.lineWidth=6;x.strokeRect(46,46,W-92,H-92);x.globalAlpha=1;\nx.textAlign='center';x.fillStyle=fg;x.font='800 104px system-ui,sans-serif';\nvar lines=wrapText(x,name,780),startY=H/2-(lines.length-1)*62;\nlines.forEach(function(ln,j){x.fillText(ln,500,startY+j*124);});\nif(brand){x.font='700 44px system-ui,sans-serif';x.fillText(brand,500,H-110);}}\nfunction render(){names=document.getElementById('bc-list').value.split(/\\n/).map(function(s){return s.trim();}).filter(Boolean).slice(0,12);\nif(names.length)drawCover(document.getElementById('bc-canvas'),names[0],0);\nvar grid=document.getElementById('bc-grid');grid.innerHTML='';\nnames.forEach(function(name,i){var fig=document.createElement('figure'),cv=document.createElement('canvas');cv.width=1000;cv.height=1000;drawCover(cv,name,i);cv.title='Download this cover';cv.addEventListener('click',function(){dl(cv,'board-cover-'+slug(name)+'.png');});var cap=document.createElement('figcaption');cap.textContent=name;fig.appendChild(cv);fig.appendChild(cap);grid.appendChild(fig);});\ndocument.getElementById('bc-status').textContent=names.length+' cover'+(names.length===1?'':'s')+' ready. On Pinterest: save each cover as a Pin on its board, open the board, Edit board, and pick that Pin as the cover. Downloads come one at a time — allow multiple downloads if your browser asks.';}\ndocument.getElementById('bc-bgs').addEventListener('click',function(e){if(!e.target.dataset||e.target.dataset.v===undefined)return;[].forEach.call(this.children,function(b){b.classList.toggle('on',b===e.target);});bgMode=e.target.dataset.v;render();});\n['bc-list','bc-brand'].forEach(function(id){document.getElementById(id).addEventListener('input',render);});\ndocument.getElementById('bc-photo').addEventListener('change',function(){loadFiles(this,function(imgs){photo=imgs[0]||null;render();});});\ndocument.getElementById('bc-all').addEventListener('click',function(){document.querySelectorAll('#bc-grid canvas').forEach(function(cv,i){setTimeout(function(){dl(cv,'board-cover-'+slug(names[i])+'.png');},i*450);});});\nrender();\n})();\n</script>\n</div>"
+    },
+    {
+     "type": "p",
+     "text": "Everything runs in your browser: no sign-up, no watermark, and your photos are never uploaded. Independent site, not affiliated with Pinterest."
+    }
+   ]
+  },
+  {
+   "heading": "How to use it well",
+   "blocks": [
+    {
+     "type": "ol",
+     "items": [
+      "Keep board names short — one to three words read best at tile size. Keyword-rich board names still matter for search; use the [Board Name Generator](/guides/pinterest-board-name-generator/) first if yours are vague.",
+      "Rotate colours for a lively profile, or pick one colour/photo for a calm branded row.",
+      "Download the set, then on Pinterest save each cover as a Pin on its own board.",
+      "Open the board, choose Edit board, and pick the cover Pin. Repeat per board — a few minutes once, tidy profile after.",
+      "Pair covers with fresh pins from the [Pin Maker](/guides/pinterest-pin-maker/) or [Bulk Pin Maker](/guides/pinterest-bulk-pin-maker/) so boards look active, not just tidy."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Honest limits",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "This tool makes the images only; it cannot change your account, so setting each cover on Pinterest is your step. Pinterest publishes no official board-cover size and the exact crop can vary between app and website — the square design with centred text is the safe convention, not a guarantee. Downloads arrive one file at a time. Tidy covers help a profile look trustworthy; they do not by themselves bring impressions or saves."
+    }
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "question": "What size should a Pinterest board cover be?",
+   "answer": "Pinterest publishes no official size. Covers display as a square crop, so 1000 × 1000 pixels is the working convention this maker exports."
+  },
+  {
+   "question": "How do I set a board cover on Pinterest?",
+   "answer": "Save the cover image as a Pin on that board, open the board, choose Edit board, and select that Pin as the cover."
+  },
+  {
+   "question": "How many covers can I make at once?",
+   "answer": "Up to 12 in one matching set. Run it again for more boards with the same colours."
+  },
+  {
+   "question": "Is it free with no sign-up?",
+   "answer": "Yes. Every cover and download is free, no account, no watermark."
+  },
+  {
+   "question": "Are my photos uploaded?",
+   "answer": "No. The optional background photo is drawn in your browser and never sent anywhere."
+  },
+  {
+   "question": "Why do downloads come one at a time?",
+   "answer": "The tool is self-contained with no external libraries, so each PNG saves separately. Allow multiple downloads if your browser asks."
+  }
+ ],
+ "key_takeaways": [
+  "Matching 1000 × 1000 covers for up to 12 boards in one sitting.",
+  "No official cover size exists — square with centred text is the safe convention.",
+  "Set each cover by saving it as a Pin on its board, then Edit board.",
+  "Free, no sign-up, no watermark, nothing uploaded."
+ ],
+ "sources": [
+  {
+   "label": "Pinterest Help Center — Pin performance and distribution",
+   "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+  },
+  {
+   "label": "Pinterest Help Center — Pinterest Analytics",
+   "url": "https://help.pinterest.com/en/business/article/pinterest-analytics"
+  }
+ ]
+}
