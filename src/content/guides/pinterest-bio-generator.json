@@ -1,0 +1,139 @@
+{
+  "order": 38,
+  "slug": "pinterest-bio-generator",
+  "category": "pinterest-growth",
+  "title": "Free Pinterest Bio Generator",
+  "meta_title": "Free Pinterest Bio Generator — Profile Bios That Get Found | Pinterest Earning Method",
+  "description": "Free Pinterest bio generator: turn your niche, audience and offer into four keyword-first profile bios with character counts — a short first line that shows everywhere, plus the full version. No sign-up.",
+  "excerpt": "Generate keyword-first Pinterest profile bios with character counts. Free, no sign-up, nothing uploaded.",
+  "read_mins": 3,
+  "sections": [
+    {
+      "heading": "Quick answer: your bio is search text, not a slogan",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "People find profiles through search, and Pinterest reads your profile name and bio as context for everything you pin. So the bio should start with your niche keyword — \"Small kitchen storage ideas for renters\" — not with a cute slogan nobody searches for. Then one line on who you help, one on what you offer, and one call to action. This generator writes four versions of that structure; pair it with the [Username Generator](/guides/pinterest-username-generator/) so the handle matches the bio."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Bio part",
+            "Example",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Keyword first line",
+              "Small kitchen storage ideas for renters",
+              "Matches searches; shows first on every surface"
+            ],
+            [
+              "Who you help",
+              "…for renters and small-home owners",
+              "The right visitor recognises themselves instantly"
+            ],
+            [
+              "Offer",
+              "Free checklists and honest product tests",
+              "A reason to follow, stated plainly"
+            ],
+            [
+              "Call to action",
+              "New pins every week — follow along",
+              "One next step, not three"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "On length, honestly: Pinterest surfaces report profile limits differently — a longer About text in some editors, a short bio in others. The drafts below keep the first line short and the total compact so they survive either way, and each result shows both counts."
+        }
+      ]
+    },
+    {
+      "heading": "Generate your profile bios",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<div class=\"calc tool\" id=\"bioGen\">\n<div class=\"tool-head\"><div class=\"tool-ic\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"8\" r=\"4\"/><path d=\"M4.5 20.5c1.6-3.6 4.4-5 7.5-5s5.9 1.4 7.5 5\"/></svg></div><div><div class=\"tool-name\">Bio Generator</div><p class=\"tool-what\">Niche in — four keyword-first profile bios out.</p><div class=\"tool-chips\"><span>FREE</span><span>Nothing uploaded</span><span>No sign-up</span></div></div></div><div class=\"tool-body\">\n<div class=\"row\"><div><label for=\"bgNiche\">Your niche / main keyword</label><input id=\"bgNiche\" type=\"text\" placeholder=\"e.g. small kitchen storage ideas\" autocomplete=\"off\"></div>\n<div><label for=\"bgAud\">Who you help (optional)</label><input id=\"bgAud\" type=\"text\" placeholder=\"e.g. renters and small-home owners\" autocomplete=\"off\"></div></div>\n<div class=\"row\"><div><label for=\"bgOffer\">What you offer (optional)</label><input id=\"bgOffer\" type=\"text\" placeholder=\"e.g. free checklists and honest product tests\" autocomplete=\"off\"></div>\n<div><label for=\"bgCta\">Call to action (optional)</label><input id=\"bgCta\" type=\"text\" placeholder=\"e.g. New pins every week — follow along.\" autocomplete=\"off\"></div></div>\n<p style=\"margin-top:16px\"><button type=\"button\" id=\"bgGo\" class=\"tool-btn\">Generate bios</button> <span class=\"sub\" id=\"bgMsg\" aria-live=\"polite\"></span></p>\n<div id=\"bgOut\" aria-live=\"polite\"></div>\n<p class=\"note\">Profile text limits are reported differently across Pinterest surfaces — some editors allow a long About text, others show only a short bio. These drafts keep the keyword in a short first line and the whole bio compact, so they work either way; paste and let Pinterest's own editor be the final word on what fits.</p>\n<div class=\"tool-privacy\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#B8001C\" stroke-width=\"2.4\" stroke-linecap=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"10.5\" width=\"14\" height=\"9.5\" rx=\"2\"/><path d=\"M8 10.5V8a4 4 0 0 1 8 0v2.5\"/></svg><span>Private by design: nothing you type is sent or saved — it all happens in your browser.</span></div></div>\n</div>\n<script>\n(function(){\n\"use strict\";\nfunction clean(s){return (s||\"\").replace(/\\s+/g,\" \").trim();}\nfunction cap(s){s=clean(s);return s?s.charAt(0).toUpperCase()+s.slice(1):s;}\nfunction generateBios(o){\n  var niche=clean(o.niche),aud=clean(o.audience),offer=clean(o.offer),cta=clean(o.cta)||\"New pins every week — follow along.\";\n  if(!niche)return [];\n  var who=aud?(\" for \"+aud):\"\";\n  var off=offer?(\" \"+cap(offer).replace(/\\.+$/,\"\")+\".\"):\"\";\n  var out=[\n    {label:\"Keyword-first (recommended)\",text:cap(niche)+who+\".\"+off+\" \"+cta},\n    {label:\"Helper style\",text:\"Helping \"+(aud||\"beginners\")+\" with \"+niche+\", one practical pin at a time.\"+off+\" \"+cta},\n    {label:\"Short profile line\",text:cap(niche)+who+\" | practical ideas, honest results. \"+cta},\n    {label:\"What you will find here\",text:\"Here you will find \"+niche+\" ideas, checklists and step-by-step pins\"+who+\".\"+off+\" \"+cta}\n  ];\n  return out.map(function(b){b.text=clean(b.text);b.chars=b.text.length;b.firstLine=b.text.split(\". \")[0].length;return b;});\n}\nif(typeof module!==\"undefined\"&&module.exports){module.exports={generateBios:generateBios};}\nif(typeof document===\"undefined\")return;\nvar $=function(id){return document.getElementById(id);};\nif(!$(\"bioGen\"))return;\n\nfunction copyText(text,msgEl){function done(ok){if(msgEl)msgEl.textContent=ok?\"Copied.\":\"Copy failed — select the text and copy it manually.\";}\nif(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){done(true);},function(){done(false);});}\nelse{var ta=document.createElement(\"textarea\");ta.value=text;document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand(\"copy\");}catch(e){}ta.remove();done(ok);}}\nfunction renderResults(box,items,msgEl){box.innerHTML=\"\";items.forEach(function(it){\nvar card=document.createElement(\"div\");card.className=\"res\";card.style.margin=\"12px 0\";\nvar lab=document.createElement(\"div\");lab.className=\"lab\";lab.textContent=it.label;card.appendChild(lab);\nvar p=document.createElement(\"p\");p.style.cssText=\"margin:8px 0;font-size:16px;line-height:1.6;white-space:pre-wrap;word-break:break-word\";p.textContent=it.text;card.appendChild(p);\nvar sub=document.createElement(\"div\");sub.className=\"sub\";sub.textContent=it.meta||\"\";card.appendChild(sub);\nvar btn=document.createElement(\"button\");btn.type=\"button\";btn.className=\"tool-btn-ghost\";btn.textContent=\"Copy\";btn.style.marginTop=\"10px\";\nbtn.addEventListener(\"click\",function(){copyText(it.text,msgEl);});card.appendChild(btn);box.appendChild(card);});}\n\n$(\"bgGo\").addEventListener(\"click\",function(){\n  var items=generateBios({niche:$(\"bgNiche\").value,audience:$(\"bgAud\").value,offer:$(\"bgOffer\").value,cta:$(\"bgCta\").value});\n  var box=$(\"bgOut\");\n  if(!items.length){box.innerHTML='<p class=\"note\">Enter your niche first — your bio should start with the words people search for.</p>';return;}\n  renderResults(box,items.map(function(b){return {label:b.label,text:b.text,meta:b.chars+\" characters total; first line \"+b.firstLine+\" characters (keep the first line short — it is what shows first)\"};}),$(\"bgMsg\"));\n});\n})();\n</script>"
+        },
+        {
+          "type": "p",
+          "text": "Use the same keyword family as your board names — the [Board Name Generator](/guides/pinterest-board-name-generator/) keeps them consistent — so profile, boards and pins all point at the same searches."
+        }
+      ]
+    },
+    {
+      "heading": "How to make the bio work harder",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Lead with the niche keyword, not your job title: visitors search topics, not résumés.",
+            "Name the audience when it is part of how people search (\"for beginners\", \"for renters\").",
+            "Claim only what you actually publish; a bio promising daily pins you do not post teaches people to ignore you.",
+            "Update the bio when your niche sharpens — it is editable any time, and early accounts usually need two or three versions.",
+            "Check how it renders on your own profile on mobile; the first line is the one that has to land."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Setting up the account itself is covered in our [business account setup guide](/guides/pinterest-business-account-setup/), and all eleven free tools are on the [free tools page](/tools/)."
+        }
+      ]
+    },
+    {
+      "heading": "What this bio generator cannot do",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "It cannot bring followers by itself — bios convert visitors that pins and search already delivered. It removes the two common mistakes, a slogan instead of a keyword and a bio that overflows the visible space. Nothing you type is uploaded."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What should a Pinterest bio say?",
+      "answer": "Start with your niche keyword and who it is for, add what you offer, and end with one call to action. Example shape: “Small kitchen storage ideas for renters. Free checklists and honest product tests. New pins every week — follow along.”"
+    },
+    {
+      "question": "How long can a Pinterest bio be?",
+      "answer": "Pinterest surfaces report this differently — some editors accept a long About text while profile views show a short bio. Keep the first line short and keyword-first and the whole bio compact; the generator shows both counts so your draft works on either surface."
+    },
+    {
+      "question": "Should my bio contain keywords?",
+      "answer": "Yes — your main niche phrase, once, at the start, written as a natural sentence. Stuffing a list of keywords reads badly and there is no evidence it helps."
+    },
+    {
+      "question": "Bio or username — which matters more?",
+      "answer": "Both are profile context. The username is your handle and URL; the bio explains the topic. Keep them in the same keyword family so a visitor instantly sees what the account is about."
+    },
+    {
+      "question": "How often should I change my bio?",
+      "answer": "Whenever your niche or offer genuinely changes — early accounts often sharpen their topic in the first months. There is no benefit to changing it weekly for its own sake."
+    },
+    {
+      "question": "Is anything I type uploaded?",
+      "answer": "No. Bios are generated in your browser. Nothing is sent anywhere, and closing the page clears it."
+    }
+  ],
+  "key_takeaways": [
+    "Keyword first line, audience, offer, one call to action.",
+    "Short first line survives every profile surface; counts are shown.",
+    "Same keyword family across bio, username and board names.",
+    "Bios convert visitors; pins and search deliver them.",
+    "Runs in your browser; nothing uploaded."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Trends",
+      "url": "https://trends.pinterest.com/"
+    },
+    {
+      "label": "Our Pinterest profile (@wexontech)",
+      "url": "https://www.pinterest.com/wexontech/"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "order": 37,
+  "slug": "pinterest-hashtag-generator",
+  "category": "pinterest-seo",
+  "title": "Free Pinterest Hashtag Generator",
+  "meta_title": "Free Pinterest Hashtag Generator — Small, Relevant Hashtag Sets | Pinterest Earning Method",
+  "description": "Free Pinterest hashtag generator: turn your pin topic and related keywords into small, relevant hashtag sets you can paste into your description. Honest note included — keywords matter more than hashtags on Pinterest.",
+  "excerpt": "Generate small, relevant Pinterest hashtag sets from your topic and keywords. Free, no sign-up, nothing uploaded.",
+  "read_mins": 3,
+  "sections": [
+    {
+      "heading": "Quick answer: hashtags help a little, keywords help a lot",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest is a search engine, and its main signals are the words in your pin title, description, board names and image text. Hashtags are a minor extra signal — worth a small relevant set, never worth stuffing. This generator turns your topic and related keywords into copy-ready sets of five and eight tags, which is the range we recommend: relevant enough to mean something, small enough not to look like spam. Build the description itself with the [Pin Description Generator](/guides/pinterest-pin-description-generator/) and put the tags at the end."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Hashtag habit",
+            "Verdict",
+            "Why"
+          ],
+          "rows": [
+            [
+              "5–8 tags matching the pin topic",
+              "Good",
+              "Relevant context without the spam look"
+            ],
+            [
+              "20+ generic tags (#love #instagood)",
+              "Skip",
+              "Copied from Instagram; says nothing about your pin"
+            ],
+            [
+              "Tags instead of a real description",
+              "Skip",
+              "Sentences carry keywords better than tags do"
+            ],
+            [
+              "Same tag block on every pin",
+              "Skip",
+              "Vary tags with the pin's actual topic"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Generate your hashtag sets",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<div class=\"calc tool\" id=\"hashGen\">\n<div class=\"tool-head\"><div class=\"tool-ic\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 3L7 21M17 3l-2 18M4 8.5h17M3 15.5h17\"/></svg></div><div><div class=\"tool-name\">Hashtag Generator</div><p class=\"tool-what\">Topic in — small, relevant hashtag sets out.</p><div class=\"tool-chips\"><span>FREE</span><span>Nothing uploaded</span><span>No sign-up</span></div></div></div><div class=\"tool-body\">\n<div class=\"row\"><div><label for=\"hgTopic\">Pin topic / main keyword</label><input id=\"hgTopic\" type=\"text\" placeholder=\"e.g. small kitchen storage\" autocomplete=\"off\"></div>\n<div><label for=\"hgNiche\">Niche (optional)</label><input id=\"hgNiche\" type=\"text\" placeholder=\"e.g. home organisation\" autocomplete=\"off\"></div></div>\n<div class=\"row one\"><div><label for=\"hgRel\">Related keywords (optional, comma separated)</label><input id=\"hgRel\" type=\"text\" placeholder=\"e.g. pantry storage, cabinet organisers, tiny apartment\" autocomplete=\"off\"></div></div>\n<p style=\"margin-top:16px\"><button type=\"button\" id=\"hgGo\" class=\"tool-btn\">Generate hashtags</button> <span class=\"sub\" id=\"hgMsg\" aria-live=\"polite\"></span></p>\n<div id=\"hgOut\" aria-live=\"polite\"></div>\n<p class=\"note\">Honest note first: on Pinterest, keywords in your pin title and description matter far more than hashtags. Use a small relevant set like the ones above — never a wall of generic tags — and spend the real effort on the keyword itself.</p>\n<div class=\"tool-privacy\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#B8001C\" stroke-width=\"2.4\" stroke-linecap=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"10.5\" width=\"14\" height=\"9.5\" rx=\"2\"/><path d=\"M8 10.5V8a4 4 0 0 1 8 0v2.5\"/></svg><span>Private by design: nothing you type is sent or saved — it all happens in your browser.</span></div></div>\n</div>\n<script>\n(function(){\n\"use strict\";\nfunction clean(s){return (s||\"\").replace(/\\s+/g,\" \").trim();}\nfunction tag(s){var t=clean(s).toLowerCase().replace(/[^a-z0-9 ]/g,\"\").replace(/\\s+/g,\"\");return t?\"#\"+t:\"\";}\nfunction generateHashtags(o){\n  var topic=clean(o.topic),niche=clean(o.niche);\n  var rel=(o.related||[]).map(clean).filter(Boolean);\n  if(!topic&&!rel.length)return [];\n  var core=[],seen={};\n  function add(list,t){if(t&&t.length>2&&!seen[t]){seen[t]=true;list.push(t);}}\n  add(core,tag(topic));\n  rel.forEach(function(r){add(core,tag(r));});\n  if(niche)add(core,tag(niche));\n  var words=topic.split(\" \").filter(function(w){return w.length>2;});\n  if(words.length>1)add(core,tag(words.slice(-2).join(\" \")));\n  var formats=[\"ideas\",\"tips\",\"howto\",\"forbeginners\",\"inspiration\",\"checklist\"].map(function(s){return tag(topic+\" \"+s);});\n  var formatSet=[];formats.forEach(function(t){if(t&&!seen[t]){seen[t]=true;formatSet.push(t);}});\n  var all=core.concat(formatSet);\n  return [\n    {label:\"Small set — 5 tags (recommended)\",tags:all.slice(0,5)},\n    {label:\"Full set — up to 8 tags\",tags:all.slice(0,8)},\n    {label:\"Core tags only\",tags:core.slice(0,8)}\n  ].filter(function(s){return s.tags.length;}).map(function(s){s.text=s.tags.join(\" \");return s;});\n}\nif(typeof module!==\"undefined\"&&module.exports){module.exports={generateHashtags:generateHashtags,tag:tag};}\nif(typeof document===\"undefined\")return;\nvar $=function(id){return document.getElementById(id);};\nif(!$(\"hashGen\"))return;\n\nfunction copyText(text,msgEl){function done(ok){if(msgEl)msgEl.textContent=ok?\"Copied.\":\"Copy failed — select the text and copy it manually.\";}\nif(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){done(true);},function(){done(false);});}\nelse{var ta=document.createElement(\"textarea\");ta.value=text;document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand(\"copy\");}catch(e){}ta.remove();done(ok);}}\nfunction renderResults(box,items,msgEl){box.innerHTML=\"\";items.forEach(function(it){\nvar card=document.createElement(\"div\");card.className=\"res\";card.style.margin=\"12px 0\";\nvar lab=document.createElement(\"div\");lab.className=\"lab\";lab.textContent=it.label;card.appendChild(lab);\nvar p=document.createElement(\"p\");p.style.cssText=\"margin:8px 0;font-size:16px;line-height:1.6;white-space:pre-wrap;word-break:break-word\";p.textContent=it.text;card.appendChild(p);\nvar sub=document.createElement(\"div\");sub.className=\"sub\";sub.textContent=it.meta||\"\";card.appendChild(sub);\nvar btn=document.createElement(\"button\");btn.type=\"button\";btn.className=\"tool-btn-ghost\";btn.textContent=\"Copy\";btn.style.marginTop=\"10px\";\nbtn.addEventListener(\"click\",function(){copyText(it.text,msgEl);});card.appendChild(btn);box.appendChild(card);});}\n\n$(\"hgGo\").addEventListener(\"click\",function(){\n  var sets=generateHashtags({topic:$(\"hgTopic\").value,niche:$(\"hgNiche\").value,related:$(\"hgRel\").value.split(\",\")});\n  var box=$(\"hgOut\");\n  if(!sets.length){box.innerHTML='<p class=\"note\">Enter your pin topic first — hashtags are built from the words people search for.</p>';return;}\n  renderResults(box,sets.map(function(s){return {label:s.label,text:s.text,meta:s.tags.length+\" hashtags — paste at the end of your description\"};}),$(\"hgMsg\"));\n});\n})();\n</script>"
+        },
+        {
+          "type": "p",
+          "text": "Feed it the same validated keyword you use in the title — found free with the workflow in our [keyword research guide](/guides/pinterest-keyword-research/) — plus two or three related phrases. The tool formats them as hashtags; it cannot tell you a tag's search volume, because Pinterest does not publish one."
+        }
+      ]
+    },
+    {
+      "heading": "How to use hashtags on Pinterest without wasting effort",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Put the set at the end of the description, after real sentences that carry your keyword.",
+            "Match tags to this pin, not your whole account: a storage pin gets storage tags.",
+            "Mix one broader niche tag with specific topic tags, the way the sets above are built.",
+            "Skip tags with millions of unrelated posts; specific beats popular on a search engine.",
+            "If writing tags is eating time, drop them and improve the title instead — that trade wins."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The full system — keywords, titles, boards, descriptions — is in the [Pinterest SEO guide](/guides/pinterest-seo-guide/). All eleven free tools are on the [free tools page](/tools/)."
+        }
+      ]
+    },
+    {
+      "heading": "What this hashtag generator cannot do",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "It cannot promise reach, rank your pin, or measure how often a tag is searched. It formats your own keywords into clean, relevant sets so the minor signal is handled in seconds and your time goes on the major ones. Nothing you type is uploaded."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do hashtags work on Pinterest?",
+      "answer": "They are a minor signal. Pinterest search mainly matches keywords in pin titles, descriptions and board names. A small relevant hashtag set can add context, but it will not rescue a pin whose title and description miss the search phrase."
+    },
+    {
+      "question": "How many hashtags should I use on a pin?",
+      "answer": "Five to eight relevant tags is a sensible range. More than that starts to look like spam and adds no proven benefit. The generator above builds a 5-tag and an 8-tag set from your own keywords."
+    },
+    {
+      "question": "Where do hashtags go on Pinterest?",
+      "answer": "At the end of the pin description, after natural sentences. Do not replace the description with tags — sentences carry your keywords in the form Pinterest reads best."
+    },
+    {
+      "question": "Should I copy Instagram hashtag lists?",
+      "answer": "No. Generic Instagram tags say nothing about your pin's topic and Pinterest is a search engine, not a feed. Build tags from the exact phrases people search for on Pinterest instead."
+    },
+    {
+      "question": "Can this tool tell me which hashtags are popular?",
+      "answer": "No, and be careful with tools that claim to: Pinterest does not publish hashtag search volumes. Validate demand for the underlying keyword in Pinterest search suggestions and Trends, then format it here."
+    },
+    {
+      "question": "Is anything I type uploaded?",
+      "answer": "No. Hashtags are generated in your browser. Nothing is sent anywhere, and closing the page clears it."
+    }
+  ],
+  "key_takeaways": [
+    "Keywords in title and description first; hashtags are a small extra.",
+    "Five to eight relevant tags, matched to this pin's topic.",
+    "Tags go at the end of a real description, never instead of one.",
+    "No tool can honestly give Pinterest hashtag volumes.",
+    "Runs in your browser; nothing uploaded."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Help Center — Review Pin specs",
+      "url": "https://help.pinterest.com/en/article/review-pin-specs"
+    },
+    {
+      "label": "Pinterest Trends",
+      "url": "https://trends.pinterest.com/"
+    }
+  ]
+}

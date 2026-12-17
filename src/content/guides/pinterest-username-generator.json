@@ -1,0 +1,135 @@
+{
+  "order": 39,
+  "slug": "pinterest-username-generator",
+  "category": "pinterest-growth",
+  "title": "Free Pinterest Username Generator",
+  "meta_title": "Free Pinterest Username Generator & Format Checker | Pinterest Earning Method",
+  "description": "Free Pinterest username generator: turn your name or brand and niche keyword into format-valid handle ideas, plus a format checker. Availability can only be checked on Pinterest itself — stated plainly, no fake claims.",
+  "excerpt": "Generate format-valid Pinterest username ideas from your brand and niche, with a format checker. Free, no sign-up.",
+  "read_mins": 3,
+  "sections": [
+    {
+      "heading": "Quick answer: a username people can read, spell and search",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Your username is your handle and your profile URL, so it should be short, pronounceable and — where it fits — carry your niche keyword: a handle that says what the account is about helps visitors and search context at the same time. This generator combines your name or brand with your niche keyword into format-valid options, and the checker below validates any handle you type. One honest limit up front: availability can only be checked on Pinterest itself, in the profile editor. No web tool can truthfully promise a name is free."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Rule",
+            "Detail",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Length",
+              "3–30 characters",
+              "Shorter is easier to remember and type"
+            ],
+            [
+              "Characters",
+              "Lowercase letters, numbers, underscores",
+              "Avoid starting/ending with an underscore"
+            ],
+            [
+              "Keyword",
+              "Niche word inside the handle if it stays readable",
+              "Do not sacrifice pronounceability for a keyword"
+            ],
+            [
+              "Availability",
+              "Checked only on Pinterest",
+              "This tool checks format, never availability"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Generate username ideas",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<div class=\"calc tool\" id=\"userGen\">\n<div class=\"tool-head\"><div class=\"tool-ic\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M16 12v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.2\"/></svg></div><div><div class=\"tool-name\">Username Generator</div><p class=\"tool-what\">Brand plus niche in — format-valid handle ideas out.</p><div class=\"tool-chips\"><span>FREE</span><span>Nothing uploaded</span><span>No sign-up</span></div></div></div><div class=\"tool-body\">\n<div class=\"row\"><div><label for=\"ugName\">Your name or brand</label><input id=\"ugName\" type=\"text\" placeholder=\"e.g. wexon\" autocomplete=\"off\"></div>\n<div><label for=\"ugNiche\">Niche keyword</label><input id=\"ugNiche\" type=\"text\" placeholder=\"e.g. kitchen gadgets\" autocomplete=\"off\"></div></div>\n<p style=\"margin-top:16px\"><button type=\"button\" id=\"ugGo\" class=\"tool-btn\">Generate usernames</button> <span class=\"sub\" id=\"ugMsg\" aria-live=\"polite\"></span></p>\n<div id=\"ugOut\" aria-live=\"polite\"></div>\n<div class=\"row one\"><div><label for=\"ugCheck\">Check a username's format</label><input id=\"ugCheck\" type=\"text\" placeholder=\"type a handle to check its format\" autocomplete=\"off\">\n<div class=\"count\" id=\"ugCheckMsg\" style=\"text-align:left\"></div></div></div>\n<p class=\"note\">This tool checks format only — 3 to 30 characters, lowercase letters, numbers and underscores. It cannot check whether a username is available; only Pinterest can tell you that, in the profile editor. Anyone claiming live availability from a web page like this is guessing.</p>\n<div class=\"tool-privacy\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#B8001C\" stroke-width=\"2.4\" stroke-linecap=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"10.5\" width=\"14\" height=\"9.5\" rx=\"2\"/><path d=\"M8 10.5V8a4 4 0 0 1 8 0v2.5\"/></svg><span>Private by design: nothing you type is sent or saved — it all happens in your browser.</span></div></div>\n</div>\n<script>\n(function(){\n\"use strict\";\nfunction clean(s){return (s||\"\").replace(/\\s+/g,\" \").trim();}\nfunction slug(s){return clean(s).toLowerCase().replace(/[^a-z0-9 ]/g,\"\").replace(/\\s+/g,\"\");}\nfunction validateUsername(u){\n  u=clean(u);var issues=[];\n  if(u.length<3)issues.push(\"too short (minimum 3 characters)\");\n  if(u.length>30)issues.push(\"too long (maximum 30 characters)\");\n  if(!/^[a-z0-9_]+$/.test(u))issues.push(\"only lowercase letters, numbers and underscores are safe\");\n  if(/^_|_$/.test(u))issues.push(\"avoid starting or ending with an underscore\");\n  if(/__/.test(u))issues.push(\"avoid double underscores\");\n  return {username:u,valid:issues.length===0,issues:issues};\n}\nfunction generateUsernames(o){\n  var name=slug(o.name),niche=slug(o.niche);\n  var base=name||niche;if(!base)return [];\n  var cands=[base];\n  if(name&&niche){cands.push(name+niche,name+\"_\"+niche,niche+\"with\"+name,name+\"creates\",name+\"pins\");}\n  if(niche){cands.push(niche+\"daily\",niche+\"ideas\",\"the\"+niche,niche+\"hub\",niche+\"tips\");}\n  cands.push(base+\"official\",base+\"studio\",\"hello\"+base,base+\"co\");\n  var seen={},out=[];\n  cands.forEach(function(c){c=c.slice(0,30);if(c.length>=3&&!seen[c]){seen[c]=true;out.push(validateUsername(c));}});\n  return out.filter(function(v){return v.valid;}).slice(0,12);\n}\nif(typeof module!==\"undefined\"&&module.exports){module.exports={generateUsernames:generateUsernames,validateUsername:validateUsername};}\nif(typeof document===\"undefined\")return;\nvar $=function(id){return document.getElementById(id);};\nif(!$(\"userGen\"))return;\n\nfunction copyText(text,msgEl){function done(ok){if(msgEl)msgEl.textContent=ok?\"Copied.\":\"Copy failed — select the text and copy it manually.\";}\nif(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){done(true);},function(){done(false);});}\nelse{var ta=document.createElement(\"textarea\");ta.value=text;document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand(\"copy\");}catch(e){}ta.remove();done(ok);}}\nfunction renderResults(box,items,msgEl){box.innerHTML=\"\";items.forEach(function(it){\nvar card=document.createElement(\"div\");card.className=\"res\";card.style.margin=\"12px 0\";\nvar lab=document.createElement(\"div\");lab.className=\"lab\";lab.textContent=it.label;card.appendChild(lab);\nvar p=document.createElement(\"p\");p.style.cssText=\"margin:8px 0;font-size:16px;line-height:1.6;white-space:pre-wrap;word-break:break-word\";p.textContent=it.text;card.appendChild(p);\nvar sub=document.createElement(\"div\");sub.className=\"sub\";sub.textContent=it.meta||\"\";card.appendChild(sub);\nvar btn=document.createElement(\"button\");btn.type=\"button\";btn.className=\"tool-btn-ghost\";btn.textContent=\"Copy\";btn.style.marginTop=\"10px\";\nbtn.addEventListener(\"click\",function(){copyText(it.text,msgEl);});card.appendChild(btn);box.appendChild(card);});}\n\n$(\"ugGo\").addEventListener(\"click\",function(){\n  var items=generateUsernames({name:$(\"ugName\").value,niche:$(\"ugNiche\").value});\n  var box=$(\"ugOut\");\n  if(!items.length){box.innerHTML='<p class=\"note\">Enter your name or brand, or your niche keyword, first.</p>';return;}\n  renderResults(box,items.map(function(v){return {label:\"@\"+v.username,text:v.username,meta:v.username.length+\" characters, format valid — availability can only be checked on Pinterest itself\"};}),$(\"ugMsg\"));\n});\n$(\"ugCheck\").addEventListener(\"input\",function(){\n  var v=validateUsername($(\"ugCheck\").value.toLowerCase());\n  $(\"ugCheckMsg\").textContent=$(\"ugCheck\").value?(v.valid?\"Format looks valid. Now check availability on Pinterest — this tool cannot check that.\":\"Fix: \"+v.issues.join(\"; \")+\".\"):\"\";\n});\n})();\n</script>"
+        },
+        {
+          "type": "p",
+          "text": "Pick two or three favourites, then try them in Pinterest's profile editor in order. Once the handle is set, write the matching bio with the [Bio Generator](/guides/pinterest-bio-generator/) so handle, bio and board names share one keyword family."
+        }
+      ]
+    },
+    {
+      "heading": "How to choose a username you will not regret",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Say it out loud. If you have to spell it for someone, it is too complicated.",
+            "Keep it stable: changing handles later breaks links people saved, so choose for the niche you will still have in a year.",
+            "Avoid numbers that mean nothing (name4821) — they read as a backup account.",
+            "Match your other platforms where you can; one handle everywhere is easier to remember.",
+            "If your first choice is taken, add your niche word rather than random characters — it adds meaning instead of noise."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Account setup end to end is in our [business account setup guide](/guides/pinterest-business-account-setup/); all eleven free tools are on the [free tools page](/tools/)."
+        }
+      ]
+    },
+    {
+      "heading": "What this username generator cannot do",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "It cannot check availability, reserve a name, or tell you whether Pinterest will accept a handle — only Pinterest's own editor decides that. It guarantees the format is valid and the ideas are readable, which is the part a tool can honestly do. Nothing you type is uploaded."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What are the Pinterest username rules?",
+      "answer": "Handles run 3 to 30 characters and safely use lowercase letters, numbers and underscores. Avoid starting or ending with an underscore and avoid double underscores. The checker on this page validates those rules as you type."
+    },
+    {
+      "question": "Can this tool check if a username is available?",
+      "answer": "No — and be sceptical of any page that claims it can. Availability lives in Pinterest's own system; try your favourites in the profile editor. This tool guarantees valid format and readable ideas only."
+    },
+    {
+      "question": "Should my username contain my niche keyword?",
+      "answer": "If it stays short and pronounceable, yes: it tells visitors and search what the account is about. A readable brand name beats a keyword-stuffed handle nobody can spell."
+    },
+    {
+      "question": "What if my first choice is taken?",
+      "answer": "Add meaning, not noise: your niche word, 'studio', 'daily' or your city. Avoid random numbers, which make the account look like a backup."
+    },
+    {
+      "question": "Can I change my username later?",
+      "answer": "Pinterest allows edits, but your profile URL changes with it and old links break. Choose carefully once, especially before printing the handle anywhere."
+    },
+    {
+      "question": "Is anything I type uploaded?",
+      "answer": "No. Ideas and format checks run in your browser. Nothing is sent anywhere, and closing the page clears it."
+    }
+  ],
+  "key_takeaways": [
+    "Short, pronounceable, niche keyword inside if it stays readable.",
+    "3–30 characters; lowercase letters, numbers, underscores.",
+    "Format is checked here; availability only on Pinterest — no fake claims.",
+    "One stable handle across platforms beats clever variations.",
+    "Runs in your browser; nothing uploaded."
+  ],
+  "sources": [
+    {
+      "label": "Our Pinterest profile (@wexontech)",
+      "url": "https://www.pinterest.com/wexontech/"
+    },
+    {
+      "label": "Pinterest Trends",
+      "url": "https://trends.pinterest.com/"
+    }
+  ]
+}

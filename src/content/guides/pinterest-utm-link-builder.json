@@ -1,0 +1,140 @@
+{
+  "order": 41,
+  "slug": "pinterest-utm-link-builder",
+  "category": "pinterest-analytics",
+  "title": "Free Pinterest UTM Link Builder: Track Pin Clicks in GA4",
+  "meta_title": "Free Pinterest UTM Builder — Track Outbound Pin Clicks in GA4 | Pinterest Earning Method",
+  "description": "Free Pinterest UTM link builder with organic presets (utm_source=pinterest, utm_medium=social), campaign and content fields, bulk mode and CSV export — so Pinterest visits stop hiding inside GA4 Direct traffic.",
+  "excerpt": "Build tracked Pinterest pin links with UTM presets, bulk mode and CSV export. Free, no sign-up, nothing uploaded.",
+  "read_mins": 4,
+  "sections": [
+    {
+      "heading": "Quick answer: tag pin links or GA4 calls them Direct",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When a visitor clicks from Pinterest to your site, analytics does not always record where they came from — untagged pin traffic frequently lands inside the Direct bucket, invisible as Pinterest. UTM tags fix that: small labels added to the destination URL that GA4 reads as source, medium and campaign. This builder presets the organic-pin values (utm_source=pinterest, utm_medium=social), cleans your campaign and content names, and builds one link or a bulk list with CSV export. It is how you prove outbound clicks — the number this whole site is built around — actually came from Pinterest."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Field",
+            "Use this",
+            "Example"
+          ],
+          "rows": [
+            [
+              "utm_source",
+              "pinterest",
+              "Where the click came from"
+            ],
+            [
+              "utm_medium",
+              "social",
+              "Organic pins; use a different value only for paid campaigns"
+            ],
+            [
+              "utm_campaign",
+              "Board or series name",
+              "kitchen-storage"
+            ],
+            [
+              "utm_content",
+              "Which pin design",
+              "checklist-pin-1"
+            ],
+            [
+              "utm_term",
+              "Keyword angle (optional)",
+              "small-kitchen-storage-ideas"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Build your tracked pin links",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<div class=\"calc tool\" id=\"utmGen\">\n<div class=\"tool-head\"><div class=\"tool-ic\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 1 0-5.7-5.7l-1.5 1.5\"/><path d=\"M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 1 0 5.7 5.7l1.5-1.5\"/></svg></div><div><div class=\"tool-name\">UTM Link Builder</div><p class=\"tool-what\">Page URL in — GA4-ready tracked pin link out.</p><div class=\"tool-chips\"><span>FREE</span><span>Nothing uploaded</span><span>No sign-up</span></div></div></div><div class=\"tool-body\">\n<div class=\"row one\"><div><label for=\"utUrl\">Your page URL (the pin destination)</label><input id=\"utUrl\" type=\"url\" placeholder=\"e.g. https://yourblog.com/small-kitchen-storage/\" autocomplete=\"off\"></div></div>\n<div class=\"row\"><div><label for=\"utSource\">utm_source</label><input id=\"utSource\" type=\"text\" value=\"pinterest\" autocomplete=\"off\"></div>\n<div><label for=\"utMedium\">utm_medium</label><input id=\"utMedium\" type=\"text\" value=\"social\" autocomplete=\"off\"></div></div>\n<div class=\"row\"><div><label for=\"utCampaign\">utm_campaign (board or series)</label><input id=\"utCampaign\" type=\"text\" placeholder=\"e.g. kitchen-storage\" autocomplete=\"off\"></div>\n<div><label for=\"utContent\">utm_content (which pin)</label><input id=\"utContent\" type=\"text\" placeholder=\"e.g. checklist-pin-1\" autocomplete=\"off\"></div></div>\n<div class=\"row one\"><div><label for=\"utTerm\">utm_term (keyword, optional)</label><input id=\"utTerm\" type=\"text\" placeholder=\"e.g. small kitchen storage ideas\" autocomplete=\"off\"></div></div>\n<div class=\"row one\"><div><label for=\"utBulk\">Bulk mode — one URL per line (optional)</label><textarea id=\"utBulk\" rows=\"4\" placeholder=\"https://yourblog.com/page-one/&#10;https://yourblog.com/page-two/\"></textarea></div></div>\n<p style=\"margin-top:16px\"><button type=\"button\" id=\"utGo\" class=\"tool-btn\">Build tracked links</button>\n<button type=\"button\" id=\"utCsv\" class=\"tool-btn-ghost\">Download bulk CSV</button>\n<span class=\"sub\" id=\"utMsg\" aria-live=\"polite\"></span></p>\n<div id=\"utOut\" aria-live=\"polite\"></div>\n<p class=\"note\">Values are cleaned to lowercase-with-hyphens automatically, existing parameters on your URL are kept, and everything is built in your browser — your URLs are never sent anywhere.</p>\n<div class=\"tool-privacy\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#B8001C\" stroke-width=\"2.4\" stroke-linecap=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"10.5\" width=\"14\" height=\"9.5\" rx=\"2\"/><path d=\"M8 10.5V8a4 4 0 0 1 8 0v2.5\"/></svg><span>Private by design: nothing you type is sent or saved — it all happens in your browser.</span></div></div>\n</div>\n<script>\n(function(){\n\"use strict\";\nfunction clean(s){return (s||\"\").replace(/\\s+/g,\" \").trim();}\nfunction slugVal(s){return clean(s).toLowerCase().replace(/[^a-z0-9]+/g,\"-\").replace(/^-|-$/g,\"\");}\nfunction buildUtm(o){\n  var raw=clean(o.url);if(!raw)return {error:\"Enter your page URL first.\"};\n  if(!/^https?:\\/\\//i.test(raw))raw=\"https://\"+raw;\n  var u;try{u=new URL(raw);}catch(e){return {error:\"That does not look like a valid URL — check it and try again.\"};}\n  var fields={utm_source:slugVal(o.source)||\"pinterest\",utm_medium:slugVal(o.medium)||\"social\",\n    utm_campaign:slugVal(o.campaign),utm_term:slugVal(o.term),utm_content:slugVal(o.content)};\n  Object.keys(fields).forEach(function(k){if(fields[k])u.searchParams.set(k,fields[k]);});\n  return {url:u.toString(),fields:fields};\n}\nfunction buildBulk(o){\n  return (o.urls||[]).map(clean).filter(Boolean).map(function(url){\n    var r=buildUtm({url:url,source:o.source,medium:o.medium,campaign:o.campaign,term:o.term,content:o.content});\n    return {input:url,output:r.url||\"\",error:r.error||\"\"};\n  });\n}\nif(typeof module!==\"undefined\"&&module.exports){module.exports={buildUtm:buildUtm,buildBulk:buildBulk,slugVal:slugVal};}\nif(typeof document===\"undefined\")return;\nvar $=function(id){return document.getElementById(id);};\nif(!$(\"utmGen\"))return;\n\nfunction copyText(text,msgEl){function done(ok){if(msgEl)msgEl.textContent=ok?\"Copied.\":\"Copy failed — select the text and copy it manually.\";}\nif(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){done(true);},function(){done(false);});}\nelse{var ta=document.createElement(\"textarea\");ta.value=text;document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand(\"copy\");}catch(e){}ta.remove();done(ok);}}\nfunction renderResults(box,items,msgEl){box.innerHTML=\"\";items.forEach(function(it){\nvar card=document.createElement(\"div\");card.className=\"res\";card.style.margin=\"12px 0\";\nvar lab=document.createElement(\"div\");lab.className=\"lab\";lab.textContent=it.label;card.appendChild(lab);\nvar p=document.createElement(\"p\");p.style.cssText=\"margin:8px 0;font-size:16px;line-height:1.6;white-space:pre-wrap;word-break:break-word\";p.textContent=it.text;card.appendChild(p);\nvar sub=document.createElement(\"div\");sub.className=\"sub\";sub.textContent=it.meta||\"\";card.appendChild(sub);\nvar btn=document.createElement(\"button\");btn.type=\"button\";btn.className=\"tool-btn-ghost\";btn.textContent=\"Copy\";btn.style.marginTop=\"10px\";\nbtn.addEventListener(\"click\",function(){copyText(it.text,msgEl);});card.appendChild(btn);box.appendChild(card);});}\n\nvar lastBulk=[];\n$(\"utGo\").addEventListener(\"click\",function(){\n  var opts={source:$(\"utSource\").value,medium:$(\"utMedium\").value,campaign:$(\"utCampaign\").value,term:$(\"utTerm\").value,content:$(\"utContent\").value};\n  var single=buildUtm(Object.assign({url:$(\"utUrl\").value},opts));\n  lastBulk=buildBulk(Object.assign({urls:$(\"utBulk\").value.split(\"\\n\")},opts));\n  var box=$(\"utOut\");var items=[];\n  if(single.url)items.push({label:\"Your tracked pin link\",text:single.url,meta:\"Paste this as the pin destination URL\"});\n  else if($(\"utUrl\").value)items.push({label:\"Check the URL\",text:single.error,meta:\"\"});\n  lastBulk.forEach(function(r,i){items.push({label:\"Bulk link \"+(i+1),text:r.output||r.error,meta:r.input});});\n  if(!items.length){box.innerHTML='<p class=\"note\">Enter at least one page URL first.</p>';return;}\n  renderResults(box,items,$(\"utMsg\"));\n});\n$(\"utCsv\").addEventListener(\"click\",function(){\n  if(!lastBulk.length){$(\"utMsg\").textContent=\"Build bulk links first (one URL per line).\";return;}\n  var csv=\"original_url,tracked_url\\n\"+lastBulk.map(function(r){return '\"'+r.input.replace(/\"/g,'\"\"')+'\",\"'+r.output.replace(/\"/g,'\"\"')+'\"';}).join(\"\\n\");\n  var blob=new Blob([csv],{type:\"text/csv\"});var a=document.createElement(\"a\");\n  a.href=URL.createObjectURL(blob);a.download=\"pinterest-utm-links.csv\";a.click();\n  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);\n  $(\"utMsg\").textContent=\"CSV downloaded.\";\n});\n})();\n</script>"
+        },
+        {
+          "type": "p",
+          "text": "Paste the tracked link as the pin destination when you create the pin. Plan which pins to tag with the [Content Calendar Generator](/guides/pinterest-content-calendar-template/), then read the results in [Pinterest Analytics explained](/guides/pinterest-analytics-explained/) alongside GA4."
+        }
+      ]
+    },
+    {
+      "heading": "How to read the results without fooling yourself",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "In GA4, look at session source/medium: pinterest / social is your tagged pin traffic; campaign and content split it by board and pin design.",
+            "Compare tagged sessions with Pinterest's own outbound click count — they will not match exactly (ad blockers, consent, timing), and that gap is normal, not an error.",
+            "Keep naming consistent forever: kitchen-storage and kitchen_storage are two campaigns to GA4.",
+            "Tag every pin destination, including old boards when you create fresh pins to the same page.",
+            "Do not put personal data in UTM values; they are visible in the URL to anyone."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Our own early numbers — 9 outbound clicks from 36 pins at 25 November 2026, with traffic sources that were hard to attribute — are exactly why tagging matters; the dated record is on [Our Pinterest Results](/guides/our-pinterest-results/). All eleven free tools are on the [free tools page](/tools/)."
+        }
+      ]
+    },
+    {
+      "heading": "What this UTM builder cannot do",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "It cannot retro-tag clicks that already happened, force GA4 to record every visit, or make pins earn clicks. It makes the clicks you do earn visible and attributable, which is the measurement half of the job. Your URLs never leave your browser."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does Pinterest traffic show as Direct in GA4?",
+      "answer": "Referrer information is often lost between apps and browsers, so untagged visits arrive with no source and GA4 files them as Direct. UTM tags on the pin destination URL carry the source explicitly, so tagged pin visits report as pinterest / social instead."
+    },
+    {
+      "question": "What UTM values should I use for organic pins?",
+      "answer": "utm_source=pinterest and utm_medium=social as the base, utm_campaign for the board or series, and utm_content for the individual pin design. The builder presets the first two and cleans the rest to lowercase-with-hyphens."
+    },
+    {
+      "question": "Will UTM tags hurt my Pinterest ranking or SEO?",
+      "answer": "No. They are ordinary URL parameters on your destination link; Pinterest treats the pin the same, and search engines handle campaign parameters routinely. Keep the underlying page URL clean and canonical as usual."
+    },
+    {
+      "question": "Should every pin get a unique utm_content?",
+      "answer": "If you want to know which pin design earned the click, yes — that is exactly what utm_content is for. At minimum, keep campaign consistent per board so board-level comparison works."
+    },
+    {
+      "question": "Can I tag many URLs at once?",
+      "answer": "Yes — bulk mode takes one URL per line, applies the same tags, and exports a CSV of original and tracked links for your records."
+    },
+    {
+      "question": "Are my URLs uploaded anywhere?",
+      "answer": "No. Links are built in your browser with the standard URL parser. Nothing is sent anywhere, and closing the page clears it."
+    }
+  ],
+  "key_takeaways": [
+    "Untagged pin traffic hides in GA4 Direct; UTM tags make it visible.",
+    "Preset: utm_source=pinterest, utm_medium=social; campaign = board, content = pin.",
+    "Consistent naming forever — GA4 treats every variation as separate.",
+    "Bulk mode + CSV for tagging a whole board's destinations.",
+    "Runs in your browser; your URLs never leave the device."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Help Center — Pinterest Analytics",
+      "url": "https://help.pinterest.com/en/business/article/pinterest-analytics"
+    },
+    {
+      "label": "Pinterest Help Center — Pin performance and distribution",
+      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+    }
+  ]
+}

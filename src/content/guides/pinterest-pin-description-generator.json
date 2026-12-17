@@ -1,0 +1,143 @@
+{
+  "order": 36,
+  "slug": "pinterest-pin-description-generator",
+  "category": "pinterest-seo",
+  "title": "Free Pinterest Pin Description Generator",
+  "meta_title": "Free Pinterest Description Generator — Pin Descriptions That Get Found | Pinterest Earning Method",
+  "description": "Free Pinterest pin description generator: turn your keyword into five ready-to-edit pin descriptions — keyword first, benefit, related phrases and a call to action — counted against the 800-character limit. No sign-up.",
+  "excerpt": "Generate five keyword-first Pinterest pin descriptions with character counts and copy buttons. Free, no sign-up, nothing uploaded.",
+  "read_mins": 4,
+  "sections": [
+    {
+      "heading": "Quick answer: what a good pin description looks like",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A pin description is search text first and sales copy second. Pinterest reads it to decide which searches your pin belongs in, so the main keyword belongs in the first sentence, in the exact words people type — then one clear benefit, a couple of related phrases used naturally, and one call to action. This generator builds five versions of that structure from your keyword so you can pick, edit and paste. Pair it with the [Keyword & Pin Title Generator](/guides/pinterest-keyword-title-generator/) for the title, then score the pair in the [SEO Score Checker](/guides/pin-title-description-checker/)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Part",
+            "Job it does",
+            "Honest note"
+          ],
+          "rows": [
+            [
+              "First sentence",
+              "Carries the main keyword, matching the search",
+              "Keyword stuffing the same phrase five times helps nobody"
+            ],
+            [
+              "Benefit",
+              "Gives a human a reason to save or click",
+              "Promise only what the linked page actually delivers"
+            ],
+            [
+              "Related phrases",
+              "Covers neighbouring searches naturally",
+              "Two or three, written as sentences, not a keyword list"
+            ],
+            [
+              "Call to action",
+              "Tells the reader the next step: save, click, follow",
+              "One action per pin; three actions means none happen"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "On limits, plainly: Pinterest's published pin specs allow descriptions up to 800 characters, but some editors and surfaces cut earlier, which is why every result below shows its character count and the tool keeps the important words at the front. A description under 500 characters is safe everywhere we have tested."
+        }
+      ]
+    },
+    {
+      "heading": "Generate your pin descriptions",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<div class=\"calc tool\" id=\"descGen\">\n<div class=\"tool-head\"><div class=\"tool-ic\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 3h11l3 3v15H5z\"/><path d=\"M8.5 9h7M8.5 13h7M8.5 17h4.5\"/></svg></div><div><div class=\"tool-name\">Pin Description Generator</div><p class=\"tool-what\">Keyword in — five ready-to-edit pin descriptions out.</p><div class=\"tool-chips\"><span>FREE</span><span>Nothing uploaded</span><span>No sign-up</span></div></div></div><div class=\"tool-body\">\n<div class=\"row\"><div><label for=\"dgKw\">Main keyword (the search phrase)</label><input id=\"dgKw\" type=\"text\" placeholder=\"e.g. small kitchen storage ideas\" autocomplete=\"off\"></div>\n<div><label for=\"dgAud\">Who is it for? (optional)</label><input id=\"dgAud\" type=\"text\" placeholder=\"e.g. renters in tiny apartments\" autocomplete=\"off\"></div></div>\n<div class=\"row\"><div><label for=\"dgBen\">Main benefit or result (optional)</label><input id=\"dgBen\" type=\"text\" placeholder=\"e.g. fit everything in two cabinets\" autocomplete=\"off\"></div>\n<div><label for=\"dgRel\">Related keywords (optional, comma separated)</label><input id=\"dgRel\" type=\"text\" placeholder=\"e.g. pantry organisation, cabinet storage\" autocomplete=\"off\"></div></div>\n<div class=\"row one\"><div><label for=\"dgCta\">Call to action</label><select id=\"dgCta\"><option value=\"save\">Save this pin</option><option value=\"click\">Click through to the guide</option><option value=\"follow\">Follow for more</option><option value=\"shop\">See the full list / shop</option><option value=\"none\">No call to action</option></select></div></div>\n<p style=\"margin-top:16px\"><button type=\"button\" id=\"dgGo\" class=\"tool-btn\">Generate descriptions</button> <span class=\"sub\" id=\"dgMsg\" aria-live=\"polite\"></span></p>\n<div id=\"dgOut\" aria-live=\"polite\"></div>\n<p class=\"note\">Five template descriptions, keyword in the first sentence, each counted against the 800-character pin description limit in Pinterest's pin specs. Some Pinterest editors accept fewer characters than 800, so keep the important words early — the first 500 characters are the safe zone. Templates arrange your words; they cannot tell you whether anyone searches for your keyword.</p>\n<div class=\"tool-privacy\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#B8001C\" stroke-width=\"2.4\" stroke-linecap=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"10.5\" width=\"14\" height=\"9.5\" rx=\"2\"/><path d=\"M8 10.5V8a4 4 0 0 1 8 0v2.5\"/></svg><span>Private by design: nothing you type is sent or saved — it all happens in your browser.</span></div></div>\n</div>\n<script>\n(function(){\n\"use strict\";\nfunction clean(s){return (s||\"\").replace(/\\s+/g,\" \").trim();}\nfunction cap(s){s=clean(s);return s?s.charAt(0).toUpperCase()+s.slice(1):s;}\nvar CTAS={save:\"Save this pin so you can find it again later.\",click:\"Tap through to see the full step-by-step guide.\",follow:\"Follow for more ideas like this every week.\",shop:\"Tap to see the full list and where to get each item.\",none:\"\"};\nfunction trimTo(text,limit){if(text.length<=limit)return text;var cut=text.slice(0,limit);var i=cut.lastIndexOf(\". \");return (i>limit*0.5?cut.slice(0,i+1):cut.replace(/\\s+\\S*$/,\"\")+\"…\");}\nfunction generateDescriptions(o){\n  var kw=clean(o.keyword),benefit=clean(o.benefit),aud=clean(o.audience);\n  var rel=(o.related||[]).map(clean).filter(Boolean).slice(0,3);\n  if(!kw)return [];\n  var cta=CTAS[o.cta]||CTAS.save;\n  var who=aud?(\" for \"+aud):\"\";\n  var ben=benefit?(\" \"+cap(benefit).replace(/\\.+$/,\"\")+\".\"):\"\";\n  var relText=rel.length?(\" Also covers \"+rel.join(\", \")+\".\"):\"\";\n  var out=[\n    {label:\"Keyword-first (recommended)\",text:cap(kw)+who+\" — simple, practical ideas you can actually use.\"+ben+relText+\" \"+cta},\n    {label:\"Question hook\",text:\"Looking for \"+kw+who+\"? Start with these easy ideas that work in real life.\"+ben+relText+\" \"+cta},\n    {label:\"What's inside\",text:\"Inside this pin: \"+kw+\" ideas, examples and the mistakes to avoid.\"+ben+(rel.length?(\" Plus \"+rel.join(\", \")+\".\"):\"\")+\" \"+cta},\n    {label:\"Short and direct\",text:cap(kw)+who+\".\"+ben+\" \"+cta},\n    {label:\"Problem and solution\",text:\"Struggling with \"+kw+\"? These beginner-friendly ideas fix the most common problems first.\"+ben+relText+\" \"+cta}\n  ];\n  return out.map(function(d){d.text=trimTo(clean(d.text),800);d.chars=d.text.length;return d;});\n}\nif(typeof module!==\"undefined\"&&module.exports){module.exports={generateDescriptions:generateDescriptions,trimTo:trimTo,CTAS:CTAS};}\nif(typeof document===\"undefined\")return;\nvar $=function(id){return document.getElementById(id);};\nif(!$(\"descGen\"))return;\n\nfunction copyText(text,msgEl){function done(ok){if(msgEl)msgEl.textContent=ok?\"Copied.\":\"Copy failed — select the text and copy it manually.\";}\nif(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){done(true);},function(){done(false);});}\nelse{var ta=document.createElement(\"textarea\");ta.value=text;document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand(\"copy\");}catch(e){}ta.remove();done(ok);}}\nfunction renderResults(box,items,msgEl){box.innerHTML=\"\";items.forEach(function(it){\nvar card=document.createElement(\"div\");card.className=\"res\";card.style.margin=\"12px 0\";\nvar lab=document.createElement(\"div\");lab.className=\"lab\";lab.textContent=it.label;card.appendChild(lab);\nvar p=document.createElement(\"p\");p.style.cssText=\"margin:8px 0;font-size:16px;line-height:1.6;white-space:pre-wrap;word-break:break-word\";p.textContent=it.text;card.appendChild(p);\nvar sub=document.createElement(\"div\");sub.className=\"sub\";sub.textContent=it.meta||\"\";card.appendChild(sub);\nvar btn=document.createElement(\"button\");btn.type=\"button\";btn.className=\"tool-btn-ghost\";btn.textContent=\"Copy\";btn.style.marginTop=\"10px\";\nbtn.addEventListener(\"click\",function(){copyText(it.text,msgEl);});card.appendChild(btn);box.appendChild(card);});}\n\n$(\"dgGo\").addEventListener(\"click\",function(){\n  var items=generateDescriptions({keyword:$(\"dgKw\").value,benefit:$(\"dgBen\").value,audience:$(\"dgAud\").value,related:$(\"dgRel\").value.split(\",\"),cta:$(\"dgCta\").value});\n  var box=$(\"dgOut\");\n  if(!items.length){box.innerHTML='<p class=\"note\">Enter your main keyword first — every description is built around the phrase people search for.</p>';return;}\n  renderResults(box,items.map(function(d){return {label:d.label,text:d.text,meta:d.chars+\" characters (limit 800; the first 500 show most reliably)\"};}),$(\"dgMsg\"));\n});\n})();\n</script>"
+        },
+        {
+          "type": "p",
+          "text": "Start from a keyword you have already validated in Pinterest search suggestions or [Pinterest Trends](https://trends.pinterest.com/) — our [keyword research guide](/guides/pinterest-keyword-research/) shows the free workflow. The generator cannot measure demand, and no honest tool can give you a Pinterest search volume without a data source."
+        }
+      ]
+    },
+    {
+      "heading": "How to choose and edit your description",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Pick the keyword-first version for search pins; use the question hook when the pin answers a specific problem.",
+            "Read it out loud. If it sounds like a list of keywords instead of a sentence, rewrite it — your ear beats any template.",
+            "Match the promise to the landing page. A description that over-promises earns the click and loses the visitor in seconds.",
+            "Change the description between fresh pins for the same page: same keyword family, different angle and benefit.",
+            "Keep one call to action. Save-focused pins and click-focused pins are different jobs; decide before you write."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "All eleven free tools are listed on the [free tools page](/tools/). If your pins get impressions but no clicks, the description is rarely the whole problem — [why pins get no views](/guides/why-pins-get-no-views/) and [which pins get clicks](/guides/which-pins-get-clicks/) show the fuller picture with our real numbers."
+        }
+      ]
+    },
+    {
+      "heading": "What this description generator cannot do",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "It cannot research demand, write your landing page, or guarantee distribution. It removes the blank-page problem and the mechanical mistakes — keyword buried at the end, over the character limit, no call to action — so your judgement can go on the topic itself. Nothing you type is uploaded or saved."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How long should a Pinterest pin description be?",
+      "answer": "Pinterest's pin specs allow up to 800 characters. In practice the first sentence matters most, because it carries your keyword and is what readers see first. Aim for two to four natural sentences, keep the important words inside the first 500 characters, and let the counter in this tool keep you inside the limit."
+    },
+    {
+      "question": "Should the keyword be in the first sentence?",
+      "answer": "Yes. Pinterest reads the description as search context, and readers skim the opening words. Putting the exact search phrase first — “Small kitchen storage ideas for renters…” — matches the search and explains the pin at the same time."
+    },
+    {
+      "question": "How many keywords should a pin description contain?",
+      "answer": "One main keyword, plus two or three related phrases used naturally in sentences. Repeating the same phrase over and over is keyword stuffing: it reads badly and there is no evidence it helps."
+    },
+    {
+      "question": "Do hashtags belong in the description?",
+      "answer": "Hashtags are a minor signal on Pinterest compared with keywords in the title and description. If you use them, add a small relevant set at the end — our hashtag generator builds those — but never let hashtags replace real sentences."
+    },
+    {
+      "question": "Can I reuse the same description on every pin?",
+      "answer": "Better not to. Fresh pins for the same page should vary the angle, benefit and wording while keeping the keyword family. Identical text on many pins looks like spam and wastes the chance to match neighbouring searches."
+    },
+    {
+      "question": "Is anything I type uploaded?",
+      "answer": "No. Descriptions are generated in your browser from the words you type. Nothing is sent anywhere, and closing the page clears it."
+    }
+  ],
+  "key_takeaways": [
+    "Keyword in the first sentence, one benefit, related phrases naturally, one call to action.",
+    "800 characters is the published limit; keep the important words inside the first 500.",
+    "Templates fix mechanics — demand still has to be validated in Pinterest search and Trends.",
+    "Vary descriptions between fresh pins for the same page.",
+    "Runs entirely in your browser; nothing uploaded."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Help Center — Review Pin specs",
+      "url": "https://help.pinterest.com/en/article/review-pin-specs"
+    },
+    {
+      "label": "Pinterest Trends",
+      "url": "https://trends.pinterest.com/"
+    },
+    {
+      "label": "Our Pinterest profile (@wexontech)",
+      "url": "https://www.pinterest.com/wexontech/"
+    }
+  ]
+}

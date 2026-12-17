@@ -1,0 +1,135 @@
+{
+  "order": 40,
+  "slug": "pinterest-content-calendar-template",
+  "category": "pinterest-strategy",
+  "title": "Free Pinterest Content Calendar Template & Generator",
+  "meta_title": "Free Pinterest Content Calendar Template — Plan Fresh Pins by Week | Pinterest Earning Method",
+  "description": "Free Pinterest content calendar generator: niche, start date, weeks and pins per week in — an editable fresh-pin plan out, with rotating pin themes, seasonal planning notes and CSV download. No sign-up.",
+  "excerpt": "Generate an editable Pinterest content calendar with rotating pin themes and CSV download. Free, no sign-up.",
+  "read_mins": 4,
+  "sections": [
+    {
+      "heading": "Quick answer: plan fresh pins weekly, not daily panic",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Pinterest rewards fresh pins published consistently, and consistency is a planning problem before it is a creativity problem. This generator turns your niche keyword, start date and a sustainable pins-per-week number into a dated plan: rotating pin themes (list, how-to, checklist, comparison, mistakes, template, Q&A), a keyword angle for each slot, and seasonal planning notes so holiday content is made during its runway, not during the holiday. Download the CSV, edit it in any spreadsheet, and tick pins off as they publish. The strategy behind the rhythm is in our [pin strategy guide](/guides/pinterest-pin-strategy/)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Calendar choice",
+            "Beginner-safe setting",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Pins per week",
+              "Start at 3–5 fresh pins",
+              "A rhythm you keep for 90 days beats a burst you abandon"
+            ],
+            [
+              "Themes",
+              "Rotate formats weekly",
+              "Different formats catch different searches and saves"
+            ],
+            [
+              "Seasonal notes",
+              "Plan 6–12 weeks ahead",
+              "Seasonal demand rises before the date, not on it"
+            ],
+            [
+              "Keyword angle",
+              "One phrase family per pin",
+              "Matches how Pinterest search actually works"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Generate your content calendar",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<div class=\"calc tool\" id=\"calGen\">\n<div class=\"tool-head\"><div class=\"tool-ic\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"16\" rx=\"2.5\"/><path d=\"M3.5 10h17M8 3v4M16 3v4\"/></svg></div><div><div class=\"tool-name\">Content Calendar Generator</div><p class=\"tool-what\">Niche and rhythm in — a dated fresh-pin plan out.</p><div class=\"tool-chips\"><span>FREE</span><span>Nothing uploaded</span><span>No sign-up</span></div></div></div><div class=\"tool-body\">\n<div class=\"row\"><div><label for=\"cgNiche\">Niche keyword</label><input id=\"cgNiche\" type=\"text\" placeholder=\"e.g. small kitchen storage ideas\" autocomplete=\"off\"></div>\n<div><label for=\"cgStart\">Start date</label><input id=\"cgStart\" type=\"date\"></div></div>\n<div class=\"row\"><div><label for=\"cgWeeks\">Weeks (1–12)</label><input id=\"cgWeeks\" type=\"number\" min=\"1\" max=\"12\" value=\"4\"></div>\n<div><label for=\"cgPer\">Fresh pins per week (1–14)</label><input id=\"cgPer\" type=\"number\" min=\"1\" max=\"14\" value=\"3\"></div></div>\n<p style=\"margin-top:16px\"><button type=\"button\" id=\"cgGo\" class=\"tool-btn\">Generate calendar</button>\n<button type=\"button\" id=\"cgCsv\" class=\"tool-btn-ghost\">Download CSV</button>\n<button type=\"button\" id=\"cgCopy\" class=\"tool-btn-ghost\">Copy CSV</button>\n<span class=\"sub\" id=\"cgMsg\" aria-live=\"polite\"></span></p>\n<div id=\"cgOut\" aria-live=\"polite\"></div>\n<p class=\"note\">A planning template, not a promise: themes rotate through proven pin formats and seasonal notes are planning windows (seasonal pins need lead time — check exact demand timing in Pinterest Trends). Edit the CSV freely; consistency you can keep beats volume you abandon.</p>\n<div class=\"tool-privacy\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#B8001C\" stroke-width=\"2.4\" stroke-linecap=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"10.5\" width=\"14\" height=\"9.5\" rx=\"2\"/><path d=\"M8 10.5V8a4 4 0 0 1 8 0v2.5\"/></svg><span>Private by design: nothing you type is sent or saved — it all happens in your browser.</span></div></div>\n</div>\n<script>\n(function(){\n\"use strict\";\nfunction clean(s){return (s||\"\").replace(/\\s+/g,\" \").trim();}\nvar THEMES=[\"Keyword-first list pin\",\"Step-by-step how-to pin\",\"Checklist pin (save-worthy)\",\"Before/after or comparison pin\",\"Beginner mistakes pin\",\"Template / copy-this pin\",\"Question-and-answer pin\"];\nvar SEASONAL={0:\"Plan Valentine's and spring content now — seasonal pins need lead time.\",1:\"Plan spring and Easter content; keep evergreen pins running.\",2:\"Plan Mother's Day and summer content early.\",3:\"Plan summer content; test seasonal angles in Trends.\",4:\"Plan Father's Day and back-to-school content.\",5:\"Plan back-to-school and late-summer content.\",6:\"Plan autumn and Halloween content now — lead time matters.\",7:\"Plan Halloween and autumn content; start holiday planning.\",8:\"Plan holiday content — this is the seasonal runway.\",9:\"Holiday content should already be live; plan January evergreen.\",10:\"Plan January organisation and New Year content.\",11:\"Plan January evergreen; review the year's best pins.\"};\nfunction generateCalendar(o){\n  var niche=clean(o.niche);if(!niche)return [];\n  var weeks=Math.min(12,Math.max(1,parseInt(o.weeks,10)||4));\n  var perWeek=Math.min(14,Math.max(1,parseInt(o.pinsPerWeek,10)||3));\n  var start=o.startDate?new Date(o.startDate+\"T00:00:00Z\"):new Date();\n  if(isNaN(start))start=new Date();\n  var rows=[];\n  for(var w=0;w<weeks;w++){\n    for(var i=0;i<perWeek;i++){\n      var d=new Date(start.getTime()+((w*7)+Math.floor(i*7/perWeek))*86400000);\n      var theme=THEMES[(w*perWeek+i)%THEMES.length];\n      rows.push({date:d.toISOString().slice(0,10),week:w+1,theme:theme,\n        keyword:niche+\" — \"+theme.toLowerCase().replace(\" pin\",\"\"),\n        seasonal:SEASONAL[d.getUTCMonth()]});\n    }\n  }\n  return rows;\n}\nfunction calendarCsv(rows){\n  var esc=function(s){return '\"'+String(s).replace(/\"/g,'\"\"')+'\"';};\n  var lines=[\"date,week,pin_theme,keyword_angle,seasonal_note,status\"];\n  rows.forEach(function(r){lines.push([r.date,r.week,esc(r.theme),esc(r.keyword),esc(r.seasonal),\"planned\"].join(\",\"));});\n  return lines.join(\"\\n\");\n}\nif(typeof module!==\"undefined\"&&module.exports){module.exports={generateCalendar:generateCalendar,calendarCsv:calendarCsv,THEMES:THEMES};}\nif(typeof document===\"undefined\")return;\nvar $=function(id){return document.getElementById(id);};\nif(!$(\"calGen\"))return;\n\nfunction copyText(text,msgEl){function done(ok){if(msgEl)msgEl.textContent=ok?\"Copied.\":\"Copy failed — select the text and copy it manually.\";}\nif(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){done(true);},function(){done(false);});}\nelse{var ta=document.createElement(\"textarea\");ta.value=text;document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand(\"copy\");}catch(e){}ta.remove();done(ok);}}\nfunction renderResults(box,items,msgEl){box.innerHTML=\"\";items.forEach(function(it){\nvar card=document.createElement(\"div\");card.className=\"res\";card.style.margin=\"12px 0\";\nvar lab=document.createElement(\"div\");lab.className=\"lab\";lab.textContent=it.label;card.appendChild(lab);\nvar p=document.createElement(\"p\");p.style.cssText=\"margin:8px 0;font-size:16px;line-height:1.6;white-space:pre-wrap;word-break:break-word\";p.textContent=it.text;card.appendChild(p);\nvar sub=document.createElement(\"div\");sub.className=\"sub\";sub.textContent=it.meta||\"\";card.appendChild(sub);\nvar btn=document.createElement(\"button\");btn.type=\"button\";btn.className=\"tool-btn-ghost\";btn.textContent=\"Copy\";btn.style.marginTop=\"10px\";\nbtn.addEventListener(\"click\",function(){copyText(it.text,msgEl);});card.appendChild(btn);box.appendChild(card);});}\n\nvar lastRows=[];\n$(\"cgGo\").addEventListener(\"click\",function(){\n  lastRows=generateCalendar({niche:$(\"cgNiche\").value,startDate:$(\"cgStart\").value,weeks:$(\"cgWeeks\").value,pinsPerWeek:$(\"cgPer\").value});\n  var box=$(\"cgOut\");\n  if(!lastRows.length){box.innerHTML='<p class=\"note\">Enter your niche keyword first — the calendar is built around it.</p>';return;}\n  var html='<div class=\"res\" style=\"margin:12px 0;overflow-x:auto\"><div class=\"lab\">'+lastRows.length+' planned pins</div><table style=\"width:100%;border-collapse:collapse;font-size:14.5px;margin-top:10px\"><tr><th style=\"text-align:left;padding:6px\">Date</th><th style=\"text-align:left;padding:6px\">Pin theme</th><th style=\"text-align:left;padding:6px\">Keyword angle</th></tr>';\n  lastRows.forEach(function(r){html+='<tr><td style=\"padding:6px;white-space:nowrap\">'+r.date+'</td><td style=\"padding:6px\">'+r.theme+'</td><td style=\"padding:6px\">'+r.keyword+'</td></tr>';});\n  html+='</table><p class=\"sub\" style=\"margin-top:10px\">'+lastRows[0].seasonal+'</p></div>';\n  box.innerHTML=html;\n});\n$(\"cgCsv\").addEventListener(\"click\",function(){\n  if(!lastRows.length){$(\"cgMsg\").textContent=\"Generate the calendar first.\";return;}\n  var blob=new Blob([calendarCsv(lastRows)],{type:\"text/csv\"});\n  var a=document.createElement(\"a\");a.href=URL.createObjectURL(blob);a.download=\"pinterest-content-calendar.csv\";a.click();\n  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);\n  $(\"cgMsg\").textContent=\"CSV downloaded.\";\n});\n$(\"cgCopy\").addEventListener(\"click\",function(){\n  if(!lastRows.length){$(\"cgMsg\").textContent=\"Generate the calendar first.\";return;}\n  copyText(calendarCsv(lastRows),$(\"cgMsg\"));\n});\n})();\n</script>"
+        },
+        {
+          "type": "p",
+          "text": "Fill each slot with a validated keyword using the [Keyword & Pin Title Generator](/guides/pinterest-keyword-title-generator/), write the description with the [Pin Description Generator](/guides/pinterest-pin-description-generator/), and check seasonal timing in [Pinterest Trends](https://trends.pinterest.com/) before committing a month to a theme."
+        }
+      ]
+    },
+    {
+      "heading": "How to run the calendar without burning out",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Batch by theme: make all checklist pins in one sitting, all list pins in another.",
+            "Keep one evergreen slot every week even in seasonal months; evergreen pins compound.",
+            "Mark each pin's status in the CSV — planned, made, published — and review monthly which themes earned saves and outbound clicks.",
+            "If a week collapses, resume the plan where it is; do not cram missed pins into one day.",
+            "Raise pins per week only after four consistent weeks, and only if quality holds."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Reading the results honestly is covered in [Pinterest Analytics explained](/guides/pinterest-analytics-explained/); all eleven free tools are on the [free tools page](/tools/)."
+        }
+      ]
+    },
+    {
+      "heading": "What this calendar cannot do",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "It cannot schedule or publish pins, predict seasonal demand, or guarantee that planned pins perform. Seasonal notes are planning windows, not trend data — verify timing in Pinterest Trends. It solves the blank-week problem so consistency becomes mechanical. Nothing you type is uploaded; the CSV is created on your device."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How many pins should a beginner publish per week?",
+      "answer": "Start with a number you can keep — three to five fresh pins a week is a sane beginner rhythm. Consistency over 90 days beats a short burst. Raise the number only after a month of keeping the plan."
+    },
+    {
+      "question": "What is a fresh pin?",
+      "answer": "A new pin image and title pointing to a page, rather than re-saving the same pin repeatedly. Fresh pins give Pinterest new material to match to searches; the calendar rotates themes so fresh pins also vary in format."
+    },
+    {
+      "question": "When should seasonal pins be published?",
+      "answer": "Well before the season — demand rises in the weeks ahead of a holiday, so plan seasonal content roughly 6–12 weeks early and verify exact timing in Pinterest Trends for your niche."
+    },
+    {
+      "question": "Can I edit the calendar after downloading?",
+      "answer": "Yes — it is a plain CSV that opens in Excel, Google Sheets or any spreadsheet. Change dates, themes and keyword angles, and use the status column to track planned, made and published."
+    },
+    {
+      "question": "Does this tool schedule pins for me?",
+      "answer": "No. It plans; publishing stays in Pinterest (or your scheduler of choice). Nothing here connects to your account."
+    },
+    {
+      "question": "Is anything I type uploaded?",
+      "answer": "No. The plan and CSV are generated in your browser. Nothing is sent anywhere, and closing the page clears it."
+    }
+  ],
+  "key_takeaways": [
+    "Consistency is a planning problem: dated slots, rotating themes.",
+    "Start at 3–5 fresh pins a week; raise only after a consistent month.",
+    "Seasonal content belongs in its runway, verified in Pinterest Trends.",
+    "CSV is yours to edit and track status in.",
+    "Runs in your browser; nothing uploaded."
+  ],
+  "sources": [
+    {
+      "label": "Pinterest Trends",
+      "url": "https://trends.pinterest.com/"
+    },
+    {
+      "label": "Pinterest Help Center — Pin performance and distribution",
+      "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
+    }
+  ]
+}
