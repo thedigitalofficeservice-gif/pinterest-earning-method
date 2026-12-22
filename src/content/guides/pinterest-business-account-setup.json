@@ -149,7 +149,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Analytics lives in the business hub (analytics.pinterest.com). On day one, record your baseline: impressions, pin clicks, outbound clicks, saves — even if they are all zero. That baseline is what makes future growth visible and honest. Our own baseline was 142 impressions and 0 outbound clicks; a month later it was 2,183 and 9. Without the baseline, that story is unprovable. The [analytics guide](/guides/pinterest-analytics-explained/) explains every metric; [Our Pinterest Results](/guides/our-pinterest-results/) shows the monthly record we keep."
+          "text": "Analytics lives in the business hub (analytics.pinterest.com). On day one, record your baseline: impressions, pin clicks, outbound clicks, saves — even if they are all zero. That baseline is what makes future growth visible and honest. Without the baseline, any later growth story is unprovable — ours is recorded on [Our Pinterest Results](/guides/our-pinterest-results/). The [analytics guide](/guides/pinterest-analytics-explained/) explains every metric; [Our Pinterest Results](/guides/our-pinterest-results/) shows the monthly record we keep."
         },
         {
           "type": "p",
@@ -252,5 +252,6 @@
       "label": "Pinterest Help Center — Create a Pin from an image or video",
       "url": "https://help.pinterest.com/en/article/create-a-pin-from-an-image-or-video"
     }
-  ]
+  ],
+  "last_reviewed": "22 December 2026"
 }

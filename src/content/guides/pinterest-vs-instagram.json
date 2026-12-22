@@ -12,7 +12,7 @@
       "question": "Does Pinterest or Instagram pay more per view?"
     },
     {
-      "answer": "Yes — followers are not the distribution mechanism on Pinterest. Pins are shown through search and recommendations, so a new account can earn impressions and outbound clicks before it has followers. Our own account recorded 2,183 impressions and 9 outbound clicks on pins to this website by 25 November 2026 while still a beginner account; the earning routes themselves still need that traffic first.",
+      "answer": "Yes — followers are not the distribution mechanism on Pinterest. Pins are shown through search and recommendations, so a new account can earn impressions and outbound clicks before it has followers. Our own beginner account earned its first outbound clicks before it had any real following (dated record on [Our Pinterest Results](/guides/our-pinterest-results/)); the earning routes themselves still need that traffic first.",
       "question": "Can you make money on Pinterest without followers?"
     },
     {
@@ -36,7 +36,7 @@
     "Pinterest is a visual search engine; Instagram is a follower-based social feed — that difference decides almost everything else.",
     "Every pin can link to your website; Instagram clickable links are limited to bio, Stories and product tags.",
     "Pinterest pays $0 per view. On both platforms, earning comes from what traffic does next, not from views.",
-    "Our dated Pinterest record: 36 pins, 2,183 impressions, 9 outbound clicks, 0 saves by 25 November 2026 — small, honest, and follower-independent.",
+    "Our dated Pinterest record is small, honest, and follower-independent (see Our Pinterest Results).",
     "Choose by topic and content style, publish consistently for 90 days, and judge by your own analytics."
   ],
   "meta_title": "Pinterest vs Instagram for Beginners: Honest Comparison",
@@ -231,7 +231,7 @@
     {
       "blocks": [
         {
-          "text": "This site publishes its own Pinterest numbers with dates and scope, so here they are in that form: pins linking to this website grew from 15 pins and 142 impressions on 12 November 2026 to 36 pins, 2,183 impressions, 74 pin clicks, 9 outbound clicks and 0 saves by 25 November 2026; the whole account recorded 10,637 impressions from 30 October to 29 November 2026. Small numbers, honestly labelled — the full record with screenshots is on [Our Pinterest Results](/guides/our-pinterest-results/).",
+          "text": "This site publishes its own Pinterest numbers with dates and scope — small numbers, honestly labelled, with the full record and screenshots on [Our Pinterest Results](/guides/our-pinterest-results/).",
           "type": "p"
         },
         {
@@ -302,5 +302,6 @@
       "url": "https://pinterest-earning-method.pages.dev/guides/our-pinterest-results/"
     }
   ],
-  "title": "Pinterest vs Instagram: Which One Should a Beginner Choose?"
+  "title": "Pinterest vs Instagram: Which One Should a Beginner Choose?",
+  "last_reviewed": "22 December 2026"
 }

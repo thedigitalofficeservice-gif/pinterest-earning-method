@@ -202,6 +202,37 @@ SITEMAP_LASTMOD = {
     "/guides/pinterest-username-generator/": "2026-12-17",
     "/guides/pinterest-content-calendar-template/": "2026-12-17",
     "/guides/pinterest-utm-link-builder/": "2026-12-17",
+    # AdSense-rejection content fixes (22 Dec 2026): privacy GA4 accuracy,
+    # duplicate stat trims, category hub intros, 7 guides strengthened.
+    "/": "2026-12-22",
+    "/privacy-policy/": "2026-12-22",
+    "/faq/": "2026-12-22",
+    "/start-here/": "2026-12-22",
+    "/tools/": "2026-12-22",
+    "/pinterest-analytics/": "2026-12-22",
+    "/pinterest-earning/": "2026-12-22",
+    "/pinterest-growth/": "2026-12-22",
+    "/pinterest-seo/": "2026-12-22",
+    "/pinterest-strategy/": "2026-12-22",
+    "/guides/amazon-associates-pinterest/": "2026-12-22",
+    "/guides/best-niches-for-pinterest/": "2026-12-22",
+    "/guides/google-adsense-pinterest-blog/": "2026-12-22",
+    "/guides/how-to-make-money-on-pinterest/": "2026-12-22",
+    "/guides/pin-title-description-checker/": "2026-12-22",
+    "/guides/pinterest-bio-generator/": "2026-12-22",
+    "/guides/pinterest-bulk-pin-maker/": "2026-12-22",
+    "/guides/pinterest-business-account-setup/": "2026-12-22",
+    "/guides/pinterest-content-calendar-template/": "2026-12-22",
+    "/guides/pinterest-for-youtube-creators/": "2026-12-22",
+    "/guides/pinterest-keyword-title-generator/": "2026-12-22",
+    "/guides/pinterest-mistakes-to-avoid/": "2026-12-22",
+    "/guides/pinterest-pin-maker/": "2026-12-22",
+    "/guides/pinterest-pin-strategy/": "2026-12-22",
+    "/guides/pinterest-seo-checklist/": "2026-12-22",
+    "/guides/pinterest-seo-guide/": "2026-12-22",
+    "/guides/pinterest-username-generator/": "2026-12-22",
+    "/guides/pinterest-vs-instagram/": "2026-12-22",
+    "/guides/why-pins-get-no-views/": "2026-12-22",
 }
 def sitemap_lastmod(path):
     return SITEMAP_LASTMOD.get(path, page_lastmod(path))
@@ -827,7 +858,7 @@ def page_home():
 <section class="hero"><div class="wrap">
   <span class="eyebrow">{icon('pin', 14)} Grow on Pinterest — with real data</span>
   <h1>Grow on Pinterest with <em>real data</em>, not hype</h1>
-  <p class="lede">Impressions, pin clicks, outbound clicks, Pinterest SEO and niche research — every number from our own beginner account, shown with screenshots. No income claims, ever.</p>
+  <p class="lede">15 free Pinterest tools plus honest guides on impressions, pin clicks, outbound clicks, Pinterest SEO and niche research — every number from our own beginner account, shown with screenshots. No income claims, ever.</p>
   <p class="sub">Published by Digital Office Services and run on our own Pinterest account, <a href="https://www.pinterest.com/wexontech/" target="_blank" rel="noopener">@wexontech</a> — the same account every screenshot and number on this site comes from. <a href="/about/">About this site</a>.</p>
   <div class="actions"><a class="btn" href="/guides/pinterest-keyword-title-generator/">Free Keyword &amp; Title Generator {icon('arrow', 17)}</a><a class="btn ghost" href="/start-here/">Start Here</a><a class="btn ghost" href="/tools/">All Free Tools</a></div>
   <div class="trustrow">
@@ -840,7 +871,7 @@ def page_home():
 <section class="block" style="padding-top:34px;padding-bottom:6px"><div class="wrap">
   <p class="kicker">Free tools — no sign-up, nothing uploaded</p>
   <h2 class="title">Tools first: fix your pin in seconds</h2>
-  <p class="sub">Guides teach the system; tools do the mechanical work. Start with the flagship Keyword &amp; Pin Title Generator, then check, resize and measure — every tool runs in your browser.</p>
+  <p class="sub">All 15 free tools run in your browser. Guides teach the system; tools do the mechanical work. Start with the flagship Keyword &amp; Pin Title Generator, then check, resize and measure — every tool runs in your browser.</p>
   <div class="home-tools">
     <a class="toolcard" href="/guides/pinterest-keyword-title-generator/"><div class="tc-ic" style="background:linear-gradient(135deg,#A8001B,#E60023 55%,#FF5A3C)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><line x1="15.5" y1="15.5" x2="21" y2="21"/><path d="M8 10.5h5M10.5 8v5"/></svg></div><h3>Keyword &amp; Pin Title Generator</h3><p>Topic in — keyword phrases, pin titles and a description out.</p><span class="go">Open tool →</span></a>
     <a class="toolcard" href="/guides/pinterest-pin-maker/"><div class="tc-ic" style="background:linear-gradient(135deg,#A8001B,#E60023 55%,#FF5A3C)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2.5" width="16" height="19" rx="2.5"/><circle cx="9.5" cy="8.5" r="1.8"/><path d="M4 17l5-5 3.5 3.5L16 12l4 4"/></svg></div><h3>Free Pinterest Pin Maker</h3><p>Design a 1000 × 1500 pin with your photo and download it — no watermark.</p><span class="go">Open tool →</span></a>
@@ -1000,7 +1031,7 @@ def page_guide(g):
     <span class="cat">{esc(cat['name'])}</span>
     <h1>{esc(g['title'])}</h1>
     <p class="excerpt">{esc(g['excerpt'])}</p>
-    <div class="meta"><span>{g['read_mins']} min read</span><span>By the {esc(SITE['name'])} team</span><span>Last reviewed: {REVIEW_LABEL}</span><span>Educational guide — no earnings guaranteed</span></div>
+    <div class="meta"><span>{g['read_mins']} min read</span><span>By the {esc(SITE['name'])} team</span><span>Last reviewed: {esc(g.get('last_reviewed') or REVIEW_LABEL)}</span><span>Educational guide — no earnings guaranteed</span></div>
   </div>
   <div class="layout">
     <aside class="toc"><p class="tochead">In this guide</p>{''.join(toc_items)}</aside>

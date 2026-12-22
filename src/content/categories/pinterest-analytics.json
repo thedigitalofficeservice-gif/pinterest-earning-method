@@ -17,7 +17,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Pinterest Analytics reports four numbers that matter: impressions (your pin was shown), pin clicks (someone opened your pin), outbound clicks (someone clicked through to your website), and saves (someone saved your pin to a board). Each step is a smaller subset of the one before, so the honest way to read them is as a funnel. On our account's pins pointing to this website, the last 30 days measured on 25 November 2026 ran 2,183 impressions → 74 pin clicks → 9 outbound clicks, with 0 saves. The [analytics guide](/guides/pinterest-analytics-explained/) defines each metric; [which pins get clicks](/guides/which-pins-get-clicks/) shows the pin-by-pin reality behind those totals."
+          "text": "This section is for reading your numbers without fooling yourself: what each Analytics metric means, which pins earn clicks, how video and image pins compare, and our own published results. Start with the analytics explainer, then use the click diagnosis when a step in the funnel leaks. Definitions live in the guides; this page just routes you to the right one."
         }
       ]
     },
@@ -81,7 +81,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "In the 30 days to 25 November 2026, pins pointing to this website recorded 2,183 impressions, 74 pin clicks and 9 outbound clicks — an engagement rate of 3.39% and an outbound click rate of 0.41%. The whole account recorded 10,637 impressions across 30 October to 29 November 2026. Read those as a funnel, not as three separate scores: each step keeps only a small share of the step before, so the useful question is never 'are my numbers big?' but 'which step is losing the most people?' Fix that step, publish for another month, and measure again."
+          "text": "Read your numbers as a funnel, not as three separate scores: each step keeps only a small share of the step before, so the useful question is never 'are my numbers big?' but 'which step is losing the most people?' Fix that step, publish for another month, and measure again. Our own funnel, with dates and screenshots, is published on [Our Pinterest Results](/guides/our-pinterest-results/)."
         },
         {
           "type": "callout",

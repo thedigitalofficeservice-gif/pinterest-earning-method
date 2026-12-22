@@ -80,6 +80,19 @@
       ]
     },
     {
+      "heading": "The calendar we actually keep",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Our own calendar is deliberately boring: 3 fresh video pins a day at fixed times (07:00, 15:00 and 20:00 Pakistan time), held since 19 November 2026, with topics planned ahead so no slot depends on same-day inspiration. Weekly, we check which pins earned impressions and clicks; monthly, we judge the trend and adjust topics. That monthly judgement is what produced our published first-month record — slow, dated and small (see [Our Pinterest Results](/guides/our-pinterest-results/))."
+        },
+        {
+          "type": "p",
+          "text": "Two rules from running it: never let a slot go silently empty because a pin was not ready — prepare the queue a day ahead — and never change the rhythm and the topics in the same week, or you will not know which change moved the numbers. A calendar generator can draft the plan; only the kept rhythm creates the data."
+        }
+      ]
+    },
+    {
       "heading": "What this calendar cannot do",
       "blocks": [
         {
@@ -131,5 +144,6 @@
       "label": "Pinterest Help Center — Pin performance and distribution",
       "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
     }
-  ]
+  ],
+  "last_reviewed": "22 December 2026"
 }

@@ -80,7 +80,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "This tool makes the images only — it never connects to your Pinterest account, so posting and scheduling stay with you. Downloads arrive one file at a time (no ZIP), because everything is self-contained in your browser with no external libraries; large batches with big photos can take a moment on older phones. Fonts are your device fonts. A batch of pins does not guarantee impressions: on our own account (25 Nov 2026) 36 pins brought 2,183 impressions and 9 outbound clicks, so headline quality and keywords still decide the result."
+     "text": "This tool makes the images only — it never connects to your Pinterest account, so posting and scheduling stay with you. Downloads arrive one file at a time (no ZIP), because everything is self-contained in your browser with no external libraries; large batches with big photos can take a moment on older phones. Fonts are your device fonts. A batch of pins does not guarantee impressions — on our own account the first month was small and slow (see [Our Pinterest Results](/guides/our-pinterest-results/)), so headline quality and keywords still decide the result."
     }
    ]
   }
@@ -127,5 +127,6 @@
    "label": "Pinterest Help Center — Pinterest Analytics",
    "url": "https://help.pinterest.com/en/business/article/pinterest-analytics"
   }
- ]
+ ],
+ "last_reviewed": "22 December 2026"
 }

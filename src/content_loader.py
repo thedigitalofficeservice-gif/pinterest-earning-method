@@ -93,6 +93,7 @@ for _g in _load_dir("guides"):
         "faqs": _faqs(_g.get("faqs", [])),
         "key_takeaways": list(_g.get("key_takeaways", [])),
         "sources": [(s["label"], s["url"]) for s in _g.get("sources", [])],
+        "last_reviewed": _g.get("last_reviewed"),
     })
 
 PAGES = {}

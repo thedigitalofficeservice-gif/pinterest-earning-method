@@ -10,7 +10,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Last updated: December 2026. This website is an educational publication. We do not sell personal information, we do not run user accounts, and we do not collect payment information. This policy explains the data involved in visiting the site, emailing us, clicking affiliate links, watching an embedded video, and — when enabled — analytics and advertising cookies."
+          "text": "Last updated: 22 December 2026. This website is an educational publication. We do not sell personal information, we do not run user accounts, and we do not collect payment information. This policy explains the data involved in visiting the site, emailing us, clicking affiliate links, watching an embedded video, and the analytics and advertising cookies described below."
         }
       ]
     },
@@ -32,12 +32,12 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Cookies are small files stored by your browser. This website itself is a static publication and does not depend on cookies to function. Two categories may involve cookies when they are active:"
+          "text": "Cookies are small files stored by your browser. This website itself is a static publication and does not depend on cookies to function, but two services we use do set cookies: Google Analytics (live on this site) and, when advertising is enabled, Google AdSense."
         },
         {
           "type": "ul",
           "items": [
-            "Analytics: if we enable a privacy-respecting analytics tool in future, it may use cookies to count visits and show us which pages help readers. It is not used to build advertising profiles of you on this site.",
+            "Analytics (live): this site uses Google Analytics 4 on its pages. Google Analytics sets first-party cookies (such as _ga) that let it recognise returning browsers and count visits. We use the reports only in aggregate — which pages are read, roughly which countries readers come from, and whether visits arrive from Pinterest, search or social media — so we can tell which guides and tools actually help. We do not use analytics data to identify individual readers or to build advertising profiles on this site. Google processes this data under its own privacy policy; you can opt out with the [Google Analytics opt-out browser add-on](https://tools.google.com/dlpage/gaoptout), by blocking or deleting cookies in your browser settings, or by using your browser's tracking-protection features.",
             "Advertising: this site may display advertising through Google AdSense. When AdSense is active, third-party vendors — including Google — use cookies to serve ads based on your prior visits to this website and other websites. Google's use of advertising cookies enables it and its partners to serve ads based on your visits to this and other sites on the Internet."
           ]
         },
@@ -87,7 +87,7 @@
         },
         {
           "type": "p",
-          "text": "If this policy changes — for example when analytics or advertising is first enabled — the change will be made on this page and the 'Last updated' date above will change with it. Questions about this policy go to the same address: thedigitalofficeservice@gmail.com, or via the [Contact page](/contact/)."
+          "text": "If this policy changes — for example if advertising is enabled or the analytics setup changes — the change will be made on this page and the 'Last updated' date above will change with it. Questions about this policy go to the same address: thedigitalofficeservice@gmail.com, or via the [Contact page](/contact/)."
         }
       ]
     }

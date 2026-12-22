@@ -190,6 +190,27 @@
       ]
     },
     {
+      "heading": "The niche we abandoned, and what the check cost us",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This is not theory for us. Our account (@wexontech) began in gym products, because that was the direction we wanted. When we ran the demand check this guide describes, Pinterest Trends showed almost no search presence for that direction, while gadgets showed clear, sustained demand. We switched before building months of content in the wrong niche — the full dated evidence is in the [Trends and niche research guide](/guides/pinterest-trends-niche-research/)."
+        },
+        {
+          "type": "p",
+          "text": "Two lessons from that switch are worth stating plainly. First, the check took one sitting and saved a quarter: demand data is cheap, content is expensive. Second, switching did not make growth instant — the account still needed most of its first month of daily fresh pins before impressions moved, and outbound clicks were still in single digits at the end of it (dated record on [Our Pinterest Results](/guides/our-pinterest-results/)). A validated niche removes one failure mode; it does not remove the slow start."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Check demand before identity: we liked the gym direction, but liking a niche is not evidence anyone searches for it.",
+            "Keep the account, change the direction: boards and pins can be rebuilt; a claimed website and account history carry over.",
+            "Judge the new niche monthly, not daily — our first measured month is published with dates so you can see the real slope."
+          ]
+        }
+      ]
+    },
+    {
       "heading": "After the niche: the first 90 days",
       "blocks": [
         {
@@ -262,5 +283,6 @@
       "label": "Pinterest Help Center — Pin performance and distribution",
       "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
     }
-  ]
+  ],
+  "last_reviewed": "22 December 2026"
 }

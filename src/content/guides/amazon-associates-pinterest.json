@@ -147,6 +147,19 @@
       ]
     },
     {
+      "heading": "What we actually run, and what we deliberately do not",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "On our own account the affiliate route we run is AliExpress affiliate video pins in a gadget niche, with the affiliate relationship disclosed in every video — not raw Amazon links dropped onto pins. That choice follows the rule above: Pinterest traffic should land on a page we control, where disclosure, comparison and context live, instead of a bare retailer link. Our first month produced only single-digit outbound clicks (dated record on [Our Pinterest Results](/guides/our-pinterest-results/)), which is exactly why we have not built an Amazon funnel yet: at that click volume, the honest work is traffic, not program signup."
+        },
+        {
+          "type": "p",
+          "text": "When we do add Amazon Associates, the order will be the one in this guide: compliant pages first, disclosure on the page and in the pin description, then pins pointing at those pages. If your account is at a similar stage, treat any guide that starts with 'get your affiliate link' as backwards — the link is the last step, not the first."
+        }
+      ]
+    },
+    {
       "heading": "Disclosure wording",
       "blocks": [
         {
@@ -243,5 +256,6 @@
       "label": "Pinterest Help Center — Connect Amazon and Pinterest (Storefront linking, eligible creators)",
       "url": "https://help.pinterest.com/en/business/article/connect-amazon-and-pinterest"
     }
-  ]
+  ],
+  "last_reviewed": "22 December 2026"
 }

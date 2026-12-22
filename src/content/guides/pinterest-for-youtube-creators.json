@@ -175,6 +175,19 @@
       ]
     },
     {
+      "heading": "Our own two-platform routine, exactly as run",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We run both sides of this guide ourselves: short vertical videos are published for YouTube and Facebook, and fresh video pins go to Pinterest on a fixed daily rhythm — 3 fresh pins a day at 07:00, 15:00 and 20:00 Pakistan time, held since 19 November 2026. The same video gets two different titles: a curiosity title for YouTube, and a keyword-first title for Pinterest, because Pinterest distribution is search-led while YouTube's is recommendation-led."
+        },
+        {
+          "type": "p",
+          "text": "The honest result so far is that neither platform has produced a breakout for us, and Pinterest outbound clicks were still in single digits after the first month (dated record on [Our Pinterest Results](/guides/our-pinterest-results/)). What the routine does produce is compounding surface area: every video exists as a searchable pin as well as a feed item, at near-zero extra production cost. Judge that monthly in Analytics, not by whether any single pin 'went viral' — none of ours has, and the guide above does not pretend otherwise."
+        }
+      ]
+    },
+    {
       "heading": "Mistakes to avoid",
       "blocks": [
         {
@@ -252,5 +265,6 @@
       "label": "Pinterest Help Center — Pinterest Analytics",
       "url": "https://help.pinterest.com/en/business/article/pinterest-analytics"
     }
-  ]
+  ],
+  "last_reviewed": "22 December 2026"
 }

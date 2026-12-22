@@ -80,6 +80,19 @@
       ]
     },
     {
+      "heading": "A username decision we live with: @wexontech",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Our handle is @wexontech — short, spellable, and niche-led (tech), chosen before the account had any audience. It also shows the trade-off this guide warns about: the name fits the gadget board perfectly and the tools-and-websites board only loosely, because the account's direction widened after the name was set. That is normal. A username is a label, not a contract; boards and pin titles carry the search weight, which is why we kept the handle and fixed the board names instead."
+        },
+        {
+          "type": "p",
+          "text": "Practical check before you commit to a generated name: say it aloud once, type it from memory once, and imagine it printed under a pin next to your website name. If any of those three fails, generate another batch — changing later is possible but breaks every place the old handle was shared."
+        }
+      ]
+    },
+    {
       "heading": "What this username generator cannot do",
       "blocks": [
         {
@@ -131,5 +144,6 @@
       "label": "Pinterest Trends",
       "url": "https://trends.pinterest.com/"
     }
-  ]
+  ],
+  "last_reviewed": "22 December 2026"
 }

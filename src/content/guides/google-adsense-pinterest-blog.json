@@ -163,6 +163,28 @@
       ]
     },
     {
+      "heading": "Update, 22 December 2026: rejected again, and what changed",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Honesty requires updating this guide with our own latest result. After the 30 November 2026 'Low-value content' rejection described above, this site was reviewed again and rejected on 22 December 2026. Google's message was generic — 'We found some policy violations' and 'Your site isn't ready to show ads' — while its Policy centre showed no current issues, and no specific reason was given. We are stating that exactly as received; anyone who claims to know Google's precise reason from that message is guessing."
+        },
+        {
+          "type": "p",
+          "text": "What we did next is the useful part. Instead of requesting another review immediately, we audited the site against Google's own published readiness questions: unique and interesting content, clear navigation, and enough original value compared with similar sites. The audit found real weaknesses we could fix — a privacy policy that still described analytics as a future possibility although Google Analytics was already live, the same first-month statistics repeated across many guides, and category pages that restated guide content instead of routing readers. Those fixes are being applied before any new review request."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Do not re-request review the same week: a blind re-request risks the same answer and teaches you nothing.",
+            "Fix accuracy first: if analytics or ads cookies are live, the privacy policy must say so, with opt-out routes.",
+            "Reduce repetition: publish your numbers once, in full, and link to that record instead of restating them on every page.",
+            "Accept the unglamorous lever: Google also asks whether content attracts an audience — indexing and real readers take time no checklist can skip."
+          ]
+        }
+      ]
+    },
+    {
       "heading": "Before you apply: the checklist",
       "blocks": [
         {
@@ -253,5 +275,6 @@
       "label": "Google AdSense Help — Site review and 'Getting ready' status",
       "url": "https://support.google.com/adsense/"
     }
-  ]
+  ],
+  "last_reviewed": "22 December 2026"
 }

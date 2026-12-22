@@ -130,7 +130,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "A new account has no track record, so matching is slower and first audiences are smaller. Our account needed most of its first month for claimed-site impressions to move from 142 (15 pins, 12 Nov 2026) to 2,183 (36 pins, 25 Nov 2026) — growth that followed fresh-pin volume and keyword clarity together, not any single pin. Fix: steady fresh pins on a fixed rhythm (Pinterest's stated guidance is original content weekly, published frequently and consistently), a claimed website, and patience measured in weeks. The evidence base — matched searches, earned clicks, kept pins — is what you are building. See the [growth roadmap](/guides/how-to-grow-on-pinterest/) for the sequence and [our results](/guides/our-pinterest-results/) for the month that proved it."
+          "text": "A new account has no track record, so matching is slower and first audiences are smaller. Our account needed most of its first month before claimed-site impressions moved meaningfully — growth that followed fresh-pin volume and keyword clarity together, not any single pin (dated record on [Our Pinterest Results](/guides/our-pinterest-results/)). Fix: steady fresh pins on a fixed rhythm (Pinterest's stated guidance is original content weekly, published frequently and consistently), a claimed website, and patience measured in weeks. The evidence base — matched searches, earned clicks, kept pins — is what you are building. See the [growth roadmap](/guides/how-to-grow-on-pinterest/) for the sequence and [our results](/guides/our-pinterest-results/) for the month that proved it."
         }
       ]
     },
@@ -331,5 +331,6 @@
       "label": "Pinterest Help Center — Update your search privacy",
       "url": "https://help.pinterest.com/en/article/update-your-search-privacy"
     }
-  ]
+  ],
+  "last_reviewed": "22 December 2026"
 }

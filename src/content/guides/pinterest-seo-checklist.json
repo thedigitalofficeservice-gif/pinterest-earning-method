@@ -502,7 +502,7 @@
     },
     {
       "question": "Will ticking every box guarantee rankings or traffic?",
-      "answer": "No. The checklist removes fixable misses; it cannot create demand for a topic, speed up Pinterest's testing of a new account, or make people engage. Our account still needed most of a month of daily keyworded pins to move from 142 to 2,183 impressions. Judge on 30-day trends, and treat the checklist as hygiene, not a promise."
+      "answer": "No. The checklist removes fixable misses; it cannot create demand for a topic, speed up Pinterest's testing of a new account, or make people engage. Our account still needed most of a month of daily keyworded pins before impressions moved meaningfully. Judge on 30-day trends, and treat the checklist as hygiene, not a promise."
     },
     {
       "question": "How many pins should I audit each week?",
@@ -537,5 +537,6 @@
       "label": "Pinterest Help Center — Pin performance and distribution",
       "url": "https://help.pinterest.com/en/business/article/pin-performance-and-distribution"
     }
-  ]
+  ],
+  "last_reviewed": "22 December 2026"
 }

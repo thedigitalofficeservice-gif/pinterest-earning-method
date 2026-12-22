@@ -297,7 +297,7 @@
   "key_takeaways": [
     "Consistency beats volume: a fixed daily rhythm for 90 days is the strategy.",
     "Fresh pins only: new design + distinct keyword title per pin, even for the same link.",
-    "Our rhythm: 3 fresh video pins a day at fixed times — impressions 142 → 2,183 in a month.",
+    "Our rhythm: 3 fresh video pins a day at fixed times, judged monthly.",
     "Boards named for searches, each pin to its most relevant board first.",
     "Review monthly on outbound clicks; change one variable at a time."
   ],
@@ -330,5 +330,6 @@
       "label": "Pinterest Community Guidelines",
       "url": "https://policy.pinterest.com/en/community-guidelines-2025"
     }
-  ]
+  ],
+  "last_reviewed": "22 December 2026"
 }

@@ -84,6 +84,19 @@
       ]
     },
     {
+      "heading": "How our own profile is set up, and why",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Our account is @wexontech, and the profile leads with the niche (gadgets and tools) rather than a slogan, for the reason given above: profile text is search text. The boards underneath it show the same principle at board level — a gadget board, a tools-and-websites board, and a vision-board ideas board — each named for what a searcher would type, not for what sounds clever. If you generate bios with this tool, copy that structure: niche words first, who it helps second, personality last."
+        },
+        {
+          "type": "p",
+          "text": "One failure worth copying in reverse: early on, our board and profile wording described what we hoped to become rather than what the pins actually contained, and impressions stayed near zero until titles, boards and profile all described the same searchable topics. Consistency between bio, board names and pin titles is the signal; the generator only drafts the words."
+        }
+      ]
+    },
+    {
       "heading": "What this bio generator cannot do",
       "blocks": [
         {
@@ -135,5 +148,6 @@
       "label": "Our Pinterest profile (@wexontech)",
       "url": "https://www.pinterest.com/wexontech/"
     }
-  ]
+  ],
+  "last_reviewed": "22 December 2026"
 }
